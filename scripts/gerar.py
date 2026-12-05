@@ -13,7 +13,9 @@ from datetime import datetime, timezone
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(RAIZ, "config.json"), encoding="utf-8"))
 DADOS = json.load(open(os.path.join(RAIZ, "dados", "lancamentos.json"), encoding="utf-8"))
-ITENS = sorted(DADOS["lancamentos"], key=lambda x: (x.get("ordem", 999), x["nome"]))
+_painel = os.path.join(RAIZ, "dados", "painel.json")
+EXTRA = json.load(open(_painel, encoding="utf-8"))["lancamentos"] if os.path.exists(_painel) else []
+ITENS = sorted(DADOS["lancamentos"] + EXTRA, key=lambda x: (x.get("ordem", 999), x["nome"]))
 
 MESES_CURTOS = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"]
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro",
@@ -22,7 +24,8 @@ e = lambda s: html.escape(str(s)) if s is not None else ""
 
 
 def na(b):
-    return ("no " if b in ("Canto do Forte", "Caiçara", "Ocian", "Solemar", "Jardim Real", "Jardim Imperador") else "na ") + b
+    return ("no " if b in ("Canto do Forte", "Caiçara", "Ocian", "Solemar", "Jardim Real", "Jardim Imperador",
+                          "Boqueirão", "Tupi", "Maracanã", "Centro") else "na ") + b
 
 
 def reais(v):
@@ -55,6 +58,8 @@ def entrega(it):
     if iso:
         a, m = iso[:4], int(iso[5:7])
         return f"{a}-{m:02d}", f"{MESES_CURTOS[m-1]} / {a}", f"{MESES[m-1]} de {a}"
+    if it["fase"].startswith("Pronto"):
+        return "2000-01", "Pronto", "pronto para morar"
     return "9999-12", it["ficha"].get("Entrega prevista", "A definir"), "a definir"
 
 
@@ -94,7 +99,12 @@ def data_br(iso):
 CONFERIDO = data_br(DADOS["conferido_em"])
 BAIRROS = sorted({it["bairro"] for it in ITENS}, key=lambda b: (-sum(1 for x in ITENS if x["bairro"] == b), b))
 ENTRADA_MIN = min(it["valores"].get("Entrada") or 10**9 for it in ITENS)
-ANOS = sorted({entrega(it)[0][:4] for it in ITENS if entrega(it)[0] != "9999-12"})
+ANOS = sorted({entrega(it)[0][:4] for it in ITENS if entrega(it)[0] not in ("9999-12", "2000-01")})
+FASES = [f for f in ("Lançamento", "Em obras", "Pronto para morar") if any(it["fase"] == f for it in ITENS)]
+
+
+def local_txt(it):
+    return " · ".join(x for x in (it["bairro"], dist_txt(it)) if x)
 
 
 def cabeca(titulo, descricao, prefixo, canonical, imagem=None, extra=""):
@@ -145,7 +155,7 @@ def rodape(prefixo):
     <div>
       <p class="rodape__nome">Carlos Cavalcanti</p>
       <p class="rodape__linha">{e(CFG['creci'])} · @{e(CFG['instagram'])}{' · ' + e(telefone()) if telefone() else ''}</p>
-      <p class="rodape__texto">Corretor em Praia Grande. Atendimento para lançamentos na planta e em obras, do primeiro contato à entrega das chaves.</p>
+      <p class="rodape__texto">Corretor em Praia Grande. Atendimento para lançamentos na planta, em obras e prontos, do primeiro contato à entrega das chaves.</p>
     </div>
     <div class="rodape__links">
       <a class="botao" href="{e(wa('Olá, Carlos! Quero ajuda para escolher um lançamento em Praia Grande.'))}" target="_blank" rel="noopener">Falar com o Carlos</a>
@@ -178,11 +188,11 @@ def cartao(it, prefixo):
         "bairro": it["bairro"], "dorms": ",".join(map(str, dorms(it))), "entrada": ent or 0,
         "mensal": m["valor"] if m else 0, "entrega": chave, "mar": distancia(it), "area": area_max(it),
         "direto": "1" if it["financiamento_direto"] else "0", "ordem": it.get("ordem", 999),
-        "renda": it["valores"].get("Renda familiar necessária") or 0, "nome": nome_curto(it),
+        "renda": it["valores"].get("Renda familiar necessária") or 0, "nome": nome_curto(it), "fase": it["fase"],
     }
     data = " ".join(f'data-{k}="{e(v)}"' for k, v in attrs.items())
     img = (f'<img src="{prefixo}{e(foto)}" alt="Fachada do {e(it["nome"])}" loading="lazy" width="800" height="600">'
-           if foto else '<div class="cartao__vazio"></div>')
+           if foto else f'<div class="cartao__vazio"><span>{e(nome_curto(it))}</span></div>')
     selo = ('<span class="selo selo--amarelo">Financiamento direto</span>' if it["financiamento_direto"]
             else f'<span class="selo selo--escuro">{e(it["fase"])}</span>')
     mens = f'<p class="cartao__mensal">+ {m["qtd"]} mensais de {reais(m["valor"])}</p>' if m else ""
@@ -200,7 +210,7 @@ def cartao(it, prefixo):
   <a class="cartao__link" href="{prefixo}imoveis/{e(it['slug'])}/index.html">
     <div class="cartao__foto">{img}<div class="cartao__selos">{selo}</div></div>
     <div class="cartao__corpo">
-      <p class="cartao__local">{e(it['bairro'])} · {e(dist_txt(it))}</p>
+      <p class="cartao__local">{e(local_txt(it))}</p>
       <h3 class="cartao__nome">{e(it['nome'])}</h3>
       <ul class="cartao__specs">{specs_html}</ul>
       <div class="cartao__preco">
@@ -220,6 +230,7 @@ def pagina_inicial():
     op_bairro = "".join(f'<option value="{e(b)}">{e(b)}</option>' for b in sorted(BAIRROS))
     op_ano = "".join(f'<option value="{a}-12">{a}</option>' for a in ANOS)
     cartoes = "\n".join(cartao(it, "") for it in ITENS)
+    op_fase = "".join(f'<option value="{e(f)}">{e(f)}</option>' for f in FASES)
 
     bairros_html = []
     for b in BAIRROS:
@@ -242,7 +253,7 @@ def pagina_inicial():
   <div class="hero__in">
     <p class="etiqueta etiqueta--clara">{n} lançamentos · {len(BAIRROS)} bairros · conferido em {CONFERIDO}</p>
     <h1>Lançamentos na planta em <mark>Praia Grande</mark></h1>
-    <p class="hero__sub">Todos os empreendimentos em obras, com fotos, fluxo de pagamento completo e entrada a partir de {reais(ENTRADA_MIN)}. Filtre pelo que cabe no seu bolso.</p>
+    <p class="hero__sub">Na planta, em obras e prontos para morar, com fluxo de pagamento completo e entrada a partir de {reais(ENTRADA_MIN)}. Filtre pelo que cabe no seu bolso.</p>
     <form class="busca" id="busca" role="search" aria-label="Filtrar lançamentos">
       <label>Bairro<select name="bairro"><option value="">Todos</option>{op_bairro}</select></label>
       <label>Dormitórios<select name="dorms"><option value="">Qualquer</option><option value="1">1 dormitório</option><option value="2">2 dormitórios</option><option value="3">3 dormitórios</option></select></label>
@@ -270,6 +281,7 @@ def pagina_inicial():
     <label>Dormitórios<select name="dorms"><option value="">Qualquer</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
     <label>Entrada até<select name="entrada"><option value="">Qualquer</option><option value="35000">R$ 35 mil</option><option value="50000">R$ 50 mil</option><option value="75000">R$ 75 mil</option><option value="100000">R$ 100 mil</option><option value="150000">R$ 150 mil</option></select></label>
     <label>Entrega até<select name="entrega"><option value="">Qualquer</option>{op_ano}</select></label>
+    <label>Fase<select name="fase"><option value="">Todas</option>{op_fase}</select></label>
     <label>Pagamento<select name="direto"><option value="">Todos</option><option value="1">Financiamento direto</option><option value="0">Saldo pelo banco</option></select></label>
     <label>Ordenar<select name="ordem"><option value="ordem">Destaques</option><option value="entrada">Menor entrada</option><option value="entrega">Entrega mais próxima</option><option value="mar">Mais perto do mar</option><option value="area">Maior área</option></select></label>
     <button type="button" class="limpar" id="limpar">Limpar filtros</button>
@@ -358,6 +370,9 @@ def pagina_imovel(it):
   <p class="credito">Imagens ilustrativas · divulgação da construtora</p>
 </div>"""
 
+    else:
+        galeria = f'<div class="galeria galeria--vazia"><span>{e(nome_curto(it))}</span><p>Fotos e plantas sob pedido</p></div>'
+
     ficha = "".join(f"<div><dt>{e(k)}</dt><dd>{e(val)}</dd></div>" for k, val in it["ficha"].items())
 
     resumo_linhas = []
@@ -368,7 +383,11 @@ def pagina_imovel(it):
     renda = f'<p class="resumo__renda">Renda familiar indicada: <strong>{e(vt["Renda familiar necessária"])}</strong></p>' if vt.get("Renda familiar necessária") else ""
     msg = f"Olá, Carlos! Quero a tabela e as plantas do {nome} (Praia Grande)."
 
-    tip = "".join(f"<tr><td>{e(t['tipologia'])}</td><td>{e(t['area'])}</td><td>{e(t['vagas'])}</td></tr>" for t in it["tipologias"])
+    com_preco = any(t.get("a_partir") for t in it["tipologias"])
+    tip = "".join(f"<tr><td>{e(t['tipologia'])}</td><td>{e(t['area'])}</td><td>{e(t['vagas'])}</td>"
+                  + (f"<td>{e(t.get('qtd', ''))}</td><td>{e(t.get('a_partir', ''))}</td>" if com_preco else "") + "</tr>"
+                  for t in it["tipologias"])
+    tip_cab = "<th>Tipologia</th><th>Área privativa</th><th>Vagas</th>" + ("<th>Disponíveis</th><th>A partir de</th>" if com_preco else "")
 
     etapas = []
     for n, et in enumerate(it["fluxo"], 1):
@@ -389,6 +408,11 @@ def pagina_imovel(it):
         bbox = f"{lng-0.006},{lat-0.004},{lng+0.006},{lat+0.004}"
         mapa = f"""<div class="mapa"><iframe title="Mapa do {e(nome)}" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox={bbox}&amp;layer=mapnik&amp;marker={lat},{lng}"></iframe></div>
 <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query={lat}%2C{lng}" target="_blank" rel="noopener">Abrir no Google Maps →</a>"""
+
+    if not mapa and it.get("endereco"):
+        q = urllib.parse.quote(f"{it['endereco']}, Praia Grande, SP")
+        mapa = f"""<div class="mapa"><iframe title="Mapa do {e(nome)}" loading="lazy" src="https://maps.google.com/maps?q={q}&amp;output=embed"></iframe></div>
+<a class="link" href="https://www.google.com/maps/search/?api=1&amp;query={q}" target="_blank" rel="noopener">Abrir no Google Maps →</a>"""
 
     outros = [x for x in ITENS if x["bairro"] == it["bairro"] and x["slug"] != it["slug"]][:3]
     if len(outros) < 3:
@@ -426,7 +450,7 @@ def pagina_imovel(it):
   </div>
   <aside class="imovel__dir">
     <div class="selos-linha"><span class="selo selo--escuro">{e(it['fase'])}</span>{'<span class="selo selo--amarelo">Financiamento direto</span>' if it['financiamento_direto'] else ''}</div>
-    <p class="imovel__local">{e(it['chamada'])}</p>
+    <p class="imovel__local">{e(local_txt(it))}</p>
     <h1>{e(nome)}</h1>
     <p class="imovel__end">{e(it.get('endereco') or '')}{' · ' if it.get('endereco') else ''}{e(it['local'])}</p>
     <dl class="ficha">{ficha}</dl>
@@ -452,7 +476,7 @@ def pagina_imovel(it):
   <div class="duas">
     <div>
       <div class="secao__cab"><p class="etiqueta">Plantas</p><h2>Tipologias <mark>disponíveis</mark></h2></div>
-      <table class="tabela"><thead><tr><th>Tipologia</th><th>Área privativa</th><th>Vagas</th></tr></thead><tbody>{tip}</tbody></table>
+      <table class="tabela"><thead><tr>{tip_cab}</tr></thead><tbody>{tip}</tbody></table>
       <p class="nota">As plantas de cada unidade são enviadas junto com a tabela.</p>
       <a class="botao" href="{e(wa(f'Olá, Carlos! Quero as plantas do {nome}.'))}" target="_blank" rel="noopener">Receber as plantas</a>
     </div>

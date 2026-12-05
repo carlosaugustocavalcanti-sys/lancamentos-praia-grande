@@ -3,6 +3,7 @@
 Site estático com os lançamentos em obras de Praia Grande: fotos, ficha, fluxo de pagamento, simulador e filtros. Separado do painel imobiliário.
 
 - `scripts/extrair.py` lê as fichas de murraylancamentos.com.br e grava `dados/lancamentos.json` e `fotos/`.
+- `scripts/painel.py` traz do painel imobiliário (estoque publicado no GitHub Pages) os prédios da aba Lançamentos que a Murray não tem; grava `dados/painel.json` e `fotos/painel/`.
 - `scripts/gerar.py` gera `index.html` e `imoveis/<slug>/index.html` a partir dos dados e de `config.json`.
 - `.github/workflows/atualizar.yml` roda os dois a cada 3 dias e publica no GitHub Pages.
 

@@ -27,6 +27,7 @@ jobs:
           python-version: "3.12"
       - run: pip install pillow
       - run: python scripts/extrair.py
+      - run: python scripts/painel.py
       - run: python scripts/gerar.py
       - name: Salvar mudanças
         run: |

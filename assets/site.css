@@ -81,7 +81,7 @@ select:focus, input:focus { border-color: var(--preto); outline: none; }
 .duas { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 72px); }
 
 /* Filtros */
-.filtros { display: grid; grid-template-columns: repeat(6, 1fr) auto; gap: 12px; align-items: end; padding: 16px; background: var(--gelo); border-radius: var(--raio); }
+.filtros { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)) auto; gap: 12px; align-items: end; padding: 16px; background: var(--gelo); border-radius: var(--raio); }
 .filtros select { background: var(--branco); }
 .limpar { font: inherit; font-weight: 800; background: none; border: 0; text-decoration: underline; cursor: pointer; padding: 12px 4px; }
 .contagem { font-weight: 800; margin: 24px 0 16px; }
@@ -265,3 +265,8 @@ legend { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-sp
 .cartao__preco > div:first-child { min-width: 0; }
 .topo .botao { white-space: nowrap; }
 @media (max-width: 400px) { .assinatura span { letter-spacing: 0.08em; } .topo__in { gap: 12px; } }
+.cartao__vazio { width: 100%; height: 100%; background: var(--preto); display: grid; place-items: center; padding: 20px; }
+.cartao__vazio span { color: var(--amarelo); font-weight: 900; text-transform: uppercase; letter-spacing: -0.04em; font-size: 30px; line-height: 0.95; text-align: center; }
+.galeria--vazia { background: var(--preto); border-radius: var(--raio); aspect-ratio: 16 / 11; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; padding: 32px; text-align: center; }
+.galeria--vazia span { color: var(--amarelo); font-weight: 900; text-transform: uppercase; letter-spacing: -0.045em; font-size: clamp(36px, 5vw, 72px); line-height: 0.92; }
+.galeria--vazia p { color: rgba(255,255,255,.65); font-weight: 800; text-transform: uppercase; letter-spacing: 0.14em; font-size: 13px; margin: 0; }
