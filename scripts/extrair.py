@@ -273,7 +273,7 @@ def main():
     pasta_fotos = os.path.join(RAIZ, "fotos")
     ativos = {it["slug"] for it in itens}
     for p in os.listdir(pasta_fotos) if os.path.isdir(pasta_fotos) else []:
-        if p not in ativos and p != "painel":
+        if p not in ativos and p not in ("painel", "construtoras"):
             for f in os.listdir(os.path.join(pasta_fotos, p)):
                 os.remove(os.path.join(pasta_fotos, p, f))
             os.rmdir(os.path.join(pasta_fotos, p))
