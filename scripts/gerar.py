@@ -72,6 +72,15 @@ def wa(texto):
     return f"https://ig.me/m/{CFG['instagram']}"
 
 
+def telefone():
+    n = re.sub(r"\D", "", CFG.get("whatsapp", ""))
+    if len(n) == 11:
+        return f"({n[:2]}) {n[2:7]}-{n[7:]}"
+    if len(n) == 10:
+        return f"({n[:2]}) {n[2:6]}-{n[6:]}"
+    return n
+
+
 def dist_txt(it):
     d = distancia(it)
     return "Frente mar" if d == 0 else (f"{d} m do mar" if d < 9999 else "")
@@ -135,12 +144,13 @@ def rodape(prefixo):
   <div class="rodape__in">
     <div>
       <p class="rodape__nome">Carlos Cavalcanti</p>
-      <p class="rodape__linha">{e(CFG['creci'])} · @{e(CFG['instagram'])}</p>
+      <p class="rodape__linha">{e(CFG['creci'])} · @{e(CFG['instagram'])}{' · ' + e(telefone()) if telefone() else ''}</p>
       <p class="rodape__texto">Corretor em Praia Grande. Atendimento para lançamentos na planta e em obras, do primeiro contato à entrega das chaves.</p>
     </div>
     <div class="rodape__links">
       <a class="botao" href="{e(wa('Olá, Carlos! Quero ajuda para escolher um lançamento em Praia Grande.'))}" target="_blank" rel="noopener">Falar com o Carlos</a>
       <a href="https://www.instagram.com/{e(CFG['instagram'])}/" target="_blank" rel="noopener">Instagram @{e(CFG['instagram'])}</a>
+      {f'<a href="{e(wa("Olá, Carlos! Vi o site de lançamentos e quero falar com você."))}" target="_blank" rel="noopener">WhatsApp {e(telefone())}</a>' if telefone() else ''}
     </div>
   </div>
   <p class="rodape__nota">Valores e condições conferidos em {CONFERIDO}, conforme tabelas publicadas. Sujeitos a alteração e à disponibilidade das unidades. Imagens ilustrativas: divulgação das construtoras.</p>
