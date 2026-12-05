@@ -1,0 +1,5164 @@
+{
+ "conferido_em": "2026-12-05T10:23:51+00:00",
+ "lancamentos": [
+  {
+   "slug": "allure",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/allure/",
+   "fase": "Em obras",
+   "chamada": "Canto do Forte · 600 m do mar",
+   "nome": "Residencial Allure",
+   "subtitulo": "Lançamento a 600 m do mar no Canto do Forte, Praia Grande",
+   "local": "Canto do Forte, Praia Grande - SP · CEP 11700-700",
+   "bairro": "Canto do Forte",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "75 a 80 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Outubro / 2027",
+    "Distância do mar": "600 m",
+    "Registro de incorporação": "R.02/246.138"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 43.800",
+    "Mensais": "18 × R$ 3.650",
+    "Anuais": "2 × R$ 14.600",
+    "Chaves": "R$ 29.200",
+    "Saldo bancário": "R$ 562.100",
+    "Preço total anunciado": "R$ 730.000",
+    "Renda familiar necessária": "R$ 14.500 por mês"
+   },
+   "valores": {
+    "Entrada": 43800,
+    "Mensais": {
+     "qtd": 18,
+     "valor": 3650
+    },
+    "Anuais": {
+     "qtd": 2,
+     "valor": 14600
+    },
+    "Chaves": 29200,
+    "Saldo bancário": 562100,
+    "Preço total anunciado": 730000,
+    "Renda familiar necessária": 14500
+   },
+   "endereco": "Rua Otelo Rodrigues Franco, 493",
+   "cep": "11700-700",
+   "geo": {
+    "lat": -24.0135641,
+    "lng": -46.3977708
+   },
+   "preco_total": 730000,
+   "publicado_em": "2025-07-23T14:35:02+00:00",
+   "entrega_iso": "2027-10-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "75 a 80 m²",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 43.800",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "18 parcelas mensais",
+     "valor": "R$ 3.650",
+     "detalhe": "R$ 65.700 ao longo da obra, mais 2 parcelas anuais de R$ 14.600."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 29.200",
+     "detalhe": "Prevista para outubro de 2027."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 562.100",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Sendo 2 suítes + lavabo, de 75 m² a 80 m²"
+    },
+    {
+     "titulo": "Até 3 vagas",
+     "texto": "Vagas de garagem privativas"
+    },
+    {
+     "titulo": "Churrasqueira a carvão",
+     "texto": "Churrasqueira a carvão tradicional na varanda"
+    },
+    {
+     "titulo": "Elevador delivery",
+     "texto": "Elevador delivery até o seu andar"
+    },
+    {
+     "titulo": "Bike use",
+     "texto": "Bikes disponíveis para sua utilização"
+    },
+    {
+     "titulo": "Box privativo",
+     "texto": "Box privativo nos pavimentos de garagem"
+    },
+    {
+     "titulo": "Comércio",
+     "texto": "Comércio no térreo para os moradores"
+    }
+   ],
+   "entorno": [
+    "A apenas 600 metros do mar"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Allure?",
+     "resposta": "O Residencial Allure fica no Canto do Forte, em Praia Grande (SP), CEP 11700-700. Fica a 600 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Allure?",
+     "resposta": "A unidade de referência publicada custa R$ 730.000, com entrada de R$ 43.800. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Allure e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 43.800, 18 parcelas mensais de R$ 3.650, 2 parcelas anuais de R$ 14.600, R$ 29.200 na entrega das chaves e saldo de R$ 562.100 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Allure?",
+     "resposta": "O Allure tem apartamentos de 2 dormitórios, área privativa de 75 a 80 m², 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Allure?",
+     "resposta": "A entrega está prevista para outubro de 2027. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Allure?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 14.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Allure tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.02/246.138."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/07/Fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/07/allure-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/07/allure-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/07/allure-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/07/allure-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/07/allure-mapa-localizacao.jpg"
+   ],
+   "ordem": 23,
+   "fotos": [
+    "fotos/allure/01.jpg",
+    "fotos/allure/02.jpg",
+    "fotos/allure/03.jpg",
+    "fotos/allure/04.jpg",
+    "fotos/allure/05.jpg",
+    "fotos/allure/06.jpg"
+   ]
+  },
+  {
+   "slug": "araucarias",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/araucarias/",
+   "fase": "Em obras",
+   "chamada": "Jardim Imperador · Frente mar",
+   "nome": "Residencial Araucarias",
+   "subtitulo": "Lançamento frente mar no Jardim Imperador, Praia Grande",
+   "local": "Jardim Imperador, Praia Grande - SP · CEP 11702-200",
+   "bairro": "Jardim Imperador",
+   "valores_atualizados_em": "17/11/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "71 a 79 m²",
+    "Vagas": "2 vagas",
+    "Entrega prevista": "Fevereiro / 2027",
+    "Distância do mar": "Frente mar",
+    "Registro de incorporação": "R.01/234.037"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 102.968",
+    "Mensais": "120 × R$ 4.209",
+    "Chaves": "R$ 108.237",
+    "Preço total anunciado": "R$ 721.583"
+   },
+   "valores": {
+    "Entrada": 102968,
+    "Mensais": {
+     "qtd": 120,
+     "valor": 4209
+    },
+    "Chaves": 108237,
+    "Preço total anunciado": 721583
+   },
+   "endereco": "Avenida Presidente Kennedy, 16040",
+   "cep": "11702-200",
+   "geo": {
+    "lat": -24.062215,
+    "lng": -46.549907
+   },
+   "preco_total": 721583,
+   "publicado_em": "2024-02-19T18:19:23+00:00",
+   "entrega_iso": "2027-02-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "71 a 79 m²",
+     "vagas": "2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 102.968",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "120 parcelas mensais",
+     "valor": "R$ 4.209",
+     "detalhe": "R$ 505.080 ao longo da obra."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 108.237",
+     "detalhe": "Prevista para fevereiro de 2027."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": true,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Opções de 71 a 79 m², com vista mar"
+    },
+    {
+     "titulo": "2 Vagas de garagem",
+     "texto": "Comodidade para guardar os seus veículos"
+    },
+    {
+     "titulo": "Financiamento direto",
+     "texto": "Financiamento direto com a construtora no boleto, do começo ao fim"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Além do mar à sua frente, um lazer completo no empreendimento"
+    }
+   ],
+   "entorno": [
+    "De frente ao mar",
+    "Próximo aos principais comércios"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Araucarias?",
+     "resposta": "O Residencial Araucarias fica no Jardim Imperador, em Praia Grande (SP), CEP 11702-200. É frente mar."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Araucarias?",
+     "resposta": "A unidade de referência publicada custa R$ 721.583, com entrada de R$ 102.968. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Araucarias e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 102.968, 120 parcelas mensais de R$ 4.209 e R$ 108.237 na entrega das chaves. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Araucarias?",
+     "resposta": "O Araucarias tem apartamentos de 2 dormitórios, área privativa de 71 a 79 m², 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Araucarias?",
+     "resposta": "A entrega está prevista para fevereiro de 2027. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "O Araucarias tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/234.037."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/02/ARAUCARIAS.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/02/araucarias-fachada.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/02/araucarias-galeria-1.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/02/araucarias-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/02/araucarias-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/02/araucarias-mapa-localizacao.jpg"
+   ],
+   "ordem": 31,
+   "fotos": [
+    "fotos/araucarias/01.jpg",
+    "fotos/araucarias/02.jpg",
+    "fotos/araucarias/03.jpg",
+    "fotos/araucarias/04.jpg",
+    "fotos/araucarias/05.jpg",
+    "fotos/araucarias/06.jpg"
+   ]
+  },
+  {
+   "slug": "arcoli-4",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/arcoli-4/",
+   "fase": "Em obras",
+   "chamada": "Vila Mirim · 200 m do mar",
+   "nome": "Residencial Arcoli 4",
+   "subtitulo": "Lançamento a 200 m do mar na Vila Mirim, Praia Grande",
+   "local": "Vila Mirim, Praia Grande - SP · CEP 11704-690",
+   "bairro": "Vila Mirim",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "76 m²",
+    "Vagas": "1 vaga",
+    "Entrega prevista": "Agosto / 2026",
+    "Distância do mar": "200 m",
+    "Registro de incorporação": "R.01/233.145"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 25.000",
+    "Preço total anunciado": "R$ 500.200",
+    "Renda familiar necessária": "R$ 15.500 por mês"
+   },
+   "valores": {
+    "Entrada": 25000,
+    "Preço total anunciado": 500200,
+    "Renda familiar necessária": 15500
+   },
+   "endereco": "Rua Vinte e Três de Maio",
+   "cep": "11704-690",
+   "geo": {
+    "lat": -24.029957,
+    "lng": -46.484639
+   },
+   "preco_total": 500200,
+   "publicado_em": "2026-06-13T13:38:31+00:00",
+   "entrega_iso": "2026-08-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "76 m²",
+     "vagas": "1 vaga"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 25.000",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Sendo 1 ou 2 suítes, apartamentos amplos"
+    },
+    {
+     "titulo": "1 Vaga",
+     "texto": "Vagas de garagem livres"
+    },
+    {
+     "titulo": "Churrasqueira",
+     "texto": "Infra completa para churrasqueira"
+    },
+    {
+     "titulo": "Itens de lazer",
+     "texto": "Área de lazer entregue equipada e decorada"
+    },
+    {
+     "titulo": "Ar-condicionado",
+     "texto": "Infra para ar-condicionado entregue"
+    },
+    {
+     "titulo": "Caixa Econômica Federal",
+     "texto": "Obra assegurada e garantida pela Caixa Econômica Federal"
+    }
+   ],
+   "entorno": [
+    "A apenas 200 metros do mar",
+    "Perto do futuro novo shopping",
+    "Fácil acesso a São Paulo"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Arcoli 4?",
+     "resposta": "O Residencial Arcoli 4 fica na Vila Mirim, em Praia Grande (SP), CEP 11704-690. Fica a 200 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Arcoli 4?",
+     "resposta": "A unidade de referência publicada custa R$ 500.200, com entrada de R$ 25.000. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Arcoli 4 e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 25.000. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Arcoli 4?",
+     "resposta": "O Arcoli 4 tem apartamentos de 2 dormitórios, área privativa de 76 m², 1 vaga."
+    },
+    {
+     "pergunta": "Quando é a entrega do Arcoli 4?",
+     "resposta": "A entrega está prevista para agosto de 2026. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Arcoli 4?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 15.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Arcoli 4 tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/233.145."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/02/ARCOLI-4.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/arcoli-4-fachada.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/arcoli4-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/arcoli4-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/arcoli4-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/arcoli4-mapa-localizacao.jpg"
+   ],
+   "ordem": 10,
+   "fotos": [
+    "fotos/arcoli-4/01.jpg",
+    "fotos/arcoli-4/02.jpg",
+    "fotos/arcoli-4/03.jpg",
+    "fotos/arcoli-4/04.jpg",
+    "fotos/arcoli-4/05.jpg",
+    "fotos/arcoli-4/06.jpg"
+   ]
+  },
+  {
+   "slug": "atlantic-square",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/atlantic-square/",
+   "fase": "Em obras",
+   "chamada": "Guilhermina · 400 m do mar",
+   "nome": "Residencial Atlantic Square",
+   "subtitulo": "Lançamento a 400 m do mar na Guilhermina, Praia Grande",
+   "local": "Guilhermina, Praia Grande - SP · CEP 11702-140",
+   "bairro": "Guilhermina",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "78 a 89 m²",
+    "Vagas": "2 vagas",
+    "Entrega prevista": "Dezembro / 2028",
+    "Distância do mar": "400 m",
+    "Registro de incorporação": "R.01/248.447"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 28.997",
+    "Mensais": "34 × R$ 2.659",
+    "Anuais": "2 × R$ 13.501",
+    "Chaves": "R$ 40.504",
+    "Saldo bancário": "R$ 490.810",
+    "Preço total anunciado": "R$ 675.075",
+    "Renda familiar necessária": "R$ 15.000 por mês"
+   },
+   "valores": {
+    "Entrada": 28997,
+    "Mensais": {
+     "qtd": 34,
+     "valor": 2659
+    },
+    "Anuais": {
+     "qtd": 2,
+     "valor": 13501
+    },
+    "Chaves": 40504,
+    "Saldo bancário": 490810,
+    "Preço total anunciado": 675075,
+    "Renda familiar necessária": 15000
+   },
+   "endereco": "Rua Canadá, 185",
+   "cep": "11702-140",
+   "geo": {
+    "lat": -24.0116554,
+    "lng": -46.4304449
+   },
+   "preco_total": 675075,
+   "publicado_em": "2026-01-05T20:46:46+00:00",
+   "entrega_iso": "2028-12-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "78 a 89 m²",
+     "vagas": "2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 28.997",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "34 parcelas mensais",
+     "valor": "R$ 2.659",
+     "detalhe": "R$ 90.406 ao longo da obra, mais 2 parcelas anuais de R$ 13.501."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 40.504",
+     "detalhe": "Prevista para dezembro de 2028."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 490.810",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Sendo 2 suítes, varandas com churrasqueira e unidades de 78 a 89 m²"
+    },
+    {
+     "titulo": "2 Vagas",
+     "texto": "Vagas de garagem livres ou demarcadas"
+    },
+    {
+     "titulo": "Churrasqueira",
+     "texto": "Infra completa para churrasqueira"
+    },
+    {
+     "titulo": "Itens de lazer",
+     "texto": "Área de lazer entregue equipada e decorada"
+    },
+    {
+     "titulo": "Ar-condicionado",
+     "texto": "Infra para ar-condicionado entregue"
+    },
+    {
+     "titulo": "Caixa Econômica Federal",
+     "texto": "Obra assegurada e garantida pela Caixa Econômica Federal"
+    }
+   ],
+   "entorno": [
+    "A apenas 400 metros do mar",
+    "Fácil acesso a São Paulo",
+    "Diversas variedades próximas"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Atlantic Square?",
+     "resposta": "O Residencial Atlantic Square fica na Guilhermina, em Praia Grande (SP), CEP 11702-140. Fica a 400 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Atlantic Square?",
+     "resposta": "A unidade de referência publicada custa R$ 675.075, com entrada de R$ 28.997. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Atlantic Square e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 28.997, 34 parcelas mensais de R$ 2.659, 2 parcelas anuais de R$ 13.501, R$ 40.504 na entrega das chaves e saldo de R$ 490.810 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Atlantic Square?",
+     "resposta": "O Atlantic Square tem apartamentos de 2 dormitórios, área privativa de 78 a 89 m², 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Atlantic Square?",
+     "resposta": "A entrega está prevista para dezembro de 2028. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Atlantic Square?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 15.000. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Atlantic Square tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/248.447."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/01/Atlantic-Square.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/01/atlantic-square-fachada-scaled.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/01/atlanticsquare-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/01/atlanticsquare-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/01/atlanticsquare-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/01/atlanticsquare-mapa-localizacao.jpg"
+   ],
+   "ordem": 15,
+   "fotos": [
+    "fotos/atlantic-square/01.jpg",
+    "fotos/atlantic-square/02.jpg",
+    "fotos/atlantic-square/03.jpg",
+    "fotos/atlantic-square/04.jpg",
+    "fotos/atlantic-square/05.jpg",
+    "fotos/atlantic-square/06.jpg"
+   ]
+  },
+  {
+   "slug": "residencial-azure",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/residencial-azure/",
+   "fase": "Em obras",
+   "chamada": "Guilhermina · 800 m do mar",
+   "nome": "Residencial Azure",
+   "subtitulo": "Lançamento a 800 m do mar na Guilhermina, Praia Grande",
+   "local": "Guilhermina, Praia Grande - SP · CEP 11701-390",
+   "bairro": "Guilhermina",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "71 a 82 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Julho / 2028",
+    "Distância do mar": "800 m",
+    "Registro de incorporação": "R.02/241.410"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 40.430",
+    "Mensais": "24 × R$ 2.740",
+    "Anuais": "2 × R$ 8.220",
+    "Chaves": "R$ 49.210",
+    "Saldo bancário": "R$ 333.500",
+    "Preço total anunciado": "R$ 505.340",
+    "Renda familiar necessária": "R$ 12.000 por mês"
+   },
+   "valores": {
+    "Entrada": 40430,
+    "Mensais": {
+     "qtd": 24,
+     "valor": 2740
+    },
+    "Anuais": {
+     "qtd": 2,
+     "valor": 8220
+    },
+    "Chaves": 49210,
+    "Saldo bancário": 333500,
+    "Preço total anunciado": 505340,
+    "Renda familiar necessária": 12000
+   },
+   "endereco": "Rua Praia dos Sonhos, 109",
+   "cep": "11701-390",
+   "geo": {
+    "lat": -24.0057891,
+    "lng": -46.41985
+   },
+   "preco_total": 505340,
+   "publicado_em": "2025-09-11T20:23:39+00:00",
+   "entrega_iso": "2028-07-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "71 a 82 m²",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 40.430",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "24 parcelas mensais",
+     "valor": "R$ 2.740",
+     "detalhe": "R$ 65.760 ao longo da obra, mais 2 parcelas anuais de R$ 8.220."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 49.210",
+     "detalhe": "Prevista para julho de 2028."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 333.500",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Sendo 1 suíte + banheiro social, de 71 m² a 82 m²"
+    },
+    {
+     "titulo": "1 e 2 Vagas",
+     "texto": "Vagas de garagem coletivas"
+    },
+    {
+     "titulo": "Churrasqueira a carvão",
+     "texto": "Churrasqueira a carvão tradicional na varanda"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Lazer na cobertura"
+    },
+    {
+     "titulo": "Solarium",
+     "texto": "Solarium exclusivo no terraço"
+    },
+    {
+     "titulo": "Box privativo",
+     "texto": "Box privativo nos pavimentos de garagem"
+    },
+    {
+     "titulo": "Deck na piscina",
+     "texto": "Espaço gourmet na piscina"
+    }
+   ],
+   "entorno": [
+    "Área segura, ao lado do Exército",
+    "Na rua do Oxxo e do Carrefour",
+    "A apenas 600 metros do mar"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Azure?",
+     "resposta": "O Residencial Azure fica na Guilhermina, em Praia Grande (SP), CEP 11701-390. Fica a 800 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Azure?",
+     "resposta": "A unidade de referência publicada custa R$ 505.340, com entrada de R$ 40.430. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Azure e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 40.430, 24 parcelas mensais de R$ 2.740, 2 parcelas anuais de R$ 8.220, R$ 49.210 na entrega das chaves e saldo de R$ 333.500 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Azure?",
+     "resposta": "O Azure tem apartamentos de 2 dormitórios, área privativa de 71 a 82 m², 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Azure?",
+     "resposta": "A entrega está prevista para julho de 2028. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Azure?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 12.000. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Azure tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.02/241.410."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/09/Fachada-Azure.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/09/azure-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/09/azure-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/09/azure-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/09/azure-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/09/azure-mapa-localizacao.jpg"
+   ],
+   "ordem": 22,
+   "fotos": [
+    "fotos/residencial-azure/01.jpg",
+    "fotos/residencial-azure/02.jpg",
+    "fotos/residencial-azure/03.jpg",
+    "fotos/residencial-azure/04.jpg",
+    "fotos/residencial-azure/05.jpg",
+    "fotos/residencial-azure/06.jpg"
+   ]
+  },
+  {
+   "slug": "cabernet",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/cabernet/",
+   "fase": "Em obras",
+   "chamada": "Vila Mirim · 60 m do mar",
+   "nome": "Residencial Cabernet",
+   "subtitulo": "Lançamento a 60 m do mar na Vila Mirim, Praia Grande",
+   "local": "Vila Mirim, Praia Grande - SP · CEP 11704-760",
+   "bairro": "Vila Mirim",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "75 a 80 m²",
+    "Vagas": "1 vaga",
+    "Entrega prevista": "Dezembro / 2029",
+    "Distância do mar": "60 m",
+    "Registro de incorporação": "R.01/249.442"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 52.813",
+    "Mensais": "38 × R$ 2.362",
+    "Anuais": "3 × R$ 13.093",
+    "Saldo bancário": "R$ 392.801",
+    "Preço total anunciado": "R$ 561.145",
+    "Renda familiar necessária": "R$ 16.000 por mês"
+   },
+   "valores": {
+    "Entrada": 52813,
+    "Mensais": {
+     "qtd": 38,
+     "valor": 2362
+    },
+    "Anuais": {
+     "qtd": 3,
+     "valor": 13093
+    },
+    "Saldo bancário": 392801,
+    "Preço total anunciado": 561145,
+    "Renda familiar necessária": 16000
+   },
+   "endereco": "Rua Aldo Coli, 67",
+   "cep": "11704-760",
+   "geo": {
+    "lat": -24.03313,
+    "lng": -46.4857
+   },
+   "preco_total": 561145,
+   "publicado_em": "2026-05-10T23:59:57+00:00",
+   "entrega_iso": "2029-12-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "75 a 80 m²",
+     "vagas": "1 vaga"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 52.813",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "38 parcelas mensais",
+     "valor": "R$ 2.362",
+     "detalhe": "R$ 89.756 ao longo da obra, mais 3 parcelas anuais de R$ 13.093."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 392.801",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Com 2 suítes, todas as unidades com vista mar"
+    },
+    {
+     "titulo": "1 Vaga de garagem",
+     "texto": "Comodidade para guardar os seus veículos"
+    },
+    {
+     "titulo": "Financiamento bancário",
+     "texto": "Após o empreendimento ficar pronto, você escolhe o melhor banco para financiar"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Diversos itens de lazer pensados para o seu dia a dia"
+    }
+   ],
+   "entorno": [
+    "A apenas 60 metros do mar",
+    "Próximo ao futuro shopping da cidade"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Cabernet?",
+     "resposta": "O Residencial Cabernet fica na Vila Mirim, em Praia Grande (SP), CEP 11704-760. Fica a 60 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Cabernet?",
+     "resposta": "A unidade de referência publicada custa R$ 561.145, com entrada de R$ 52.813. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Cabernet e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 52.813, 38 parcelas mensais de R$ 2.362, 3 parcelas anuais de R$ 13.093 e saldo de R$ 392.801 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Cabernet?",
+     "resposta": "O Cabernet tem apartamentos de 2 dormitórios, área privativa de 75 a 80 m², 1 vaga."
+    },
+    {
+     "pergunta": "Quando é a entrega do Cabernet?",
+     "resposta": "A entrega está prevista para dezembro de 2029. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Cabernet?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 16.000. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Cabernet tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/249.442."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/Cabernet.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/cabernet-fachada.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/cabernet-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/cabernet-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/cabernet-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/cabernet-mapa-localizacao.jpg"
+   ],
+   "ordem": 11,
+   "fotos": [
+    "fotos/cabernet/01.jpg",
+    "fotos/cabernet/02.jpg",
+    "fotos/cabernet/03.jpg",
+    "fotos/cabernet/04.jpg",
+    "fotos/cabernet/05.jpg",
+    "fotos/cabernet/06.jpg"
+   ]
+  },
+  {
+   "slug": "copenhagen",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/copenhagen/",
+   "fase": "Em obras",
+   "chamada": "Canto do Forte · 350 m do mar",
+   "nome": "Residencial Copenhagen",
+   "subtitulo": "Lançamento a 350 m do mar no Canto do Forte, Praia Grande",
+   "local": "Canto do Forte, Praia Grande - SP · CEP 11700-140",
+   "bairro": "Canto do Forte",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 ou 3 dormitórios",
+    "Área privativa": "99 a 143 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Novembro / 2029",
+    "Distância do mar": "350 m",
+    "Registro de incorporação": "R.01/252.487"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 72.152",
+    "Mensais": "36 × R$ 2.505",
+    "Anuais": "3 × R$ 15.031",
+    "Chaves": "R$ 72.152",
+    "Saldo bancário": "R$ 622.311",
+    "Preço total anunciado": "R$ 901.900",
+    "Renda familiar necessária": "R$ 25.000 por mês"
+   },
+   "valores": {
+    "Entrada": 72152,
+    "Mensais": {
+     "qtd": 36,
+     "valor": 2505
+    },
+    "Anuais": {
+     "qtd": 3,
+     "valor": 15031
+    },
+    "Chaves": 72152,
+    "Saldo bancário": 622311,
+    "Preço total anunciado": 901900,
+    "Renda familiar necessária": 25000
+   },
+   "endereco": "Avenida Marechal Maurício José Cardoso",
+   "cep": "11700-140",
+   "geo": {
+    "lat": -24.010469,
+    "lng": -46.408941
+   },
+   "preco_total": 901900,
+   "publicado_em": "2026-09-24T18:04:03+00:00",
+   "entrega_iso": "2029-11-01",
+   "tipologias": [
+    {
+     "tipologia": "2 ou 3 dormitórios",
+     "area": "99 a 143 m²",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 72.152",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "36 parcelas mensais",
+     "valor": "R$ 2.505",
+     "detalhe": "R$ 90.180 ao longo da obra, mais 3 parcelas anuais de R$ 15.031."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 72.152",
+     "detalhe": "Prevista para novembro de 2029."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 622.311",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [
+    "Saldo pago por financiamento bancário após a entrega das chaves."
+   ],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 ou 3 Dormitórios",
+     "texto": "Plantas exclusivas de 99 a 143 m²"
+    },
+    {
+     "titulo": "1 ou 2 Vagas de garagem",
+     "texto": "Vagas de garagem demarcadas"
+    },
+    {
+     "titulo": "Aquecimento a gás",
+     "texto": "Conforto para o seu dia a dia"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Entregue equipado e decorado sem custo adicional"
+    }
+   ],
+   "entorno": [
+    "No coração do bairro Canto do Forte",
+    "A apenas 350 metros do mar"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Copenhagen?",
+     "resposta": "O Residencial Copenhagen fica no Canto do Forte, em Praia Grande (SP), CEP 11700-140. Fica a 350 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Copenhagen?",
+     "resposta": "A unidade de referência publicada custa R$ 901.900, com entrada de R$ 72.152. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Copenhagen e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 72.152, 36 parcelas mensais de R$ 2.505, 3 parcelas anuais de R$ 15.031, R$ 72.152 na entrega das chaves e saldo de R$ 622.311 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Copenhagen?",
+     "resposta": "O Copenhagen tem apartamentos de 2 ou 3 dormitórios, área privativa de 99 a 143 m², 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Copenhagen?",
+     "resposta": "A entrega está prevista para novembro de 2029. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Como é o financiamento do Copenhagen?",
+     "resposta": "O saldo é pago com financiamento bancário na entrega das chaves, sujeito à aprovação de crédito. Durante a obra você paga a entrada e as parcelas direto à construtora."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Copenhagen?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 25.000. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Copenhagen tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/252.487."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/Copenhagen.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/copenhagen-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/copenhagen-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/copenhagen-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/copenhagen-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/copenhagen-mapa-localizacao.webp"
+   ],
+   "ordem": 2,
+   "fotos": [
+    "fotos/copenhagen/01.jpg",
+    "fotos/copenhagen/02.jpg",
+    "fotos/copenhagen/03.jpg",
+    "fotos/copenhagen/04.jpg",
+    "fotos/copenhagen/05.jpg",
+    "fotos/copenhagen/06.jpg"
+   ]
+  },
+  {
+   "slug": "costa-del-mare",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/costa-del-mare/",
+   "fase": "Em obras",
+   "chamada": "Aviação · Frente mar",
+   "nome": "Residencial Costa Del Mare",
+   "subtitulo": "Lançamento frente mar na Aviação, Praia Grande",
+   "local": "Aviação, Praia Grande - SP · CEP 11702-390",
+   "bairro": "Aviação",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 ou 3 dormitórios",
+    "Área privativa": "93 a 171 m²",
+    "Vagas": "1, 2 ou 3 vagas",
+    "Entrega prevista": "Agosto / 2029",
+    "Distância do mar": "Frente mar",
+    "Registro de incorporação": "R.01/241.285"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 94.500",
+    "Mensais": "40 × R$ 2.362",
+    "Chaves": "R$ 94.500",
+    "Saldo bancário": "R$ 661.500",
+    "Preço total anunciado": "R$ 945.000",
+    "Renda familiar necessária": "R$ 23.000 por mês"
+   },
+   "valores": {
+    "Entrada": 94500,
+    "Mensais": {
+     "qtd": 40,
+     "valor": 2362
+    },
+    "Chaves": 94500,
+    "Saldo bancário": 661500,
+    "Preço total anunciado": 945000,
+    "Renda familiar necessária": 23000
+   },
+   "endereco": "Avenida Jorge Hagge, 41",
+   "cep": "11702-390",
+   "geo": {
+    "lat": -24.017311,
+    "lng": -46.437428
+   },
+   "preco_total": 945000,
+   "publicado_em": "2025-10-17T17:50:01+00:00",
+   "entrega_iso": "2029-08-01",
+   "tipologias": [
+    {
+     "tipologia": "2 ou 3 dormitórios",
+     "area": "93 a 171 m²",
+     "vagas": "1, 2 ou 3 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 94.500",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "40 parcelas mensais",
+     "valor": "R$ 2.362",
+     "detalhe": "R$ 94.480 ao longo da obra."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 94.500",
+     "detalhe": "Prevista para agosto de 2029."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 661.500",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 e 3 Dorms",
+     "texto": "Você escolhe, entre plantas de 93 m² a 171 m²"
+    },
+    {
+     "titulo": "Até 3 vagas",
+     "texto": "Vagas de garagem privativas"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Piscina, sauna, terraço, espaço pet, academia, salão de festas, jogos e muito mais"
+    }
+   ],
+   "entorno": [
+    "Empreendimento frente ao mar",
+    "Próximo ao centro comercial"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Costa Del Mare?",
+     "resposta": "O Residencial Costa Del Mare fica na Aviação, em Praia Grande (SP), CEP 11702-390. É frente mar."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Costa Del Mare?",
+     "resposta": "A unidade de referência publicada custa R$ 945.000, com entrada de R$ 94.500. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Costa Del Mare e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 94.500, 40 parcelas mensais de R$ 2.362, R$ 94.500 na entrega das chaves e saldo de R$ 661.500 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Costa Del Mare?",
+     "resposta": "O Costa Del Mare tem apartamentos de 2 ou 3 dormitórios, área privativa de 93 a 171 m², 1, 2 ou 3 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Costa Del Mare?",
+     "resposta": "A entrega está prevista para agosto de 2029. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Costa Del Mare?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 23.000. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Costa Del Mare tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/241.285."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/10/Costa-Del-Mare.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/10/costa-del-mare-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/10/costadelmare-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/10/costadelmare-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/10/costadelmare-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/10/costadelmare-mapa-localizacao.jpg"
+   ],
+   "ordem": 20,
+   "fotos": [
+    "fotos/costa-del-mare/01.jpg",
+    "fotos/costa-del-mare/02.jpg",
+    "fotos/costa-del-mare/03.jpg",
+    "fotos/costa-del-mare/04.jpg",
+    "fotos/costa-del-mare/05.jpg",
+    "fotos/costa-del-mare/06.jpg"
+   ]
+  },
+  {
+   "slug": "grena",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/grena/",
+   "fase": "Em obras",
+   "chamada": "Caiçara · 200 m do mar",
+   "nome": "Residencial Grena",
+   "subtitulo": "Lançamento a 200 m do mar no Caiçara, Praia Grande",
+   "local": "Caiçara, Praia Grande - SP · CEP 11706-320",
+   "bairro": "Caiçara",
+   "valores_atualizados_em": "11/11/2026",
+   "ficha": {
+    "Dormitórios": "1 ou 2 dormitórios",
+    "Área privativa": "75 m²",
+    "Vagas": "1 vaga",
+    "Entrega prevista": "Março / 2027",
+    "Distância do mar": "200 m",
+    "Registro de incorporação": "R.01/239.044"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 64.500",
+    "Mensais": "10 × R$ 3.225",
+    "Chaves": "R$ 45.150",
+    "Saldo bancário": "R$ 503.100",
+    "Preço total anunciado": "R$ 645.000",
+    "Renda familiar necessária": "R$ 17.000 por mês"
+   },
+   "valores": {
+    "Entrada": 64500,
+    "Mensais": {
+     "qtd": 10,
+     "valor": 3225
+    },
+    "Chaves": 45150,
+    "Saldo bancário": 503100,
+    "Preço total anunciado": 645000,
+    "Renda familiar necessária": 17000
+   },
+   "endereco": "Rua Jornalista Assis Chateaubriand, 65",
+   "cep": "11706-320",
+   "geo": {
+    "lat": -24.0481572,
+    "lng": -46.5265381
+   },
+   "preco_total": 645000,
+   "publicado_em": "2024-02-19T15:33:19+00:00",
+   "entrega_iso": "2027-03-01",
+   "tipologias": [
+    {
+     "tipologia": "1 ou 2 dormitórios",
+     "area": "75 m²",
+     "vagas": "1 vaga"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 64.500",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "10 parcelas mensais",
+     "valor": "R$ 3.225",
+     "detalhe": "R$ 32.250 ao longo da obra."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 45.150",
+     "detalhe": "Prevista para março de 2027."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 503.100",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Com 2 suítes, 75 m²"
+    },
+    {
+     "titulo": "1 Vaga de garagem",
+     "texto": "Comodidade para guardar os seus veículos"
+    },
+    {
+     "titulo": "Financiamento bancário",
+     "texto": "Após o empreendimento ficar pronto, você escolhe o melhor banco para financiar"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Diversos itens de lazer pensados para o seu dia a dia"
+    }
+   ],
+   "entorno": [
+    "A apenas 200 metros do mar",
+    "Próximo à Feirinha do Caiçara"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Grena?",
+     "resposta": "O Residencial Grena fica no Caiçara, em Praia Grande (SP), CEP 11706-320. Fica a 200 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Grena?",
+     "resposta": "A unidade de referência publicada custa R$ 645.000, com entrada de R$ 64.500. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Grena e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 64.500, 10 parcelas mensais de R$ 3.225, R$ 45.150 na entrega das chaves e saldo de R$ 503.100 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Grena?",
+     "resposta": "O Grena tem apartamentos de 1 ou 2 dormitórios, área privativa de 75 m², 1 vaga."
+    },
+    {
+     "pergunta": "Quando é a entrega do Grena?",
+     "resposta": "A entrega está prevista para março de 2027. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Grena?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 17.000. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Grena tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/239.044."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/02/GRENA.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/02/grena-fachada.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/02/grena-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/02/grena-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/02/grena-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/02/grena-mapa-localizacao.jpg"
+   ],
+   "ordem": 32,
+   "fotos": [
+    "fotos/grena/01.jpg",
+    "fotos/grena/02.jpg",
+    "fotos/grena/03.jpg",
+    "fotos/grena/04.jpg",
+    "fotos/grena/05.jpg",
+    "fotos/grena/06.jpg"
+   ]
+  },
+  {
+   "slug": "house-garden",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/house-garden/",
+   "fase": "Em obras",
+   "chamada": "Canto do Forte · 950 m do mar",
+   "nome": "Residencial House Garden",
+   "subtitulo": "Lançamento a 950 m do mar no Canto do Forte, Praia Grande",
+   "local": "Canto do Forte, Praia Grande - SP · CEP 11700-250",
+   "bairro": "Canto do Forte",
+   "valores_atualizados_em": "11/11/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "72 a 73 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Março / 2028",
+    "Distância do mar": "950 m",
+    "Registro de incorporação": "R.01/244.299"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 67.200",
+    "Mensais": "24 × R$ 2.986",
+    "Anuais": "2 × R$ 19.600",
+    "Saldo bancário": "R$ 364.000",
+    "Preço total anunciado": "R$ 560.000",
+    "Renda familiar necessária": "R$ 15.500 por mês"
+   },
+   "valores": {
+    "Entrada": 67200,
+    "Mensais": {
+     "qtd": 24,
+     "valor": 2986
+    },
+    "Anuais": {
+     "qtd": 2,
+     "valor": 19600
+    },
+    "Saldo bancário": 364000,
+    "Preço total anunciado": 560000,
+    "Renda familiar necessária": 15500
+   },
+   "endereco": "Avenida Marechal Hermes, 900",
+   "cep": "11700-250",
+   "geo": {
+    "lat": -24.0055165,
+    "lng": -46.4051246
+   },
+   "preco_total": 560000,
+   "publicado_em": "2025-06-26T03:11:37+00:00",
+   "entrega_iso": "2028-03-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "72 a 73 m²",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 67.200",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "24 parcelas mensais",
+     "valor": "R$ 2.986",
+     "detalhe": "R$ 71.664 ao longo da obra, mais 2 parcelas anuais de R$ 19.600."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 364.000",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Sendo 1 suíte, de 72 m² e 73 m²"
+    },
+    {
+     "titulo": "Até 2 vagas",
+     "texto": "Vagas de garagem livres ou demarcadas"
+    },
+    {
+     "titulo": "Churrasqueira",
+     "texto": "Entregue com churrasqueira elétrica e ponto de gás"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Lazer completo na cobertura para sua família"
+    },
+    {
+     "titulo": "Ar-condicionado",
+     "texto": "Infra para ar-condicionado entregue"
+    },
+    {
+     "titulo": "Fachada",
+     "texto": "Sofisticada fachada em LED"
+    },
+    {
+     "titulo": "Bike share",
+     "texto": "Bicicletas disponíveis para uso dos moradores"
+    }
+   ],
+   "entorno": [
+    "Ciclovia e infraestrutura completa",
+    "Próximo a bares e supermercados",
+    "A 950 metros do mar"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial House Garden?",
+     "resposta": "O Residencial House Garden fica no Canto do Forte, em Praia Grande (SP), CEP 11700-250. Fica a 950 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no House Garden?",
+     "resposta": "A unidade de referência publicada custa R$ 560.000, com entrada de R$ 67.200. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do House Garden e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 67.200, 24 parcelas mensais de R$ 2.986, 2 parcelas anuais de R$ 19.600 e saldo de R$ 364.000 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do House Garden?",
+     "resposta": "O House Garden tem apartamentos de 2 dormitórios, área privativa de 72 a 73 m², 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do House Garden?",
+     "resposta": "A entrega está prevista para março de 2028. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no House Garden?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 15.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O House Garden tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/244.299."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/06/fachada-house-garden.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/06/house-garden-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/06/housegarden-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/06/housegarden-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/06/housegarden-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/06/housegarden-mapa-localizacao.jpg"
+   ],
+   "ordem": 24,
+   "fotos": [
+    "fotos/house-garden/01.jpg",
+    "fotos/house-garden/02.jpg",
+    "fotos/house-garden/03.jpg",
+    "fotos/house-garden/04.jpg",
+    "fotos/house-garden/05.jpg",
+    "fotos/house-garden/06.jpg"
+   ]
+  },
+  {
+   "slug": "ilha-do-forte",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/ilha-do-forte/",
+   "fase": "Em obras",
+   "chamada": "Canto do Forte · 350 m do mar",
+   "nome": "Residencial Ilha do Forte",
+   "subtitulo": "Lançamento a 350 m do mar no Canto do Forte, Praia Grande",
+   "local": "Canto do Forte, Praia Grande - SP · CEP 11700-440",
+   "bairro": "Canto do Forte",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "56 a 69 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Julho / 2027",
+    "Distância do mar": "350 m",
+    "Registro de incorporação": "R.04/243.752"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 120.000",
+    "Mensais": "96 × R$ 4.468",
+    "Chaves": "R$ 120.000",
+    "Preço total anunciado": "R$ 669.000"
+   },
+   "valores": {
+    "Entrada": 120000,
+    "Mensais": {
+     "qtd": 96,
+     "valor": 4468
+    },
+    "Chaves": 120000,
+    "Preço total anunciado": 669000
+   },
+   "endereco": "Rua General Humberto de Souza Mello, 149",
+   "cep": "11700-440",
+   "geo": {
+    "lat": -24.011122,
+    "lng": -46.401241
+   },
+   "preco_total": 669000,
+   "publicado_em": "2025-10-28T17:22:02+00:00",
+   "entrega_iso": "2027-07-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "56 a 69 m²",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 120.000",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "96 parcelas mensais",
+     "valor": "R$ 4.468",
+     "detalhe": "R$ 428.928 ao longo da obra."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 120.000",
+     "detalhe": "Prevista para julho de 2027."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dorms",
+     "texto": "Você escolhe, entre plantas de 56 m² a 69 m²"
+    },
+    {
+     "titulo": "Até 2 vagas",
+     "texto": "1 ou 2 vagas de garagem"
+    },
+    {
+     "titulo": "Boleto",
+     "texto": "Financiamento direto com a construtora, sem envolver bancos"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Piscina, academia, salão de festas, brinquedoteca e muito mais"
+    },
+    {
+     "titulo": "Correção das parcelas",
+     "texto": "Parcelas corrigidas pelo INCC durante a obra e 1% a.m. após a obra"
+    }
+   ],
+   "entorno": [
+    "A 350 metros do mar",
+    "Próximo à Marechal Mallet",
+    "Próximo ao centro comercial"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Ilha do Forte?",
+     "resposta": "O Residencial Ilha do Forte fica no Canto do Forte, em Praia Grande (SP), CEP 11700-440. Fica a 350 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Ilha do Forte?",
+     "resposta": "A unidade de referência publicada custa R$ 669.000, com entrada de R$ 120.000. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Ilha do Forte e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 120.000, 96 parcelas mensais de R$ 4.468 e R$ 120.000 na entrega das chaves. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Ilha do Forte?",
+     "resposta": "O Ilha do Forte tem apartamentos de 2 dormitórios, área privativa de 56 a 69 m², 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Ilha do Forte?",
+     "resposta": "A entrega está prevista para julho de 2027. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "O Ilha do Forte tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.04/243.752."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/10/Ilha-do-Forte.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/10/ilha-do-forte-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/10/ilhadoforte-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/10/ilhadoforte-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/10/ilhadoforte-mapa-localizacao.jpg"
+   ],
+   "ordem": 19,
+   "fotos": [
+    "fotos/ilha-do-forte/01.jpg",
+    "fotos/ilha-do-forte/02.jpg",
+    "fotos/ilha-do-forte/03.jpg",
+    "fotos/ilha-do-forte/04.jpg",
+    "fotos/ilha-do-forte/05.jpg"
+   ]
+  },
+  {
+   "slug": "infinity",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/infinity/",
+   "fase": "Em obras",
+   "chamada": "Guilhermina · 500 m do mar",
+   "nome": "Residencial Infinity",
+   "subtitulo": "Lançamento a 500 m do mar na Guilhermina, Praia Grande",
+   "local": "Guilhermina, Praia Grande - SP · CEP 11701-850",
+   "bairro": "Guilhermina",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "Sob consulta",
+    "Vagas": "1 vaga",
+    "Entrega prevista": "Novembro / 2028",
+    "Distância do mar": "500 m",
+    "Registro de incorporação": "R.01/246.891"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 29.900",
+    "Mensais": "30 × R$ 2.967",
+    "Anuais": "2 × R$ 9.452",
+    "Chaves": "R$ 30.447",
+    "Saldo bancário": "R$ 405.205",
+    "Preço total anunciado": "R$ 573.480",
+    "Renda familiar necessária": "R$ 14.500 por mês"
+   },
+   "valores": {
+    "Entrada": 29900,
+    "Mensais": {
+     "qtd": 30,
+     "valor": 2967
+    },
+    "Anuais": {
+     "qtd": 2,
+     "valor": 9452
+    },
+    "Chaves": 30447,
+    "Saldo bancário": 405205,
+    "Preço total anunciado": 573480,
+    "Renda familiar necessária": 14500
+   },
+   "endereco": "Rua Bolívia, 515",
+   "cep": "11701-850",
+   "geo": {
+    "lat": -24.0094738,
+    "lng": -46.425548
+   },
+   "preco_total": 573480,
+   "publicado_em": "2025-09-18T00:01:32+00:00",
+   "entrega_iso": "2028-11-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "Sob consulta",
+     "vagas": "1 vaga"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 29.900",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "30 parcelas mensais",
+     "valor": "R$ 2.967",
+     "detalhe": "R$ 89.010 ao longo da obra, mais 2 parcelas anuais de R$ 9.452."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 30.447",
+     "detalhe": "Prevista para novembro de 2028."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 405.205",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Sendo 1 ou 2 suítes"
+    },
+    {
+     "titulo": "No coração da Guilhermina",
+     "texto": "Ao lado da Rua Fumio Miyazi, com Mini Extra, Padaria Pamer e diversos restaurantes"
+    },
+    {
+     "titulo": "Vagas livres",
+     "texto": "Vagas de garagem demarcadas ou coletivas"
+    },
+    {
+     "titulo": "Churrasqueira a carvão",
+     "texto": "Churrasqueira a carvão tradicional na varanda"
+    },
+    {
+     "titulo": "Lazer na cobertura",
+     "texto": "Lazer já entregue mobiliado pela construtora"
+    },
+    {
+     "titulo": "Mini mercado ou empório",
+     "texto": "No térreo, para os moradores"
+    }
+   ],
+   "entorno": [
+    "A 2 quadras da Av. Guilhermina",
+    "A apenas 6 minutos do shopping",
+    "Próximo aos futuros Hard Rock Café e CT do Santos"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Infinity?",
+     "resposta": "O Residencial Infinity fica na Guilhermina, em Praia Grande (SP), CEP 11701-850. Fica a 500 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Infinity?",
+     "resposta": "A unidade de referência publicada custa R$ 573.480, com entrada de R$ 29.900. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Infinity e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 29.900, 30 parcelas mensais de R$ 2.967, 2 parcelas anuais de R$ 9.452, R$ 30.447 na entrega das chaves e saldo de R$ 405.205 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Infinity?",
+     "resposta": "O Infinity tem apartamentos de 2 dormitórios, 1 vaga."
+    },
+    {
+     "pergunta": "Quando é a entrega do Infinity?",
+     "resposta": "A entrega está prevista para novembro de 2028. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Infinity?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 14.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Infinity tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/246.891."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/09/Fachada-Infinity.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/09/infinity-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/09/infinity-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/09/infinity-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/09/infinity-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/09/infinity-mapa-localizacao.jpg"
+   ],
+   "ordem": 21,
+   "fotos": [
+    "fotos/infinity/01.jpg",
+    "fotos/infinity/02.jpg",
+    "fotos/infinity/03.jpg",
+    "fotos/infinity/04.jpg",
+    "fotos/infinity/05.jpg",
+    "fotos/infinity/06.jpg"
+   ]
+  },
+  {
+   "slug": "jequitiba",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/jequitiba/",
+   "fase": "Em obras",
+   "chamada": "Canto do Forte · 750 m do mar",
+   "nome": "Residencial Jequitibá",
+   "subtitulo": "Lançamento a 750 m do mar no Canto do Forte, Praia Grande",
+   "local": "Canto do Forte, Praia Grande - SP · CEP 11700-650",
+   "bairro": "Canto do Forte",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "3 dormitórios",
+    "Área privativa": "127 a 134 m²",
+    "Vagas": "2 vagas",
+    "Entrega prevista": "Agosto / 2028",
+    "Distância do mar": "750 m",
+    "Registro de incorporação": "R.01/165.406"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 191.760",
+    "Mensais": "120 × R$ 7.457",
+    "Chaves": "R$ 81.761",
+    "Preço total anunciado": "R$ 1.278.400"
+   },
+   "valores": {
+    "Entrada": 191760,
+    "Mensais": {
+     "qtd": 120,
+     "valor": 7457
+    },
+    "Chaves": 81761,
+    "Preço total anunciado": 1278400
+   },
+   "endereco": "Avenida Costa Machado, 705",
+   "cep": "11700-650",
+   "geo": {
+    "lat": -24.01057,
+    "lng": -46.39626
+   },
+   "preco_total": 1278400,
+   "publicado_em": "2026-05-06T20:49:48+00:00",
+   "entrega_iso": "2028-08-01",
+   "tipologias": [
+    {
+     "tipologia": "3 dormitórios",
+     "area": "127 a 134 m²",
+     "vagas": "2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 191.760",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "120 parcelas mensais",
+     "valor": "R$ 7.457",
+     "detalhe": "R$ 894.840 ao longo da obra."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 81.761",
+     "detalhe": "Prevista para agosto de 2028."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": true,
+   "diferenciais": [
+    {
+     "titulo": "3 Dormitórios",
+     "texto": "Opções de 112 a 129 m²"
+    },
+    {
+     "titulo": "2 Vagas de garagem",
+     "texto": "Comodidade para guardar os seus veículos"
+    },
+    {
+     "titulo": "Aquecimento a gás",
+     "texto": "Pensado para um dia a dia mais confortável"
+    },
+    {
+     "titulo": "Financiamento direto",
+     "texto": "Com a menor correção do mercado: índice da poupança"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Cobertura com lazer completo"
+    }
+   ],
+   "entorno": [
+    "A apenas 750 metros do mar",
+    "Na Avenida Costa Machado",
+    "A apenas 5 minutos do Litoral Plaza Shopping"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Jequitibá?",
+     "resposta": "O Residencial Jequitibá fica no Canto do Forte, em Praia Grande (SP), CEP 11700-650. Fica a 750 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Jequitibá?",
+     "resposta": "A unidade de referência publicada custa R$ 1.278.400, com entrada de R$ 191.760. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Jequitibá e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 191.760, 120 parcelas mensais de R$ 7.457 e R$ 81.761 na entrega das chaves. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Jequitibá?",
+     "resposta": "O Jequitibá tem apartamentos de 3 dormitórios, área privativa de 127 a 134 m², 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Jequitibá?",
+     "resposta": "A entrega está prevista para agosto de 2028. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "O Jequitibá tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/165.406."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/Jequitiba.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/jequitiba-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/jequitiba-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/jequitiba-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/jequitiba-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/jequitiba-mapa-localizacao.jpg"
+   ],
+   "ordem": 13,
+   "fotos": [
+    "fotos/jequitiba/01.jpg",
+    "fotos/jequitiba/02.jpg",
+    "fotos/jequitiba/03.jpg",
+    "fotos/jequitiba/04.jpg",
+    "fotos/jequitiba/05.jpg",
+    "fotos/jequitiba/06.jpg"
+   ]
+  },
+  {
+   "slug": "lagos",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/lagos/",
+   "fase": "Em obras",
+   "chamada": "Guilhermina · 450 m do mar",
+   "nome": "Residencial Lagos",
+   "subtitulo": "Lançamento a 450 m do mar na Guilhermina, Praia Grande",
+   "local": "Guilhermina, Praia Grande - SP · CEP 11702-240",
+   "bairro": "Guilhermina",
+   "valores_atualizados_em": "11/11/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "73 m²",
+    "Vagas": "1 vaga",
+    "Entrega prevista": "Março / 2027",
+    "Distância do mar": "450 m",
+    "Registro de incorporação": "R.01/242.775"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 50.000",
+    "Mensais": "12 × R$ 2.500",
+    "Semestrais": "2 × R$ 15.000",
+    "Chaves": "R$ 50.000",
+    "Saldo bancário": "R$ 444.168",
+    "Preço total anunciado": "R$ 604.168",
+    "Renda familiar necessária": "R$ 15.500 por mês"
+   },
+   "valores": {
+    "Entrada": 50000,
+    "Mensais": {
+     "qtd": 12,
+     "valor": 2500
+    },
+    "Semestrais": {
+     "qtd": 2,
+     "valor": 15000
+    },
+    "Chaves": 50000,
+    "Saldo bancário": 444168,
+    "Preço total anunciado": 604168,
+    "Renda familiar necessária": 15500
+   },
+   "endereco": "Rua Nicarágua, 486",
+   "cep": "11702-240",
+   "geo": {
+    "lat": -24.009544,
+    "lng": -46.4336634
+   },
+   "preco_total": 604168,
+   "publicado_em": "2025-02-07T17:31:34+00:00",
+   "entrega_iso": "2027-03-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "73 m²",
+     "vagas": "1 vaga"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 50.000",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "12 parcelas mensais",
+     "valor": "R$ 2.500",
+     "detalhe": "R$ 30.000 ao longo da obra, mais 2 parcelas semestrais de R$ 15.000."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 50.000",
+     "detalhe": "Prevista para março de 2027."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 444.168",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Sendo 1 suíte"
+    },
+    {
+     "titulo": "No coração da Guilhermina",
+     "texto": "Na rua da Padaria Boa Praça II e na reta do Quiosque Donna G"
+    },
+    {
+     "titulo": "Vagas livres",
+     "texto": "Vagas de garagem suficientes e livres, você escolhe onde estacionar"
+    },
+    {
+     "titulo": "Churrasqueira",
+     "texto": "Churrasqueira na varanda"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Lazer já entregue mobiliado pela construtora"
+    }
+   ],
+   "entorno": [
+    "A apenas 450 metros do mar",
+    "Na rua da Padaria Boa Praça II",
+    "Na reta do Quiosque Donna G",
+    "Próximo aos futuros Hard Rock Café e CT do Santos"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Lagos?",
+     "resposta": "O Residencial Lagos fica na Guilhermina, em Praia Grande (SP), CEP 11702-240. Fica a 450 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Lagos?",
+     "resposta": "A unidade de referência publicada custa R$ 604.168, com entrada de R$ 50.000. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Lagos e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 50.000, 12 parcelas mensais de R$ 2.500, 2 parcelas semestrais de R$ 15.000, R$ 50.000 na entrega das chaves e saldo de R$ 444.168 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Lagos?",
+     "resposta": "O Lagos tem apartamentos de 2 dormitórios, área privativa de 73 m², 1 vaga."
+    },
+    {
+     "pergunta": "Quando é a entrega do Lagos?",
+     "resposta": "A entrega está prevista para março de 2027. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Lagos?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 15.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Lagos tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/242.775."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/02/LAGOS.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/02/lagos-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/02/lagos-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/02/lagos-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/02/lagos-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/02/lagos-mapa-localizacao.jpg"
+   ],
+   "ordem": 29,
+   "fotos": [
+    "fotos/lagos/01.jpg",
+    "fotos/lagos/02.jpg",
+    "fotos/lagos/03.jpg",
+    "fotos/lagos/04.jpg",
+    "fotos/lagos/05.jpg",
+    "fotos/lagos/06.jpg"
+   ]
+  },
+  {
+   "slug": "maina",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/maina/",
+   "fase": "Em obras",
+   "chamada": "Guilhermina · 600 m do mar",
+   "nome": "Residencial Maina",
+   "subtitulo": "Lançamento a 600 m do mar na Guilhermina, Praia Grande",
+   "local": "Guilhermina, Praia Grande - SP · CEP 11702-220",
+   "bairro": "Guilhermina",
+   "valores_atualizados_em": "11/11/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "65 m²",
+    "Vagas": "1 vaga",
+    "Entrega prevista": "Fevereiro / 2028",
+    "Distância do mar": "600 m",
+    "Registro de incorporação": "R.01/243.407"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 52.500",
+    "Mensais": "20 × R$ 2.625",
+    "Anuais": "2 × R$ 15.750",
+    "Chaves": "R$ 21.000",
+    "Saldo bancário": "R$ 383.250",
+    "Preço total anunciado": "R$ 525.000",
+    "Renda familiar necessária": "R$ 13.500 por mês"
+   },
+   "valores": {
+    "Entrada": 52500,
+    "Mensais": {
+     "qtd": 20,
+     "valor": 2625
+    },
+    "Anuais": {
+     "qtd": 2,
+     "valor": 15750
+    },
+    "Chaves": 21000,
+    "Saldo bancário": 383250,
+    "Preço total anunciado": 525000,
+    "Renda familiar necessária": 13500
+   },
+   "endereco": "Rua Doutor Ciro Carneiro, 635",
+   "cep": "11702-220",
+   "geo": {
+    "lat": -24.009997,
+    "lng": -46.432338
+   },
+   "preco_total": 525000,
+   "publicado_em": "2025-03-14T19:50:01+00:00",
+   "entrega_iso": "2028-02-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "65 m²",
+     "vagas": "1 vaga"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 52.500",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "20 parcelas mensais",
+     "valor": "R$ 2.625",
+     "detalhe": "R$ 52.500 ao longo da obra, mais 2 parcelas anuais de R$ 15.750."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 21.000",
+     "detalhe": "Prevista para fevereiro de 2028."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 383.250",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dorms",
+     "texto": "Sendo 1 suíte + lavabo, 65 m²"
+    },
+    {
+     "titulo": "1 Vaga",
+     "texto": "1 vaga de garagem por apartamento"
+    },
+    {
+     "titulo": "Churrasqueira",
+     "texto": "Ponto para churrasqueira elétrica"
+    },
+    {
+     "titulo": "Lazer",
+     "texto": "Lazer completo na cobertura"
+    },
+    {
+     "titulo": "Coworking",
+     "texto": "Faça suas reuniões em um local específico"
+    },
+    {
+     "titulo": "Box privativo",
+     "texto": "Box privativo nos pavimentos de garagem"
+    },
+    {
+     "titulo": "Places",
+     "texto": "Pet place e surf place"
+    }
+   ],
+   "entorno": [
+    "No coração do bairro Guilhermina",
+    "A apenas 600 metros do mar",
+    "Ao lado de diversos comércios",
+    "Fácil acesso a tudo"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Maina?",
+     "resposta": "O Residencial Maina fica na Guilhermina, em Praia Grande (SP), CEP 11702-220. Fica a 600 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Maina?",
+     "resposta": "A unidade de referência publicada custa R$ 525.000, com entrada de R$ 52.500. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Maina e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 52.500, 20 parcelas mensais de R$ 2.625, 2 parcelas anuais de R$ 15.750, R$ 21.000 na entrega das chaves e saldo de R$ 383.250 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Maina?",
+     "resposta": "O Maina tem apartamentos de 2 dormitórios, área privativa de 65 m², 1 vaga."
+    },
+    {
+     "pergunta": "Quando é a entrega do Maina?",
+     "resposta": "A entrega está prevista para fevereiro de 2028. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Maina?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 13.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Maina tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/243.407."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/03/MAINA.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/03/maina-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/03/maina-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/03/maina-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/03/maina-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/03/maina-mapa-localizacao.jpg"
+   ],
+   "ordem": 28,
+   "fotos": [
+    "fotos/maina/01.jpg",
+    "fotos/maina/02.jpg",
+    "fotos/maina/03.jpg",
+    "fotos/maina/04.jpg",
+    "fotos/maina/05.jpg",
+    "fotos/maina/06.jpg"
+   ]
+  },
+  {
+   "slug": "max-10",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/max-10/",
+   "fase": "Em obras",
+   "chamada": "Guilhermina · 250 m do mar",
+   "nome": "Residencial Max 10",
+   "subtitulo": "Lançamento a 250 m do mar na Guilhermina, Praia Grande",
+   "local": "Guilhermina, Praia Grande - SP · CEP 11702-340",
+   "bairro": "Guilhermina",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "64 a 68 m²",
+    "Vagas": "1 vaga",
+    "Entrega prevista": "Agosto / 2026",
+    "Distância do mar": "250 m",
+    "Registro de incorporação": "R.01/241.424"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 56.473",
+    "Chaves": "R$ 56.473",
+    "Saldo bancário": "R$ 451.783",
+    "Preço total anunciado": "R$ 564.729",
+    "Renda familiar necessária": "R$ 15.000 por mês"
+   },
+   "valores": {
+    "Entrada": 56473,
+    "Chaves": 56473,
+    "Saldo bancário": 451783,
+    "Preço total anunciado": 564729,
+    "Renda familiar necessária": 15000
+   },
+   "endereco": "Rua Alberto Santos Doumont",
+   "cep": "11702-340",
+   "geo": {
+    "lat": -24.01391,
+    "lng": -46.434995
+   },
+   "preco_total": 564729,
+   "publicado_em": "2026-06-13T16:31:55+00:00",
+   "entrega_iso": "2026-08-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "64 a 68 m²",
+     "vagas": "1 vaga"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 56.473",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 56.473",
+     "detalhe": "Prevista para agosto de 2026."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 451.783",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Plantas de 64 a 68 m²"
+    },
+    {
+     "titulo": "Na reta do novo píer",
+     "texto": "Na reta de onde será construído o novo píer da cidade"
+    },
+    {
+     "titulo": "Vagas livres",
+     "texto": "Vagas de garagem suficientes e livres"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Lazer já entregue mobiliado pela construtora"
+    }
+   ],
+   "entorno": [
+    "Na divisa com a Aviação, onde será construído o novo píer",
+    "A poucos metros do mar"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Max 10?",
+     "resposta": "O Residencial Max 10 fica na Guilhermina, em Praia Grande (SP), CEP 11702-340. Fica a 250 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Max 10?",
+     "resposta": "A unidade de referência publicada custa R$ 564.729, com entrada de R$ 56.473. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Max 10 e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 56.473, R$ 56.473 na entrega das chaves e saldo de R$ 451.783 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Max 10?",
+     "resposta": "O Max 10 tem apartamentos de 2 dormitórios, área privativa de 64 a 68 m², 1 vaga."
+    },
+    {
+     "pergunta": "Quando é a entrega do Max 10?",
+     "resposta": "A entrega está prevista para agosto de 2026. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Max 10?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 15.000. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Max 10 tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/241.424."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/Max-10.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/max-10-fachada.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/max10-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/max10-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/max10-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/max10-mapa-localizacao.jpg"
+   ],
+   "ordem": 9,
+   "fotos": [
+    "fotos/max-10/01.jpg",
+    "fotos/max-10/02.jpg",
+    "fotos/max-10/03.jpg",
+    "fotos/max-10/04.jpg",
+    "fotos/max-10/05.jpg",
+    "fotos/max-10/06.jpg"
+   ]
+  },
+  {
+   "slug": "maya",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/maya/",
+   "fase": "Em obras",
+   "chamada": "Jardim Real · Frente mar",
+   "nome": "Residencial Maya",
+   "subtitulo": "Lançamento frente mar no Jardim Real, Praia Grande",
+   "local": "Jardim Real, Praia Grande - SP · CEP 11702-200",
+   "bairro": "Jardim Real",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 ou 3 dormitórios",
+    "Área privativa": "67 a 107 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Agosto / 2027",
+    "Distância do mar": "Frente mar",
+    "Registro de incorporação": "R.01/244.926"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 114.659",
+    "Mensais": "15 × R$ 3.821",
+    "Semestrais": "2 × R$ 14.332",
+    "Saldo bancário": "R$ 372.642",
+    "Preço total anunciado": "R$ 573.296",
+    "Renda familiar necessária": "R$ 13.500 por mês"
+   },
+   "valores": {
+    "Entrada": 114659,
+    "Mensais": {
+     "qtd": 15,
+     "valor": 3821
+    },
+    "Semestrais": {
+     "qtd": 2,
+     "valor": 14332
+    },
+    "Saldo bancário": 372642,
+    "Preço total anunciado": 573296,
+    "Renda familiar necessária": 13500
+   },
+   "endereco": "Avenida Presidente Kennedy, 17480",
+   "cep": "11702-200",
+   "geo": {
+    "lat": -24.068919,
+    "lng": -46.564291
+   },
+   "preco_total": 573296,
+   "publicado_em": "2025-12-17T19:20:50+00:00",
+   "entrega_iso": "2027-08-01",
+   "tipologias": [
+    {
+     "tipologia": "2 ou 3 dormitórios",
+     "area": "67 a 107 m²",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 114.659",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "15 parcelas mensais",
+     "valor": "R$ 3.821",
+     "detalhe": "R$ 57.315 ao longo da obra, mais 2 parcelas semestrais de R$ 14.332."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 372.642",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 ou 3 Dorms",
+     "texto": "Você escolhe, entre plantas de 67 m² a 107 m²"
+    },
+    {
+     "titulo": "Até 2 vagas",
+     "texto": "1 ou 2 vagas de garagem"
+    },
+    {
+     "titulo": "Banco ou boleto",
+     "texto": "Financiamento bancário ou direto com a construtora, o que ficar melhor para você"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Piscina, academia, salão de festas, brinquedoteca e muito mais"
+    }
+   ],
+   "entorno": [
+    "Na orla da praia, no bairro Jardim Real",
+    "Empreendimento frente mar",
+    "Vista livre de todas as unidades",
+    "Plantão de vendas: Av. Presidente Castelo Branco, 17480"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Maya?",
+     "resposta": "O Residencial Maya fica no Jardim Real, em Praia Grande (SP), CEP 11702-200. É frente mar."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Maya?",
+     "resposta": "A unidade de referência publicada custa R$ 573.296, com entrada de R$ 114.659. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Maya e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 114.659, 15 parcelas mensais de R$ 3.821, 2 parcelas semestrais de R$ 14.332 e saldo de R$ 372.642 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Maya?",
+     "resposta": "O Maya tem apartamentos de 2 ou 3 dormitórios, área privativa de 67 a 107 m², 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Maya?",
+     "resposta": "A entrega está prevista para agosto de 2027. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Maya?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 13.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Maya tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/244.926."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/12/Maya.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/12/maya-jardim-real-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/12/maya-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/12/maya-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/12/maya-mapa-localizacao.jpg"
+   ],
+   "ordem": 17,
+   "fotos": [
+    "fotos/maya/01.jpg",
+    "fotos/maya/02.jpg",
+    "fotos/maya/03.jpg",
+    "fotos/maya/04.jpg",
+    "fotos/maya/05.jpg"
+   ]
+  },
+  {
+   "slug": "mayaguilhermina",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/mayaguilhermina/",
+   "fase": "Em obras",
+   "chamada": "Guilhermina · 400 m do mar",
+   "nome": "Residencial Maya Guilhermina",
+   "subtitulo": "Lançamento a 400 m do mar na Guilhermina, Praia Grande",
+   "local": "Guilhermina, Praia Grande - SP · CEP 11702-010",
+   "bairro": "Guilhermina",
+   "valores_atualizados_em": "05/11/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "71 a 80 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Setembro / 2029",
+    "Distância do mar": "400 m",
+    "Registro de incorporação": "R.01/252.287"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 34.777",
+    "Mensais": "36 × R$ 2.608",
+    "Anuais": "3 × R$ 6.955",
+    "Chaves": "R$ 23.185",
+    "Saldo bancário": "R$ 406.898",
+    "Preço total anunciado": "R$ 579.628",
+    "Renda familiar necessária": "R$ 15.500 por mês"
+   },
+   "valores": {
+    "Entrada": 34777,
+    "Mensais": {
+     "qtd": 36,
+     "valor": 2608
+    },
+    "Anuais": {
+     "qtd": 3,
+     "valor": 6955
+    },
+    "Chaves": 23185,
+    "Saldo bancário": 406898,
+    "Preço total anunciado": 579628,
+    "Renda familiar necessária": 15500
+   },
+   "endereco": "Rua Doutor João Sampaio, 458",
+   "cep": "11702-010",
+   "geo": {
+    "lat": -24.010392,
+    "lng": -46.425314
+   },
+   "preco_total": 579628,
+   "publicado_em": "2026-09-21T02:28:18+00:00",
+   "entrega_iso": "2029-09-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "71 a 80 m²",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 34.777",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "36 parcelas mensais",
+     "valor": "R$ 2.608",
+     "detalhe": "R$ 93.888 ao longo da obra, mais 3 parcelas anuais de R$ 6.955."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 23.185",
+     "detalhe": "Prevista para setembro de 2029."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 406.898",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [
+    "Saldo pago por financiamento bancário após a entrega das chaves."
+   ],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Plantas exclusivas de 71 a 80 m²"
+    },
+    {
+     "titulo": "1 ou 2 Vagas de garagem",
+     "texto": "100% das vagas de garagem são privativas"
+    },
+    {
+     "titulo": "Churrasqueira a carvão",
+     "texto": "Churrasqueiras a carvão nas varandas"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Entregue equipado e decorado sem custo adicional"
+    },
+    {
+     "titulo": "Lazer",
+     "texto": "Piscina na cobertura"
+    }
+   ],
+   "entorno": [
+    "No coração do bairro Guilhermina",
+    "A apenas 400 metros do mar",
+    "Próximo ao Oxxo e ao Mini Extra",
+    "A poucos passos do Quiosque Donna G"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Maya Guilhermina?",
+     "resposta": "O Residencial Maya Guilhermina fica na Guilhermina, em Praia Grande (SP), CEP 11702-010. Fica a 400 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Maya Guilhermina?",
+     "resposta": "A unidade de referência publicada custa R$ 579.628, com entrada de R$ 34.777. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Maya Guilhermina e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 34.777, 36 parcelas mensais de R$ 2.608, 3 parcelas anuais de R$ 6.955, R$ 23.185 na entrega das chaves e saldo de R$ 406.898 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Maya Guilhermina?",
+     "resposta": "O Maya Guilhermina tem apartamentos de 2 dormitórios, área privativa de 71 a 80 m², 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Maya Guilhermina?",
+     "resposta": "A entrega está prevista para setembro de 2029. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Como é o financiamento do Maya Guilhermina?",
+     "resposta": "O saldo é pago com financiamento bancário na entrega das chaves, sujeito à aprovação de crédito. Durante a obra você paga a entrada e as parcelas direto à construtora."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Maya Guilhermina?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 15.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Maya Guilhermina tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/252.287."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/Fachada-Maya.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/maya-guilhermina-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/mayaguilhermina-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/mayaguilhermina-galeria-2-scaled.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/mayaguilhermina-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/mayaguilhermina-mapa-localizacao.webp"
+   ],
+   "ordem": 4,
+   "fotos": [
+    "fotos/mayaguilhermina/01.jpg",
+    "fotos/mayaguilhermina/02.jpg",
+    "fotos/mayaguilhermina/03.jpg",
+    "fotos/mayaguilhermina/04.jpg",
+    "fotos/mayaguilhermina/05.jpg",
+    "fotos/mayaguilhermina/06.jpg"
+   ]
+  },
+  {
+   "slug": "miosotis",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/miosotis/",
+   "fase": "Em obras",
+   "chamada": "Flórida · Frente mar",
+   "nome": "Residencial Miosotis",
+   "subtitulo": "Lançamento frente mar na Flórida, Praia Grande",
+   "local": "Flórida, Praia Grande - SP · CEP 11702-200",
+   "bairro": "Flórida",
+   "valores_atualizados_em": "11/11/2026",
+   "ficha": {
+    "Dormitórios": "2 ou 3 dormitórios",
+    "Área privativa": "83 a 136 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Março / 2027",
+    "Distância do mar": "Frente mar",
+    "Registro de incorporação": "R.01/234.300"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 100.000",
+    "Mensais": "8 × R$ 4.487",
+    "Chaves": "R$ 90.600",
+    "Saldo bancário": "R$ 528.500",
+    "Preço total anunciado": "R$ 755.000",
+    "Renda familiar necessária": "R$ 18.500 por mês"
+   },
+   "valores": {
+    "Entrada": 100000,
+    "Mensais": {
+     "qtd": 8,
+     "valor": 4487
+    },
+    "Chaves": 90600,
+    "Saldo bancário": 528500,
+    "Preço total anunciado": 755000,
+    "Renda familiar necessária": 18500
+   },
+   "endereco": "Avenida Presidente Kennedy, 18596",
+   "cep": "11702-200",
+   "geo": {
+    "lat": -24.073127,
+    "lng": -46.572956
+   },
+   "preco_total": 755000,
+   "publicado_em": "2024-08-19T20:30:11+00:00",
+   "entrega_iso": "2027-03-01",
+   "tipologias": [
+    {
+     "tipologia": "2 ou 3 dormitórios",
+     "area": "83 a 136 m²",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 100.000",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "8 parcelas mensais",
+     "valor": "R$ 4.487",
+     "detalhe": "R$ 35.896 ao longo da obra."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 90.600",
+     "detalhe": "Prevista para março de 2027."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 528.500",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 ou 3 Dormitórios",
+     "texto": "Opções de 83 a 136 m²"
+    },
+    {
+     "titulo": "1 ou 2 Vagas de garagem",
+     "texto": "Comodidade para guardar os seus veículos"
+    },
+    {
+     "titulo": "Financiamento bancário",
+     "texto": "8 meses para pagar direto com a construtora e banco só no final"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Conceito condomínio clube"
+    }
+   ],
+   "entorno": [
+    "De frente ao mar",
+    "Próximo aos principais comércios"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Miosotis?",
+     "resposta": "O Residencial Miosotis fica na Flórida, em Praia Grande (SP), CEP 11702-200. É frente mar."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Miosotis?",
+     "resposta": "A unidade de referência publicada custa R$ 755.000, com entrada de R$ 100.000. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Miosotis e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 100.000, 8 parcelas mensais de R$ 4.487, R$ 90.600 na entrega das chaves e saldo de R$ 528.500 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Miosotis?",
+     "resposta": "O Miosotis tem apartamentos de 2 ou 3 dormitórios, área privativa de 83 a 136 m², 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Miosotis?",
+     "resposta": "A entrega está prevista para março de 2027. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Miosotis?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 18.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Miosotis tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/234.300."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/08/MIOSOTIS.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/08/miosotis-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/08/miosotis-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/08/miosotis-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/08/miosotis-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2024/08/miosotis-mapa-localizacao.jpg"
+   ],
+   "ordem": 30,
+   "fotos": [
+    "fotos/miosotis/01.jpg",
+    "fotos/miosotis/02.jpg",
+    "fotos/miosotis/03.jpg",
+    "fotos/miosotis/04.jpg",
+    "fotos/miosotis/05.jpg",
+    "fotos/miosotis/06.jpg"
+   ]
+  },
+  {
+   "slug": "natallia-maia",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/natallia-maia/",
+   "fase": "Em obras",
+   "chamada": "Aviação · 100 m do mar",
+   "nome": "Residencial Natallia Maia",
+   "subtitulo": "Lançamento a 100 m do mar na Aviação, Praia Grande",
+   "local": "Aviação, Praia Grande - SP · CEP 11702-780",
+   "bairro": "Aviação",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "1, 2 ou 3 dormitórios",
+    "Área privativa": "56 a 118 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Novembro / 2027",
+    "Distância do mar": "100 m",
+    "Registro de incorporação": "R.01/247.327"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 100.000",
+    "Mensais": "120 × R$ 2.833",
+    "Anuais": "8 × R$ 10.000",
+    "Chaves": "R$ 100.000",
+    "Preço total anunciado": "R$ 620.000"
+   },
+   "valores": {
+    "Entrada": 100000,
+    "Mensais": {
+     "qtd": 120,
+     "valor": 2833
+    },
+    "Anuais": {
+     "qtd": 8,
+     "valor": 10000
+    },
+    "Chaves": 100000,
+    "Preço total anunciado": 620000
+   },
+   "endereco": "Rua Pedro Álvarez Cabral, 108",
+   "cep": "11702-780",
+   "geo": {
+    "lat": -24.0168756,
+    "lng": -46.4446113
+   },
+   "preco_total": 620000,
+   "publicado_em": "2025-11-23T13:53:08+00:00",
+   "entrega_iso": "2027-11-01",
+   "tipologias": [
+    {
+     "tipologia": "1, 2 ou 3 dormitórios",
+     "area": "56 a 118 m²",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 100.000",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "120 parcelas mensais",
+     "valor": "R$ 2.833",
+     "detalhe": "R$ 339.960 ao longo da obra, mais 8 parcelas anuais de R$ 10.000."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 100.000",
+     "detalhe": "Prevista para novembro de 2027."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "1, 2 e 3 Dorms",
+     "texto": "Você escolhe, entre plantas de 56 m² a 118 m²"
+    },
+    {
+     "titulo": "Até 2 vagas",
+     "texto": "1 ou 2 vagas de garagem"
+    },
+    {
+     "titulo": "Boleto",
+     "texto": "Financiamento direto com a construtora, sem envolver bancos"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Piscina, sauna, terraço, pet care, academia, salão de festas, jogos e muito mais"
+    },
+    {
+     "titulo": "Menor juros",
+     "texto": "Parcelas corrigidas pelo índice da poupança"
+    }
+   ],
+   "entorno": [
+    "A 100 metros do mar",
+    "Na rua da Padaria Boa Praça",
+    "Próximo ao centro comercial",
+    "Rua Pedro Alvarez Cabral, 108 - Aviação - Praia Grande/SP"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Natallia Maia?",
+     "resposta": "O Residencial Natallia Maia fica na Aviação, em Praia Grande (SP), CEP 11702-780. Fica a 100 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Natallia Maia?",
+     "resposta": "A unidade de referência publicada custa R$ 620.000, com entrada de R$ 100.000. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Natallia Maia e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 100.000, 120 parcelas mensais de R$ 2.833, 8 parcelas anuais de R$ 10.000 e R$ 100.000 na entrega das chaves. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Natallia Maia?",
+     "resposta": "O Natallia Maia tem apartamentos de 1, 2 ou 3 dormitórios, área privativa de 56 a 118 m², 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Natallia Maia?",
+     "resposta": "A entrega está prevista para novembro de 2027. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "O Natallia Maia tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/247.327."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/10/Fachada-Natalia-Maia.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/11/natalia-maia-fachada.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/11/natalliamaia-galeria-1.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/11/natalliamaia-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/11/natalliamaia-mapa-localizacao.jpg"
+   ],
+   "ordem": 18,
+   "fotos": [
+    "fotos/natallia-maia/01.jpg",
+    "fotos/natallia-maia/02.jpg",
+    "fotos/natallia-maia/03.jpg",
+    "fotos/natallia-maia/04.jpg",
+    "fotos/natallia-maia/05.jpg"
+   ]
+  },
+  {
+   "slug": "oasis-camboriu",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/oasis-camboriu/",
+   "fase": "Em obras",
+   "chamada": "Aviação · 150 m do mar",
+   "nome": "Residencial Oasis Camboriú",
+   "subtitulo": "Lançamento a 150 m do mar na Aviação, Praia Grande",
+   "local": "Aviação, Praia Grande - SP · CEP 11702-740",
+   "bairro": "Aviação",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "Sob consulta",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Março / 2028",
+    "Distância do mar": "150 m",
+    "Registro de incorporação": "R.01/247.305"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 99.116",
+    "Mensais": "132 × R$ 3.504",
+    "Chaves": "R$ 99.116",
+    "Preço total anunciado": "R$ 660.765"
+   },
+   "valores": {
+    "Entrada": 99116,
+    "Mensais": {
+     "qtd": 132,
+     "valor": 3504
+    },
+    "Chaves": 99116,
+    "Preço total anunciado": 660765
+   },
+   "endereco": "Rua Balneário Camboriu, 174",
+   "cep": "11702-740",
+   "geo": {
+    "lat": -24.018966,
+    "lng": -46.449574
+   },
+   "preco_total": 660765,
+   "publicado_em": "2026-10-27T20:10:23+00:00",
+   "entrega_iso": "2028-03-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "Sob consulta",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 99.116",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "132 parcelas mensais",
+     "valor": "R$ 3.504",
+     "detalhe": "R$ 462.528 ao longo da obra."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 99.116",
+     "detalhe": "Prevista para março de 2028."
+    }
+   ],
+   "fluxo_notas": [
+    "Financiamento direto com a construtora."
+   ],
+   "financiamento_direto": true,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Sendo 1 ou 2 suítes"
+    },
+    {
+     "titulo": "Vagas livres",
+     "texto": "Vagas de garagem demarcadas ou coletivas"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Lazer completo no empreendimento"
+    },
+    {
+     "titulo": "A 150 metros do mar",
+     "texto": "Localização privilegiada na Aviação, a poucos metros do mar"
+    },
+    {
+     "titulo": "Churrasqueira elétrica",
+     "texto": "Todas as unidades entregues com churrasqueira elétrica na varanda"
+    },
+    {
+     "titulo": "Financiamento direto",
+     "texto": "Financiamento direto com a construtora, no boleto"
+    }
+   ],
+   "entorno": [
+    "A apenas 150 metros do mar",
+    "Próximo aos principais comércios do bairro"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Oasis Camboriú?",
+     "resposta": "O Residencial Oasis Camboriú fica na Aviação, em Praia Grande (SP), CEP 11702-740. Fica a 150 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Oasis Camboriú?",
+     "resposta": "A unidade de referência publicada custa R$ 660.765, com entrada de R$ 99.116. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Oasis Camboriú e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 99.116, 132 parcelas mensais de R$ 3.504 e R$ 99.116 na entrega das chaves. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Oasis Camboriú?",
+     "resposta": "O Oasis Camboriú tem apartamentos de 2 dormitórios, 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Oasis Camboriú?",
+     "resposta": "A entrega está prevista para março de 2028. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "O Oasis Camboriú tem financiamento direto com a construtora?",
+     "resposta": "Sim. O saldo pode ser financiado direto com a construtora, sem depender de aprovação de crédito no banco. Confirme prazo e índice de correção com o Carlos."
+    },
+    {
+     "pergunta": "O Oasis Camboriú tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/247.305."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/10/Oasis.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/10/oasis-camboriu-fachada-scaled.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/10/oasiscamboriu-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/10/oasiscamboriu-galeria-2.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/10/oasiscamboriu-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/10/oasiscamboriu-mapa-localizacao.jpg"
+   ],
+   "ordem": 1,
+   "fotos": [
+    "fotos/oasis-camboriu/01.jpg",
+    "fotos/oasis-camboriu/02.jpg",
+    "fotos/oasis-camboriu/03.jpg",
+    "fotos/oasis-camboriu/04.jpg",
+    "fotos/oasis-camboriu/05.jpg",
+    "fotos/oasis-camboriu/06.jpg"
+   ]
+  },
+  {
+   "slug": "palazzo",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/palazzo/",
+   "fase": "Em obras",
+   "chamada": "Caiçara · 600 m do mar",
+   "nome": "Residencial Palazzo",
+   "subtitulo": "Lançamento a 600 m do mar no Caiçara, Praia Grande",
+   "local": "Caiçara, Praia Grande - SP · CEP 11702-200",
+   "bairro": "Caiçara",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "1 ou 2 dormitórios",
+    "Área privativa": "63 a 71 m²",
+    "Vagas": "1 vaga",
+    "Entrega prevista": "A definir",
+    "Distância do mar": "600 m",
+    "Registro de incorporação": "R.01/192.824"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 61.665",
+    "Mensais": "100 × R$ 1.845",
+    "Semestrais": "16 × R$ 11.593",
+    "Chaves": "R$ 61.665",
+    "Preço total anunciado": "R$ 493.324"
+   },
+   "valores": {
+    "Entrada": 61665,
+    "Mensais": {
+     "qtd": 100,
+     "valor": 1845
+    },
+    "Semestrais": {
+     "qtd": 16,
+     "valor": 11593
+    },
+    "Chaves": 61665,
+    "Preço total anunciado": 493324
+   },
+   "endereco": "Avenida Presidente Kennedy",
+   "cep": "11702-200",
+   "geo": {
+    "lat": -24.048046,
+    "lng": -46.530803
+   },
+   "preco_total": 493324,
+   "publicado_em": "2026-06-14T15:02:54+00:00",
+   "tipologias": [
+    {
+     "tipologia": "1 ou 2 dormitórios",
+     "area": "63 a 71 m²",
+     "vagas": "1 vaga"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 61.665",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "100 parcelas mensais",
+     "valor": "R$ 1.845",
+     "detalhe": "R$ 184.500 ao longo da obra, mais 16 parcelas semestrais de R$ 11.593."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 61.665",
+     "detalhe": "Data de entrega a confirmar com a construtora."
+    }
+   ],
+   "fluxo_notas": [
+    "Financiamento direto com a construtora."
+   ],
+   "financiamento_direto": true,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Plantas de 63 a 71 m²"
+    },
+    {
+     "titulo": "A poucos metros do mar",
+     "texto": "More no Caiçara, um dos bairros mais bem frequentados da cidade"
+    },
+    {
+     "titulo": "Vagas livres",
+     "texto": "Vagas de garagem suficientes e livres"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Lazer completo para você e a sua família"
+    },
+    {
+     "titulo": "Financiamento direto",
+     "texto": "Financiamento direto com a construtora"
+    }
+   ],
+   "entorno": [
+    "Próximo à feirinha do Caiçara",
+    "A poucos metros do mar"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Palazzo?",
+     "resposta": "O Residencial Palazzo fica no Caiçara, em Praia Grande (SP), CEP 11702-200. Fica a 600 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Palazzo?",
+     "resposta": "A unidade de referência publicada custa R$ 493.324, com entrada de R$ 61.665. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Palazzo e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 61.665, 100 parcelas mensais de R$ 1.845, 16 parcelas semestrais de R$ 11.593 e R$ 61.665 na entrega das chaves. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Palazzo?",
+     "resposta": "O Palazzo tem apartamentos de 1 ou 2 dormitórios, área privativa de 63 a 71 m², 1 vaga."
+    },
+    {
+     "pergunta": "O Palazzo tem financiamento direto com a construtora?",
+     "resposta": "Sim. O saldo pode ser financiado direto com a construtora, sem depender de aprovação de crédito no banco. Confirme prazo e índice de correção com o Carlos."
+    },
+    {
+     "pergunta": "O Palazzo tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/192.824."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/Palazzo.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/palazzo-fachada.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/palazzo-galeria-1.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/palazzo-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/palazzo-mapa-localizacao.jpg"
+   ],
+   "ordem": 8,
+   "fotos": [
+    "fotos/palazzo/01.jpg",
+    "fotos/palazzo/02.jpg",
+    "fotos/palazzo/03.jpg",
+    "fotos/palazzo/04.jpg",
+    "fotos/palazzo/05.jpg"
+   ]
+  },
+  {
+   "slug": "palermo",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/palermo/",
+   "fase": "Em obras",
+   "chamada": "Aviação · 500 m do mar",
+   "nome": "Residencial Palermo",
+   "subtitulo": "Lançamento a 500 m do mar na Aviação, Praia Grande",
+   "local": "Aviação, Praia Grande - SP · CEP 11702-840",
+   "bairro": "Aviação",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "59 a 70 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Março / 2029",
+    "Distância do mar": "500 m",
+    "Registro de incorporação": "R.10/68.127"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 30.000",
+    "Mensais": "30 × R$ 2.367",
+    "Anuais": "2 × R$ 10.000",
+    "Chaves": "R$ 23.000",
+    "Saldo bancário": "R$ 336.082",
+    "Preço total anunciado": "R$ 480.117",
+    "Renda familiar necessária": "R$ 13.500 por mês"
+   },
+   "valores": {
+    "Entrada": 30000,
+    "Mensais": {
+     "qtd": 30,
+     "valor": 2367
+    },
+    "Anuais": {
+     "qtd": 2,
+     "valor": 10000
+    },
+    "Chaves": 23000,
+    "Saldo bancário": 336082,
+    "Preço total anunciado": 480117,
+    "Renda familiar necessária": 13500
+   },
+   "endereco": "Rua Thomé de Souza",
+   "cep": "11702-840",
+   "geo": {
+    "lat": -24.013938,
+    "lng": -46.446185
+   },
+   "preco_total": 480117,
+   "publicado_em": "2026-09-24T16:32:37+00:00",
+   "entrega_iso": "2029-03-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "59 a 70 m²",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 30.000",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "30 parcelas mensais",
+     "valor": "R$ 2.367",
+     "detalhe": "R$ 71.010 ao longo da obra, mais 2 parcelas anuais de R$ 10.000."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 23.000",
+     "detalhe": "Prevista para março de 2029."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 336.082",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [
+    "Saldo pago por financiamento bancário após a entrega das chaves."
+   ],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Plantas exclusivas de 59 a 70 m²"
+    },
+    {
+     "titulo": "1 ou 2 Vagas de garagem",
+     "texto": "Maior conforto e comodidade no dia a dia"
+    },
+    {
+     "titulo": "Churrasqueira elétrica",
+     "texto": "Churrasqueira elétrica nas varandas"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Entregue equipado e decorado"
+    }
+   ],
+   "entorno": [
+    "No coração do bairro Aviação",
+    "A apenas 500 metros do mar",
+    "Próximo à Padaria Boa Praça",
+    "A poucos passos do futuro Píer Turístico"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Palermo?",
+     "resposta": "O Residencial Palermo fica na Aviação, em Praia Grande (SP), CEP 11702-840. Fica a 500 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Palermo?",
+     "resposta": "A unidade de referência publicada custa R$ 480.117, com entrada de R$ 30.000. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Palermo e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 30.000, 30 parcelas mensais de R$ 2.367, 2 parcelas anuais de R$ 10.000, R$ 23.000 na entrega das chaves e saldo de R$ 336.082 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Palermo?",
+     "resposta": "O Palermo tem apartamentos de 2 dormitórios, área privativa de 59 a 70 m², 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Palermo?",
+     "resposta": "A entrega está prevista para março de 2029. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Como é o financiamento do Palermo?",
+     "resposta": "O saldo é pago com financiamento bancário na entrega das chaves, sujeito à aprovação de crédito. Durante a obra você paga a entrada e as parcelas direto à construtora."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Palermo?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 13.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Palermo tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.10/68.127."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/Palermo.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/palermo-fachada.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/palermo-galeria-1.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/palermo-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/palermo-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/09/palermo-mapa-localizacao.webp"
+   ],
+   "ordem": 3,
+   "fotos": [
+    "fotos/palermo/01.jpg",
+    "fotos/palermo/02.jpg",
+    "fotos/palermo/03.jpg",
+    "fotos/palermo/04.jpg",
+    "fotos/palermo/05.jpg",
+    "fotos/palermo/06.jpg"
+   ]
+  },
+  {
+   "slug": "paolo-veronese",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/paolo-veronese/",
+   "fase": "Em obras",
+   "chamada": "Aviação · 50 m do mar",
+   "nome": "Residencial Paolo Veronese",
+   "subtitulo": "Lançamento a 50 m do mar na Aviação, Praia Grande",
+   "local": "Aviação, Praia Grande - SP · CEP 11702-350",
+   "bairro": "Aviação",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "1 dormitório",
+    "Área privativa": "37 a 43 m²",
+    "Vagas": "1 vaga",
+    "Entrega prevista": "Abril / 2028",
+    "Distância do mar": "50 m",
+    "Registro de incorporação": "R.28/213.190"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 33.300",
+    "Mensais": "25 × R$ 634",
+    "Anuais": "2 × R$ 8.325",
+    "Chaves": "R$ 33.300",
+    "Saldo bancário": "R$ 233.269",
+    "Preço total anunciado": "R$ 333.000",
+    "Renda familiar necessária": "R$ 9.500 por mês"
+   },
+   "valores": {
+    "Entrada": 33300,
+    "Mensais": {
+     "qtd": 25,
+     "valor": 634
+    },
+    "Anuais": {
+     "qtd": 2,
+     "valor": 8325
+    },
+    "Chaves": 33300,
+    "Saldo bancário": 233269,
+    "Preço total anunciado": 333000,
+    "Renda familiar necessária": 9500
+   },
+   "endereco": "Rua Doutor Júlio de Mesquita Filho, 176",
+   "cep": "11702-350",
+   "geo": {
+    "lat": -24.0139569,
+    "lng": -46.4372116
+   },
+   "preco_total": 333000,
+   "publicado_em": "2026-01-05T19:35:35+00:00",
+   "entrega_iso": "2028-04-01",
+   "tipologias": [
+    {
+     "tipologia": "1 dormitórios",
+     "area": "37 a 43 m²",
+     "vagas": "1 vaga"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 33.300",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "25 parcelas mensais",
+     "valor": "R$ 634",
+     "detalhe": "R$ 15.850 ao longo da obra, mais 2 parcelas anuais de R$ 8.325."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 33.300",
+     "detalhe": "Prevista para abril de 2028."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 233.269",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "Flat service",
+     "texto": "Empreendimento com lavanderia, manobrista e serviços pay per use"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Piscina, academia, salão de festas, brinquedoteca e muito mais"
+    },
+    {
+     "titulo": "Localização",
+     "texto": "Empreendimento localizado no maior conglomerado da Aviação"
+    }
+   ],
+   "entorno": [
+    "A 50 metros do mar",
+    "Ao lado do Pátio Aviação"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Paolo Veronese?",
+     "resposta": "O Residencial Paolo Veronese fica na Aviação, em Praia Grande (SP), CEP 11702-350. Fica a 50 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Paolo Veronese?",
+     "resposta": "A unidade de referência publicada custa R$ 333.000, com entrada de R$ 33.300. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Paolo Veronese e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 33.300, 25 parcelas mensais de R$ 634, 2 parcelas anuais de R$ 8.325, R$ 33.300 na entrega das chaves e saldo de R$ 233.269 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Paolo Veronese?",
+     "resposta": "O Paolo Veronese tem apartamentos de 1 dormitório, área privativa de 37 a 43 m², 1 vaga."
+    },
+    {
+     "pergunta": "Quando é a entrega do Paolo Veronese?",
+     "resposta": "A entrega está prevista para abril de 2028. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Paolo Veronese?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 9.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Paolo Veronese tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.28/213.190."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/01/Paolo-Veronese-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/01/paolo-veronese-fachada-scaled.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/01/paoloveronese-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/01/paoloveronese-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/01/paoloveronese-galeria-3-scaled.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/01/paoloveronese-mapa-localizacao.jpg"
+   ],
+   "ordem": 16,
+   "fotos": [
+    "fotos/paolo-veronese/01.jpg",
+    "fotos/paolo-veronese/02.jpg",
+    "fotos/paolo-veronese/03.jpg",
+    "fotos/paolo-veronese/04.jpg",
+    "fotos/paolo-veronese/05.jpg",
+    "fotos/paolo-veronese/06.jpg"
+   ]
+  },
+  {
+   "slug": "park-avenue",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/park-avenue/",
+   "fase": "Em obras",
+   "chamada": "Guilhermina · 450 m do mar",
+   "nome": "Residencial Park Avenue",
+   "subtitulo": "Lançamento a 450 m do mar na Guilhermina, Praia Grande",
+   "local": "Guilhermina, Praia Grande - SP · CEP 11701-500",
+   "bairro": "Guilhermina",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 ou 3 dormitórios",
+    "Área privativa": "Sob consulta",
+    "Vagas": "1 vaga",
+    "Entrega prevista": "Janeiro / 2029",
+    "Distância do mar": "450 m",
+    "Registro de incorporação": "R.02/250.768"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 29.900",
+    "Mensais": "30 × R$ 3.512",
+    "Anuais": "2 × R$ 14.048",
+    "Chaves": "R$ 40.121",
+    "Saldo bancário": "R$ 498.939",
+    "Preço total anunciado": "R$ 702.420",
+    "Renda familiar necessária": "R$ 17.500 por mês"
+   },
+   "valores": {
+    "Entrada": 29900,
+    "Mensais": {
+     "qtd": 30,
+     "valor": 3512
+    },
+    "Anuais": {
+     "qtd": 2,
+     "valor": 14048
+    },
+    "Chaves": 40121,
+    "Saldo bancário": 498939,
+    "Preço total anunciado": 702420,
+    "Renda familiar necessária": 17500
+   },
+   "endereco": "Avenida Guilhermina, 591",
+   "cep": "11701-500",
+   "geo": {
+    "lat": -24.008298,
+    "lng": -46.422147
+   },
+   "preco_total": 702420,
+   "publicado_em": "2026-07-07T20:27:12+00:00",
+   "entrega_iso": "2029-01-01",
+   "tipologias": [
+    {
+     "tipologia": "2 ou 3 dormitórios",
+     "area": "Sob consulta",
+     "vagas": "1 vaga"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 29.900",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "30 parcelas mensais",
+     "valor": "R$ 3.512",
+     "detalhe": "R$ 105.360 ao longo da obra, mais 2 parcelas anuais de R$ 14.048."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 40.121",
+     "detalhe": "Prevista para janeiro de 2029."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 498.939",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [
+    "Saldo pago por financiamento bancário após a entrega das chaves."
+   ],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 ou 3 Dormitórios",
+     "texto": "Sendo 1 ou 2 suítes"
+    },
+    {
+     "titulo": "No coração da Guilhermina",
+     "texto": "Na Avenida do Barquinho, reta do Quiosque Beach Lounge e da Feirinha da Guilhermina"
+    },
+    {
+     "titulo": "Vagas livres",
+     "texto": "Vagas de garagem demarcadas ou coletivas"
+    },
+    {
+     "titulo": "Churrasqueira a carvão",
+     "texto": "Churrasqueira a carvão tradicional na varanda"
+    },
+    {
+     "titulo": "Lazer na cobertura",
+     "texto": "Lazer entregue mobiliado pela construtora"
+    },
+    {
+     "titulo": "Aquecimento a gás",
+     "texto": "Aquecimento a gás nos chuveiros para maior conforto"
+    },
+    {
+     "titulo": "Lazer",
+     "texto": "Piscina na cobertura"
+    }
+   ],
+   "entorno": [
+    "Na Av. Guilhermina, na reta do quiosque",
+    "Próximo ao Extra, Carrefour, Droga Raia, Beach Lounge, Feirinha da Guilhermina e Padaria Pamer"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Park Avenue?",
+     "resposta": "O Residencial Park Avenue fica na Guilhermina, em Praia Grande (SP), CEP 11701-500. Fica a 450 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Park Avenue?",
+     "resposta": "A unidade de referência publicada custa R$ 702.420, com entrada de R$ 29.900. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Park Avenue e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 29.900, 30 parcelas mensais de R$ 3.512, 2 parcelas anuais de R$ 14.048, R$ 40.121 na entrega das chaves e saldo de R$ 498.939 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Park Avenue?",
+     "resposta": "O Park Avenue tem apartamentos de 2 ou 3 dormitórios, 1 vaga."
+    },
+    {
+     "pergunta": "Quando é a entrega do Park Avenue?",
+     "resposta": "A entrega está prevista para janeiro de 2029. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Como é o financiamento do Park Avenue?",
+     "resposta": "O saldo é pago com financiamento bancário na entrega das chaves, sujeito à aprovação de crédito. Durante a obra você paga a entrada e as parcelas direto à construtora."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Park Avenue?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 17.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Park Avenue tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.02/250.768."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/07/Park-Avenue.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/07/park-avenue-fachada.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/07/parkavenue-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/07/parkavenue-galeria-2-scaled.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/07/parkavenue-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/07/parkavenue-mapa-localizacao.webp"
+   ],
+   "ordem": 6,
+   "fotos": [
+    "fotos/park-avenue/01.jpg",
+    "fotos/park-avenue/02.jpg",
+    "fotos/park-avenue/03.jpg",
+    "fotos/park-avenue/04.jpg",
+    "fotos/park-avenue/05.jpg",
+    "fotos/park-avenue/06.jpg"
+   ]
+  },
+  {
+   "slug": "placido-carvalho",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/placido-carvalho/",
+   "fase": "Em obras",
+   "chamada": "Aviação · 300 m do mar",
+   "nome": "Residencial Plácido Carvalho",
+   "subtitulo": "Lançamento a 300 m do mar na Aviação, Praia Grande",
+   "local": "Aviação, Praia Grande - SP · CEP 11702-670",
+   "bairro": "Aviação",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 ou 3 dormitórios",
+    "Área privativa": "78 a 118 m²",
+    "Vagas": "2 ou 3 vagas",
+    "Entrega prevista": "Dezembro / 2027",
+    "Distância do mar": "300 m",
+    "Registro de incorporação": "R.01/174.063"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 135.519",
+    "Mensais": "180 × R$ 2.055",
+    "Anuais": "12 × R$ 6.000",
+    "Chaves": "R$ 102.011",
+    "Preço total anunciado": "R$ 680.078"
+   },
+   "valores": {
+    "Entrada": 135519,
+    "Mensais": {
+     "qtd": 180,
+     "valor": 2055
+    },
+    "Anuais": {
+     "qtd": 12,
+     "valor": 6000
+    },
+    "Chaves": 102011,
+    "Preço total anunciado": 680078
+   },
+   "endereco": "Rua Eponina, 320",
+   "cep": "11702-670",
+   "geo": {
+    "lat": -24.01712,
+    "lng": -46.44766
+   },
+   "preco_total": 680078,
+   "publicado_em": "2026-05-07T20:00:43+00:00",
+   "entrega_iso": "2027-12-01",
+   "tipologias": [
+    {
+     "tipologia": "2 ou 3 dormitórios",
+     "area": "78 a 118 m²",
+     "vagas": "2 ou 3 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 135.519",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "180 parcelas mensais",
+     "valor": "R$ 2.055",
+     "detalhe": "R$ 369.900 ao longo da obra, mais 12 parcelas anuais de R$ 6.000."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 102.011",
+     "detalhe": "Prevista para dezembro de 2027."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": true,
+   "diferenciais": [
+    {
+     "titulo": "2 ou 3 Dormitórios",
+     "texto": "Opções de 78 a 118 m²"
+    },
+    {
+     "titulo": "2 ou 3 Vagas de garagem",
+     "texto": "Comodidade para guardar os seus veículos"
+    },
+    {
+     "titulo": "Financiamento direto",
+     "texto": "Com a menor correção do mercado"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Mais de 21 itens de lazer"
+    }
+   ],
+   "entorno": [
+    "A apenas 300 metros do mar",
+    "Próximo aos principais comércios",
+    "A apenas 5 minutos do Litoral Plaza Shopping"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Plácido Carvalho?",
+     "resposta": "O Residencial Plácido Carvalho fica na Aviação, em Praia Grande (SP), CEP 11702-670. Fica a 300 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Plácido Carvalho?",
+     "resposta": "A unidade de referência publicada custa R$ 680.078, com entrada de R$ 135.519. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Plácido Carvalho e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 135.519, 180 parcelas mensais de R$ 2.055, 12 parcelas anuais de R$ 6.000 e R$ 102.011 na entrega das chaves. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Plácido Carvalho?",
+     "resposta": "O Plácido Carvalho tem apartamentos de 2 ou 3 dormitórios, área privativa de 78 a 118 m², 2 ou 3 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Plácido Carvalho?",
+     "resposta": "A entrega está prevista para dezembro de 2027. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "O Plácido Carvalho tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/174.063."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/Placido-Carvalho.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/placido-carvalho-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/placidocarvalho-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/placidocarvalho-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/placidocarvalho-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/placidocarvalho-mapa-localizacao.jpg"
+   ],
+   "ordem": 12,
+   "fotos": [
+    "fotos/placido-carvalho/01.jpg",
+    "fotos/placido-carvalho/02.jpg",
+    "fotos/placido-carvalho/03.jpg",
+    "fotos/placido-carvalho/04.jpg",
+    "fotos/placido-carvalho/05.jpg",
+    "fotos/placido-carvalho/06.jpg"
+   ]
+  },
+  {
+   "slug": "valparaiso",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/valparaiso/",
+   "fase": "Em obras",
+   "chamada": "Guilhermina · 400 m do mar",
+   "nome": "Residencial Valparaiso",
+   "subtitulo": "Lançamento a 400 m do mar na Guilhermina, Praia Grande",
+   "local": "Guilhermina, Praia Grande - SP · CEP 11702-150",
+   "bairro": "Guilhermina",
+   "valores_atualizados_em": "11/11/2026",
+   "ficha": {
+    "Dormitórios": "2 ou 3 dormitórios",
+    "Área privativa": "59 a 90 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Agosto / 2028",
+    "Distância do mar": "400 m",
+    "Registro de incorporação": "R.03/238.816"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 32.241",
+    "Mensais": "20 × R$ 2.419",
+    "Anuais": "2 × R$ 12.091",
+    "Chaves": "R$ 48.361",
+    "Saldo bancário": "R$ 384.189",
+    "Preço total anunciado": "R$ 537.355",
+    "Renda familiar necessária": "R$ 12.000 por mês"
+   },
+   "valores": {
+    "Entrada": 32241,
+    "Mensais": {
+     "qtd": 20,
+     "valor": 2419
+    },
+    "Anuais": {
+     "qtd": 2,
+     "valor": 12091
+    },
+    "Chaves": 48361,
+    "Saldo bancário": 384189,
+    "Preço total anunciado": 537355,
+    "Renda familiar necessária": 12000
+   },
+   "endereco": "Rua Chile, 417",
+   "cep": "11702-150",
+   "geo": {
+    "lat": -24.0113089,
+    "lng": -46.4310296
+   },
+   "preco_total": 537355,
+   "publicado_em": "2025-05-31T17:26:41+00:00",
+   "entrega_iso": "2028-08-01",
+   "tipologias": [
+    {
+     "tipologia": "2 ou 3 dormitórios",
+     "area": "59 a 90 m²",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 32.241",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "20 parcelas mensais",
+     "valor": "R$ 2.419",
+     "detalhe": "R$ 48.380 ao longo da obra, mais 2 parcelas anuais de R$ 12.091."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 48.361",
+     "detalhe": "Prevista para agosto de 2028."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 384.189",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 ou 3 Dorms",
+     "texto": "Sendo 1 ou 2 suítes, de 59 m² a 90 m²"
+    },
+    {
+     "titulo": "Até 2 vagas",
+     "texto": "Vagas de garagem livres ou demarcadas"
+    },
+    {
+     "titulo": "Churrasqueira",
+     "texto": "Entregue com churrasqueira elétrica e ponto de gás"
+    },
+    {
+     "titulo": "19 itens de lazer",
+     "texto": "2 pavimentos completos de lazer entregues decorados"
+    },
+    {
+     "titulo": "Água quente",
+     "texto": "Infra para aquecimento a gás nos chuveiros"
+    },
+    {
+     "titulo": "Recarga",
+     "texto": "2 pontos de recarga para veículo elétrico"
+    },
+    {
+     "titulo": "Ar-condicionado",
+     "texto": "Infra para ar-condicionado entregue"
+    }
+   ],
+   "entorno": [
+    "A apenas 400 metros do mar",
+    "Próximo à feirinha e aos quiosques",
+    "Diversas variedades próximas"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Valparaiso?",
+     "resposta": "O Residencial Valparaiso fica na Guilhermina, em Praia Grande (SP), CEP 11702-150. Fica a 400 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Valparaiso?",
+     "resposta": "A unidade de referência publicada custa R$ 537.355, com entrada de R$ 32.241. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Valparaiso e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 32.241, 20 parcelas mensais de R$ 2.419, 2 parcelas anuais de R$ 12.091, R$ 48.361 na entrega das chaves e saldo de R$ 384.189 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Valparaiso?",
+     "resposta": "O Valparaiso tem apartamentos de 2 ou 3 dormitórios, área privativa de 59 a 90 m², 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Valparaiso?",
+     "resposta": "A entrega está prevista para agosto de 2028. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Valparaiso?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 12.000. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Valparaiso tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.03/238.816."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/05/Fachada-Valparaiso.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/05/valparaiso-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/05/valparaiso-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/05/valparaiso-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/05/valparaiso-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/05/valparaiso-mapa-localizacao.jpg"
+   ],
+   "ordem": 25,
+   "fotos": [
+    "fotos/valparaiso/01.jpg",
+    "fotos/valparaiso/02.jpg",
+    "fotos/valparaiso/03.jpg",
+    "fotos/valparaiso/04.jpg",
+    "fotos/valparaiso/05.jpg",
+    "fotos/valparaiso/06.jpg"
+   ]
+  },
+  {
+   "slug": "vaz-300",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/vaz-300/",
+   "fase": "Em obras",
+   "chamada": "Canto do Forte · 350 m do mar",
+   "nome": "Residencial Vaz 300",
+   "subtitulo": "Lançamento a 350 m do mar no Canto do Forte, Praia Grande",
+   "local": "Canto do Forte, Praia Grande - SP · CEP 11700-620",
+   "bairro": "Canto do Forte",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "3 dormitórios",
+    "Área privativa": "112 a 129 m²",
+    "Vagas": "2 ou 3 vagas",
+    "Entrega prevista": "Setembro / 2028",
+    "Distância do mar": "350 m",
+    "Registro de incorporação": "R.02/249.607"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 77.713",
+    "Mensais": "31 × R$ 3.970",
+    "Anuais": "3 × R$ 19.428",
+    "Chaves": "R$ 81.683",
+    "Saldo bancário": "R$ 954.479",
+    "Preço total anunciado": "R$ 1.295.233",
+    "Renda familiar necessária": "R$ 28.500 por mês"
+   },
+   "valores": {
+    "Entrada": 77713,
+    "Mensais": {
+     "qtd": 31,
+     "valor": 3970
+    },
+    "Anuais": {
+     "qtd": 3,
+     "valor": 19428
+    },
+    "Chaves": 81683,
+    "Saldo bancário": 954479,
+    "Preço total anunciado": 1295233,
+    "Renda familiar necessária": 28500
+   },
+   "endereco": "Rua Major Rubens Vaz, 300",
+   "cep": "11700-620",
+   "geo": {
+    "lat": -24.012905,
+    "lng": -46.400424
+   },
+   "preco_total": 1295233,
+   "publicado_em": "2026-02-28T21:24:55+00:00",
+   "entrega_iso": "2028-09-01",
+   "tipologias": [
+    {
+     "tipologia": "3 dormitórios",
+     "area": "112 a 129 m²",
+     "vagas": "2 ou 3 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 77.713",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "31 parcelas mensais",
+     "valor": "R$ 3.970",
+     "detalhe": "R$ 123.070 ao longo da obra, mais 3 parcelas anuais de R$ 19.428."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 81.683",
+     "detalhe": "Prevista para setembro de 2028."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 954.479",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "3 Suítes",
+     "texto": "Opções de 112 a 129 m²"
+    },
+    {
+     "titulo": "2 e 3 Vagas de garagem",
+     "texto": "Comodidade para guardar os seus veículos"
+    },
+    {
+     "titulo": "Aquecimento a gás",
+     "texto": "Pensado para um dia a dia mais confortável"
+    },
+    {
+     "titulo": "Mensais e anuais fixas",
+     "texto": "As mensais e anuais são fixas, sem correção"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Cobertura com lazer completo"
+    }
+   ],
+   "entorno": [
+    "A apenas 350 metros do mar",
+    "Ao lado da Avenida Marechal Mallet",
+    "A apenas 5 minutos do Litoral Plaza Shopping"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Vaz 300?",
+     "resposta": "O Residencial Vaz 300 fica no Canto do Forte, em Praia Grande (SP), CEP 11700-620. Fica a 350 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Vaz 300?",
+     "resposta": "A unidade de referência publicada custa R$ 1.295.233, com entrada de R$ 77.713. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Vaz 300 e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 77.713, 31 parcelas mensais de R$ 3.970, 3 parcelas anuais de R$ 19.428, R$ 81.683 na entrega das chaves e saldo de R$ 954.479 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Vaz 300?",
+     "resposta": "O Vaz 300 tem apartamentos de 3 dormitórios, área privativa de 112 a 129 m², 2 ou 3 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Vaz 300?",
+     "resposta": "A entrega está prevista para setembro de 2028. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Vaz 300?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 28.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Vaz 300 tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.02/249.607."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/02/VAZ.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/02/vaz-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/02/vaz300-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/02/vaz300-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/02/vaz300-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/02/vaz300-mapa-localizacao.jpg"
+   ],
+   "ordem": 14,
+   "fotos": [
+    "fotos/vaz-300/01.jpg",
+    "fotos/vaz-300/02.jpg",
+    "fotos/vaz-300/03.jpg",
+    "fotos/vaz-300/04.jpg",
+    "fotos/vaz-300/05.jpg",
+    "fotos/vaz-300/06.jpg"
+   ]
+  },
+  {
+   "slug": "vertis",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/vertis/",
+   "fase": "Em obras",
+   "chamada": "Aviação · 300 m do mar",
+   "nome": "Residencial Vertis",
+   "subtitulo": "Lançamento a 300 m do mar na Aviação, Praia Grande",
+   "local": "Aviação, Praia Grande - SP · CEP 11702-660",
+   "bairro": "Aviação",
+   "valores_atualizados_em": "23/11/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "Sob consulta",
+    "Vagas": "1 vaga",
+    "Entrega prevista": "Fevereiro / 2029",
+    "Distância do mar": "300 m",
+    "Registro de incorporação": "R.01/252.164"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 78.456",
+    "Mensais": "120 × R$ 3.256",
+    "Anuais": "10 × R$ 8.000",
+    "Chaves": "R$ 78.456",
+    "Preço total anunciado": "R$ 627.649"
+   },
+   "valores": {
+    "Entrada": 78456,
+    "Mensais": {
+     "qtd": 120,
+     "valor": 3256
+    },
+    "Anuais": {
+     "qtd": 10,
+     "valor": 8000
+    },
+    "Chaves": 78456,
+    "Preço total anunciado": 627649
+   },
+   "endereco": "Rua Vasco da Gama, 290",
+   "cep": "11702-660",
+   "geo": {
+    "lat": -24.016962,
+    "lng": -46.446399
+   },
+   "preco_total": 627649,
+   "publicado_em": "2026-11-23T18:43:39+00:00",
+   "entrega_iso": "2029-02-01",
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "Sob consulta",
+     "vagas": "1 vaga"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 78.456",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "120 parcelas mensais",
+     "valor": "R$ 3.256",
+     "detalhe": "R$ 390.720 ao longo da obra, mais 10 parcelas anuais de R$ 8.000."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 78.456",
+     "detalhe": "Prevista para fevereiro de 2029."
+    }
+   ],
+   "fluxo_notas": [
+    "Financiamento direto com a construtora."
+   ],
+   "financiamento_direto": true,
+   "diferenciais": [
+    {
+     "titulo": "2 Dormitórios",
+     "texto": "Sendo 1 ou 2 suítes"
+    },
+    {
+     "titulo": "Vagas livres",
+     "texto": "Vagas de garagem demarcadas ou coletivas"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Lazer completo no empreendimento"
+    },
+    {
+     "titulo": "A 300 metros do mar",
+     "texto": "Localização privilegiada na Aviação, a poucos metros do mar"
+    },
+    {
+     "titulo": "Churrasqueira elétrica",
+     "texto": "Todas as unidades entregues com churrasqueira elétrica na varanda"
+    },
+    {
+     "titulo": "Financiamento direto",
+     "texto": "Financiamento direto com a construtora, no boleto"
+    }
+   ],
+   "entorno": [
+    "A apenas 300 metros do mar",
+    "Próximo aos principais comércios do bairro"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Vertis?",
+     "resposta": "O Residencial Vertis fica na Aviação, em Praia Grande (SP), CEP 11702-660. Fica a 300 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Residencial Vertis?",
+     "resposta": "A unidade de referência publicada custa R$ 627.649, com entrada de R$ 78.456. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Residencial Vertis e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 78.456, 120 parcelas mensais de R$ 3.256, 10 parcelas anuais de R$ 8.000 e R$ 78.456 na entrega das chaves. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Residencial Vertis?",
+     "resposta": "O Residencial Vertis tem apartamentos de 2 dormitórios, 1 vaga."
+    },
+    {
+     "pergunta": "Quando é a entrega do Residencial Vertis?",
+     "resposta": "A entrega está prevista para fevereiro de 2029. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "O Residencial Vertis tem financiamento direto com a construtora?",
+     "resposta": "Sim. O saldo pode ser financiado direto com a construtora, sem depender de aprovação de crédito no banco. Confirme prazo e índice de correção com o Carlos."
+    },
+    {
+     "pergunta": "O Residencial Vertis tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/252.164."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/11/Fachada-Vertis.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/11/Captura-de-Tela-2026-11-23-às-14.48.34-scaled.png",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/11/Captura-de-Tela-2026-11-23-às-14.48.59-scaled.png",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/11/Captura-de-Tela-2026-11-23-às-14.49.08-scaled.png",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/11/Captura-de-Tela-2026-11-23-às-14.49.20-scaled.png"
+   ],
+   "ordem": 0,
+   "fotos": [
+    "fotos/vertis/01.jpg",
+    "fotos/vertis/02.jpg",
+    "fotos/vertis/03.jpg",
+    "fotos/vertis/04.jpg",
+    "fotos/vertis/05.jpg"
+   ]
+  },
+  {
+   "slug": "villaggiodifiori",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/villaggiodifiori/",
+   "fase": "Em obras",
+   "chamada": "Ocian · 80 m do mar",
+   "nome": "Residencial Villaggio di Fiori",
+   "subtitulo": "Lançamento a 80 m do mar no Ocian, Praia Grande",
+   "local": "Ocian, Praia Grande - SP · CEP 11704-490",
+   "bairro": "Ocian",
+   "valores_atualizados_em": "05/11/2026",
+   "ficha": {
+    "Dormitórios": "2 ou 3 dormitórios",
+    "Área privativa": "74 a 101 m²",
+    "Vagas": "2 ou 3 vagas",
+    "Entrega prevista": "Dezembro / 2028",
+    "Distância do mar": "80 m",
+    "Registro de incorporação": "R.01/249.688"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 42.000",
+    "Mensais": "31 × R$ 2.500",
+    "Anuais": "2 × R$ 12.000",
+    "Chaves": "R$ 42.000",
+    "Saldo bancário": "R$ 399.144",
+    "Preço total anunciado": "R$ 584.644",
+    "Renda familiar necessária": "R$ 13.000 por mês"
+   },
+   "valores": {
+    "Entrada": 42000,
+    "Mensais": {
+     "qtd": 31,
+     "valor": 2500
+    },
+    "Anuais": {
+     "qtd": 2,
+     "valor": 12000
+    },
+    "Chaves": 42000,
+    "Saldo bancário": 399144,
+    "Preço total anunciado": 584644,
+    "Renda familiar necessária": 13000
+   },
+   "endereco": "Rua Affonso Chaves, 122",
+   "cep": "11704-490",
+   "geo": {
+    "lat": -24.0299845497,
+    "lng": -46.478405003549
+   },
+   "preco_total": 584644,
+   "publicado_em": "2026-06-15T20:41:03+00:00",
+   "entrega_iso": "2028-12-01",
+   "tipologias": [
+    {
+     "tipologia": "2 ou 3 dormitórios",
+     "area": "74 a 101 m²",
+     "vagas": "2 ou 3 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 42.000",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "31 parcelas mensais",
+     "valor": "R$ 2.500",
+     "detalhe": "R$ 77.500 ao longo da obra, mais 2 parcelas anuais de R$ 12.000."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 42.000",
+     "detalhe": "Prevista para dezembro de 2028."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 399.144",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [
+    "Saldo pago por financiamento bancário após a entrega das chaves."
+   ],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "1, 2 ou 3 Suítes",
+     "texto": "Opções de 74 m² a 101 m²"
+    },
+    {
+     "titulo": "2 e 3 Vagas de garagem",
+     "texto": "Comodidade para guardar os seus veículos"
+    },
+    {
+     "titulo": "Infra de ar-condicionado",
+     "texto": "Pensado para um dia a dia mais confortável"
+    },
+    {
+     "titulo": "Mensais e anuais fixas",
+     "texto": "As mensais e anuais são fixas, sem correção"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Cobertura com lazer completo"
+    }
+   ],
+   "entorno": [
+    "A apenas 80 metros do mar",
+    "Próximo do centro comercial",
+    "A apenas 10 minutos do Novo Shopping"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Villaggio di Fiori?",
+     "resposta": "O Residencial Villaggio di Fiori fica no Ocian, em Praia Grande (SP), CEP 11704-490. Fica a 80 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Villaggio di Fiori?",
+     "resposta": "A unidade de referência publicada custa R$ 584.644, com entrada de R$ 42.000. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Villaggio di Fiori e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 42.000, 31 parcelas mensais de R$ 2.500, 2 parcelas anuais de R$ 12.000, R$ 42.000 na entrega das chaves e saldo de R$ 399.144 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Villaggio di Fiori?",
+     "resposta": "O Villaggio di Fiori tem apartamentos de 2 ou 3 dormitórios, área privativa de 74 a 101 m², 2 ou 3 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Villaggio di Fiori?",
+     "resposta": "A entrega está prevista para dezembro de 2028. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Como é o financiamento do Villaggio di Fiori?",
+     "resposta": "O saldo é pago com financiamento bancário na entrega das chaves, sujeito à aprovação de crédito. Durante a obra você paga a entrada e as parcelas direto à construtora."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Villaggio di Fiori?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 13.000. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Villaggio di Fiori tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/249.688."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/03/Villagio-di-Fiori.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/villaggio-di-fiori-fachada-scaled.webp",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/villaggiodifiori-galeria-1-scaled.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/villaggiodifiori-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/villaggiodifiori-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/06/villaggiodifiori-mapa-localizacao.jpg"
+   ],
+   "ordem": 7,
+   "fotos": [
+    "fotos/villaggiodifiori/01.jpg",
+    "fotos/villaggiodifiori/02.jpg",
+    "fotos/villaggiodifiori/03.jpg",
+    "fotos/villaggiodifiori/04.jpg",
+    "fotos/villaggiodifiori/05.jpg",
+    "fotos/villaggiodifiori/06.jpg"
+   ]
+  },
+  {
+   "slug": "vision",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/vision/",
+   "fase": "Em obras",
+   "chamada": "Solemar · Frente mar",
+   "nome": "Residencial Vision",
+   "subtitulo": "Lançamento frente mar no Solemar, Praia Grande",
+   "local": "Solemar, Praia Grande - SP · CEP 11702-200",
+   "bairro": "Solemar",
+   "valores_atualizados_em": "12/11/2026",
+   "ficha": {
+    "Dormitórios": "1 ou 2 dormitórios",
+    "Área privativa": "47 a 96 m²",
+    "Vagas": "1 vaga",
+    "Entrega prevista": "Dezembro / 2027",
+    "Distância do mar": "Frente mar",
+    "Registro de incorporação": "R.01/242.883"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 71.000",
+    "Mensais": "18 × R$ 3.155",
+    "Anuais": "1 × R$ 14.200",
+    "Chaves": "R$ 71.000",
+    "Saldo bancário": "R$ 497.000",
+    "Preço total anunciado": "R$ 710.000",
+    "Renda familiar necessária": "R$ 16.000 por mês"
+   },
+   "valores": {
+    "Entrada": 71000,
+    "Mensais": {
+     "qtd": 18,
+     "valor": 3155
+    },
+    "Anuais": {
+     "qtd": 1,
+     "valor": 14200
+    },
+    "Chaves": 71000,
+    "Saldo bancário": 497000,
+    "Preço total anunciado": 710000,
+    "Renda familiar necessária": 16000
+   },
+   "endereco": "Avenida Presidente Kennedy, 21974",
+   "cep": "11702-200",
+   "geo": {
+    "lat": -24.083666,
+    "lng": -46.594779
+   },
+   "preco_total": 710000,
+   "publicado_em": "2025-04-07T23:17:35+00:00",
+   "entrega_iso": "2027-12-01",
+   "tipologias": [
+    {
+     "tipologia": "1 ou 2 dormitórios",
+     "area": "47 a 96 m²",
+     "vagas": "1 vaga"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 71.000",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "18 parcelas mensais",
+     "valor": "R$ 3.155",
+     "detalhe": "R$ 56.790 ao longo da obra, mais 1 parcelas anuais de R$ 14.200."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 71.000",
+     "detalhe": "Prevista para dezembro de 2027."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 497.000",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "1 e 2 Dormitórios",
+     "texto": "Opções de 47 a 96 m²"
+    },
+    {
+     "titulo": "Churrasqueira",
+     "texto": "Churrasqueira nas varandas"
+    },
+    {
+     "titulo": "Frente mar",
+     "texto": "Todas as unidades com vista mar"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Cobertura com lazer completo"
+    }
+   ],
+   "entorno": [
+    "Empreendimento frente mar",
+    "Vista mar definitiva",
+    "Área mais reservada da cidade"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Vision?",
+     "resposta": "O Residencial Vision fica no Solemar, em Praia Grande (SP), CEP 11702-200. É frente mar."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Vision?",
+     "resposta": "A unidade de referência publicada custa R$ 710.000, com entrada de R$ 71.000. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Vision e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 71.000, 18 parcelas mensais de R$ 3.155, 1 parcela anual de R$ 14.200, R$ 71.000 na entrega das chaves e saldo de R$ 497.000 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Vision?",
+     "resposta": "O Vision tem apartamentos de 1 ou 2 dormitórios, área privativa de 47 a 96 m², 1 vaga."
+    },
+    {
+     "pergunta": "Quando é a entrega do Vision?",
+     "resposta": "A entrega está prevista para dezembro de 2027. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Vision?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 16.000. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Vision tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/242.883."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/04/VISION-1.png",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/04/vision-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/04/vision-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/04/vision-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/04/vision-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/04/vision-mapa-localizacao.jpg"
+   ],
+   "ordem": 27,
+   "fotos": [
+    "fotos/vision/01.jpg",
+    "fotos/vision/02.jpg",
+    "fotos/vision/03.jpg",
+    "fotos/vision/04.jpg",
+    "fotos/vision/05.jpg",
+    "fotos/vision/06.jpg"
+   ]
+  },
+  {
+   "slug": "viva",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/viva/",
+   "fase": "Em obras",
+   "chamada": "Guilhermina · 100 m do mar",
+   "nome": "Residencial Vivá",
+   "subtitulo": "Lançamento a 100 m do mar na Guilhermina, Praia Grande",
+   "local": "Guilhermina, Praia Grande - SP · CEP 11701-500",
+   "bairro": "Guilhermina",
+   "valores_atualizados_em": "30/10/2026",
+   "ficha": {
+    "Dormitórios": "2 ou 3 dormitórios",
+    "Área privativa": "92 a 144 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Maio / 2030",
+    "Distância do mar": "100 m",
+    "Registro de incorporação": "R.01/241.573"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 85.348",
+    "Mensais": "48 × R$ 2.312",
+    "Chaves": "R$ 106.686",
+    "Saldo bancário": "R$ 659.138",
+    "Preço total anunciado": "R$ 853.484",
+    "Renda familiar necessária": "R$ 25.000 por mês"
+   },
+   "valores": {
+    "Entrada": 85348,
+    "Mensais": {
+     "qtd": 48,
+     "valor": 2312
+    },
+    "Chaves": 106686,
+    "Saldo bancário": 659138,
+    "Preço total anunciado": 853484,
+    "Renda familiar necessária": 25000
+   },
+   "endereco": "Avenida Guilhermina, 109",
+   "cep": "11701-500",
+   "geo": {
+    "lat": -24.01231,
+    "lng": -46.42055
+   },
+   "preco_total": 853484,
+   "publicado_em": "2026-07-24T20:01:25+00:00",
+   "entrega_iso": "2030-05-01",
+   "tipologias": [
+    {
+     "tipologia": "2 ou 3 dormitórios",
+     "area": "92 a 144 m²",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 85.348",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "48 parcelas mensais",
+     "valor": "R$ 2.312",
+     "detalhe": "R$ 110.976 ao longo da obra."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 106.686",
+     "detalhe": "Prevista para maio de 2030."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 659.138",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [
+    "Saldo pago por financiamento bancário após a entrega das chaves."
+   ],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 ou 3 Dormitórios",
+     "texto": "Plantas exclusivas de 92 a 144 m², além de opções com vista mar"
+    },
+    {
+     "titulo": "1 ou 2 Vagas de garagem",
+     "texto": "100% das vagas são privativas, distribuídas em 6 pavimentos"
+    },
+    {
+     "titulo": "Aquecimento a gás",
+     "texto": "Aquecimento a gás nos chuveiros e torneiras"
+    },
+    {
+     "titulo": "Isolamento acústico",
+     "texto": "Conforto acústico entre os andares"
+    },
+    {
+     "titulo": "3 Elevadores",
+     "texto": "3 elevadores para a comodidade dos moradores"
+    },
+    {
+     "titulo": "Lazer completo",
+     "texto": "Mais de 13 itens de lazer entre o 5º andar e a cobertura"
+    },
+    {
+     "titulo": "Financiamento bancário ou direto",
+     "texto": "48 meses direto com a construtora; depois você escolhe: banco ou direto com a construtora"
+    },
+    {
+     "titulo": "Mais de 12 itens de lazer",
+     "texto": "Piscinas e prainha"
+    },
+    {
+     "titulo": "Área de convivência",
+     "texto": "Academia"
+    },
+    {
+     "titulo": "Sauna",
+     "texto": "Espaço streaming"
+    },
+    {
+     "titulo": "Coworking",
+     "texto": "Brinquedoteca"
+    },
+    {
+     "titulo": "Espaço Ella e Elle",
+     "texto": "Espaço grill e pizza"
+    },
+    {
+     "titulo": "Salão de festas",
+     "texto": "Espaço gourmet"
+    },
+    {
+     "titulo": "Salão de jogos",
+     "texto": "Lounge reservado"
+    }
+   ],
+   "entorno": [
+    "Na Avenida Guilhermina, no coração do bairro",
+    "A apenas 100 metros do mar",
+    "Em frente ao Extra, Droga Raia e Fisk",
+    "A poucos passos da Feirinha e do Quiosque Beach Lounge"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Vivá?",
+     "resposta": "O Residencial Vivá fica na Guilhermina, em Praia Grande (SP), CEP 11701-500. Fica a 100 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Vivá?",
+     "resposta": "A unidade de referência publicada custa R$ 853.484, com entrada de R$ 85.348. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Vivá e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 85.348, 48 parcelas mensais de R$ 2.312, R$ 106.686 na entrega das chaves e saldo de R$ 659.138 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Vivá?",
+     "resposta": "O Vivá tem apartamentos de 2 ou 3 dormitórios, área privativa de 92 a 144 m², 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Vivá?",
+     "resposta": "A entrega está prevista para maio de 2030. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Como é o financiamento do Vivá?",
+     "resposta": "O saldo é pago com financiamento bancário na entrega das chaves, sujeito à aprovação de crédito. Durante a obra você paga a entrada e as parcelas direto à construtora."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Vivá?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 25.000. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Vivá tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/241.573."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/05/Viva.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/07/viva-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/07/viva-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/07/viva-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/07/viva-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2026/07/viva-mapa-localizacao.jpg"
+   ],
+   "ordem": 5,
+   "fotos": [
+    "fotos/viva/01.jpg",
+    "fotos/viva/02.jpg",
+    "fotos/viva/03.jpg",
+    "fotos/viva/04.jpg",
+    "fotos/viva/05.jpg",
+    "fotos/viva/06.jpg"
+   ]
+  },
+  {
+   "slug": "xixova",
+   "url_origem": "https://murraylancamentos.com.br/imoveis/xixova/",
+   "fase": "Em obras",
+   "chamada": "Canto do Forte · 600 m do mar",
+   "nome": "Residencial Xixova",
+   "subtitulo": "Lançamento a 600 m do mar no Canto do Forte, Praia Grande",
+   "local": "Canto do Forte, Praia Grande - SP · CEP 11700-430",
+   "bairro": "Canto do Forte",
+   "valores_atualizados_em": "11/11/2026",
+   "ficha": {
+    "Dormitórios": "2 ou 3 dormitórios",
+    "Área privativa": "69 a 98 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "Dezembro / 2027",
+    "Distância do mar": "600 m",
+    "Registro de incorporação": "R.01/241.348"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 48.400",
+    "Mensais": "15 × R$ 3.630",
+    "Intermediárias": "2 × R$ 9.075",
+    "Chaves": "R$ 30.250",
+    "Saldo bancário": "R$ 453.750",
+    "Preço total anunciado": "R$ 605.000",
+    "Renda familiar necessária": "R$ 14.500 por mês"
+   },
+   "valores": {
+    "Entrada": 48400,
+    "Mensais": {
+     "qtd": 15,
+     "valor": 3630
+    },
+    "Intermediárias": {
+     "qtd": 2,
+     "valor": 9075
+    },
+    "Chaves": 30250,
+    "Saldo bancário": 453750,
+    "Preço total anunciado": 605000,
+    "Renda familiar necessária": 14500
+   },
+   "endereco": "Rua Xixova, 987",
+   "cep": "11700-430",
+   "geo": {
+    "lat": -24.00632,
+    "lng": -46.40158
+   },
+   "preco_total": 605000,
+   "publicado_em": "2025-05-24T15:50:49+00:00",
+   "entrega_iso": "2027-12-01",
+   "tipologias": [
+    {
+     "tipologia": "2 ou 3 dormitórios",
+     "area": "69 a 98 m²",
+     "vagas": "1 ou 2 vagas"
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 48.400",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "15 parcelas mensais",
+     "valor": "R$ 3.630",
+     "detalhe": "R$ 54.450 ao longo da obra, mais 2 intermediárias de R$ 9.075."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 30.250",
+     "detalhe": "Prevista para dezembro de 2027."
+    },
+    {
+     "quando": "Após a entrega",
+     "titulo": "Saldo bancário",
+     "valor": "R$ 453.750",
+     "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [
+    {
+     "titulo": "2 ou 3 Dorms",
+     "texto": "De 69 m² a 98 m²"
+    },
+    {
+     "titulo": "Até 2 vagas",
+     "texto": "Vagas de garagem"
+    },
+    {
+     "titulo": "16 itens de lazer",
+     "texto": "Rooftop com áreas de lazer entregues equipadas e decoradas"
+    }
+   ],
+   "entorno": [
+    "Ao lado de diversos comércios"
+   ],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Xixova?",
+     "resposta": "O Residencial Xixova fica no Canto do Forte, em Praia Grande (SP), CEP 11700-430. Fica a 600 m da praia."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Xixova?",
+     "resposta": "A unidade de referência publicada custa R$ 605.000, com entrada de R$ 48.400. O valor muda conforme a unidade, o andar e a tabela vigente;"
+    },
+    {
+     "pergunta": "Qual a entrada mínima do Xixova e como fica o parcelamento?",
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 48.400, 15 parcelas mensais de R$ 3.630, 2 intermediárias de R$ 9.075, R$ 30.250 na entrega das chaves e saldo de R$ 453.750 por financiamento bancário. As condições podem mudar;"
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Xixova?",
+     "resposta": "O Xixova tem apartamentos de 2 ou 3 dormitórios, área privativa de 69 a 98 m², 1 ou 2 vagas."
+    },
+    {
+     "pergunta": "Quando é a entrega do Xixova?",
+     "resposta": "A entrega está prevista para dezembro de 2027. Fase atual: em obras. A data é a previsão da construtora e consta no contrato."
+    },
+    {
+     "pergunta": "Qual a renda necessária para comprar no Xixova?",
+     "resposta": "Para a unidade de referência, a renda familiar indicada é de R$ 14.500. O valor depende do saldo a financiar e da análise de crédito."
+    },
+    {
+     "pergunta": "O Xixova tem registro de incorporação?",
+     "resposta": "Sim. Registro de incorporação: R.01/241.348."
+    }
+   ],
+   "fotos_origem": [
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/05/Fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/05/xixova-fachada.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/05/xixova-galeria-1.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/05/xixova-galeria-2.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/05/xixova-galeria-3.jpg",
+    "https://murraylancamentos.com.br/wp-content/uploads/2025/05/xixova-mapa-localizacao.jpg"
+   ],
+   "ordem": 26,
+   "fotos": [
+    "fotos/xixova/01.jpg",
+    "fotos/xixova/02.jpg",
+    "fotos/xixova/03.jpg",
+    "fotos/xixova/04.jpg",
+    "fotos/xixova/05.jpg",
+    "fotos/xixova/06.jpg"
+   ]
+  }
+ ]
+}

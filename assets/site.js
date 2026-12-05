@@ -1,0 +1,216 @@
+(function () {
+  "use strict";
+  var fmt = function (v) { return "R$ " + Math.round(v).toLocaleString("pt-BR"); };
+  var num = function (s) { return Number(String(s || "").replace(/\D/g, "")) || 0; };
+
+  // Campos em reais: formata enquanto digita
+  document.querySelectorAll(".campo-r input").forEach(function (inp) {
+    inp.addEventListener("input", function () {
+      var n = num(inp.value);
+      inp.value = n ? n.toLocaleString("pt-BR") : "";
+    });
+  });
+
+  /* ---------- Vitrine: filtros ---------- */
+  var grade = document.getElementById("grade");
+  var filtros = document.getElementById("filtros");
+  if (grade && filtros) {
+    var cartoes = Array.prototype.slice.call(grade.querySelectorAll(".cartao"));
+    var contagem = document.getElementById("contagem");
+    var vazio = document.getElementById("vazio");
+    var sel = function (n) { return filtros.querySelector('[name="' + n + '"]'); };
+
+    var aplicar = function () {
+      var b = sel("bairro").value, d = sel("dorms").value, en = Number(sel("entrada").value || 0),
+          eg = sel("entrega").value, dir = sel("direto").value, ord = sel("ordem").value;
+      var visiveis = 0;
+      cartoes.forEach(function (c) {
+        var ok = (!b || c.dataset.bairro === b) &&
+          (!d || c.dataset.dorms.split(",").indexOf(d) >= 0) &&
+          (!en || Number(c.dataset.entrada) <= en) &&
+          (!eg || c.dataset.entrega <= eg) &&
+          (!dir || c.dataset.direto === dir);
+        c.hidden = !ok;
+        if (ok) visiveis++;
+      });
+      var chave = {
+        ordem: function (c) { return Number(c.dataset.ordem); },
+        entrada: function (c) { return Number(c.dataset.entrada); },
+        entrega: function (c) { return c.dataset.entrega; },
+        mar: function (c) { return Number(c.dataset.mar); },
+        area: function (c) { return -Number(c.dataset.area); }
+      }[ord];
+      cartoes.slice().sort(function (x, y) {
+        var a = chave(x), z = chave(y);
+        return a < z ? -1 : a > z ? 1 : 0;
+      }).forEach(function (c) { grade.appendChild(c); });
+      contagem.textContent = visiveis + (visiveis === 1 ? " empreendimento" : " empreendimentos");
+      vazio.hidden = visiveis > 0;
+      var q = new URLSearchParams();
+      ["bairro", "dorms", "entrada", "entrega", "direto"].forEach(function (n) { if (sel(n).value) q.set(n, sel(n).value); });
+      if (ord !== "ordem") q.set("ordem", ord);
+      history.replaceState(null, "", (q.toString() ? "?" + q : location.pathname) + location.hash);
+    };
+    filtros.addEventListener("change", aplicar);
+
+    var limpar = function () { filtros.querySelectorAll("select").forEach(function (s) { s.selectedIndex = 0; }); aplicar(); };
+    document.getElementById("limpar").addEventListener("click", limpar);
+    document.getElementById("limpar2").addEventListener("click", limpar);
+
+    // Busca do topo copia os valores para os filtros
+    var busca = document.getElementById("busca");
+    busca.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      ["bairro", "dorms", "entrada", "entrega"].forEach(function (n) { sel(n).value = busca.querySelector('[name="' + n + '"]').value; });
+      aplicar();
+      document.getElementById("lancamentos").scrollIntoView();
+    });
+
+    // Cartões de bairro
+    document.querySelectorAll("[data-filtro-bairro]").forEach(function (a) {
+      a.addEventListener("click", function () { limpar(); sel("bairro").value = a.dataset.filtroBairro; aplicar(); });
+    });
+
+    // Filtros vindos do endereço (?bairro=Aviação)
+    var params = new URLSearchParams(location.search);
+    var veio = false;
+    ["bairro", "dorms", "entrada", "entrega", "direto", "ordem"].forEach(function (n) {
+      if (params.get(n)) { sel(n).value = params.get(n); veio = true; }
+    });
+    if (veio) aplicar();
+
+    /* ---------- Imóvel ideal ---------- */
+    var fi = document.getElementById("ideal-form");
+    var res = document.getElementById("ideal-res");
+    fi.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var f = new FormData(fi);
+      var en = num(f.get("entrada")), me = num(f.get("mensal")), re = num(f.get("renda"));
+      var d = f.get("dorms"), pr = f.get("prioridade"), dir = f.get("direto");
+      var lista = cartoes.filter(function (c) {
+        return (!en || Number(c.dataset.entrada) <= en) &&
+          (!me || !Number(c.dataset.mensal) || Number(c.dataset.mensal) <= me) &&
+          (!re || !Number(c.dataset.renda) || Number(c.dataset.renda) <= re) &&
+          (!d || c.dataset.dorms.split(",").indexOf(d) >= 0) &&
+          (!dir || c.dataset.direto === dir);
+      });
+      var k = { mar: function (c) { return Number(c.dataset.mar); }, entrada: function (c) { return Number(c.dataset.entrada); },
+        entrega: function (c) { return c.dataset.entrega; }, area: function (c) { return -Number(c.dataset.area); } }[pr];
+      lista.sort(function (x, y) { var a = k(x), z = k(y); return a < z ? -1 : a > z ? 1 : 0; });
+      res.innerHTML = "";
+      if (!lista.length) {
+        res.innerHTML = "<p>Nenhum lançamento cabe nesses valores pelas tabelas publicadas. Fale com o Carlos: muitas construtoras negociam entrada e parcelas.</p>";
+        return;
+      }
+      var p = document.createElement("p");
+      p.textContent = lista.length + (lista.length === 1 ? " lançamento cabe" : " lançamentos cabem") + " no seu orçamento. Os " + Math.min(3, lista.length) + " mais indicados:";
+      res.appendChild(p);
+      var g = document.createElement("div");
+      g.className = "grade";
+      lista.slice(0, 3).forEach(function (c) { var n = c.cloneNode(true); n.hidden = false; g.appendChild(n); });
+      res.appendChild(g);
+      res.scrollIntoView({ block: "nearest" });
+    });
+  }
+
+  /* ---------- Galeria ---------- */
+  var gal = document.querySelector(".galeria");
+  var visor = document.getElementById("visor");
+  if (gal && visor) {
+    var fotos = JSON.parse(gal.dataset.fotos);
+    var atual = 0;
+    var img = visor.querySelector("img");
+    var cont = visor.querySelector(".visor__cont");
+    var principal = gal.querySelector(".galeria__principal img");
+    var mostrar = function (i) {
+      atual = (i + fotos.length) % fotos.length;
+      img.src = fotos[atual];
+      cont.textContent = (atual + 1) + " de " + fotos.length;
+    };
+    var abrir = function (i) { mostrar(i); visor.hidden = false; document.body.style.overflow = "hidden"; visor.querySelector(".visor__fechar").focus(); };
+    var fechar = function () { visor.hidden = true; document.body.style.overflow = ""; };
+    gal.querySelector(".galeria__principal").addEventListener("click", function () { abrir(atual); });
+    gal.querySelectorAll(".galeria__mini").forEach(function (b) {
+      b.addEventListener("click", function () {
+        atual = Number(b.dataset.i);
+        principal.src = fotos[atual];
+        gal.querySelectorAll(".galeria__mini").forEach(function (x) { x.classList.toggle("ativo", x === b); });
+      });
+    });
+    visor.querySelector(".visor__fechar").addEventListener("click", fechar);
+    visor.querySelector(".visor__ant").addEventListener("click", function () { mostrar(atual - 1); });
+    visor.querySelector(".visor__prox").addEventListener("click", function () { mostrar(atual + 1); });
+    visor.addEventListener("click", function (ev) { if (ev.target === visor) fechar(); });
+    document.addEventListener("keydown", function (ev) {
+      if (visor.hidden) return;
+      if (ev.key === "Escape") fechar();
+      if (ev.key === "ArrowLeft") mostrar(atual - 1);
+      if (ev.key === "ArrowRight") mostrar(atual + 1);
+    });
+  }
+
+  /* ---------- Simulador do imóvel ---------- */
+  var sim = document.querySelector(".sim");
+  if (sim) {
+    var s = JSON.parse(sim.dataset.sim);
+    var form = sim.querySelector(".sim__form");
+    var ol = sim.querySelector(".sim__etapas");
+    var fim = sim.querySelector(".sim__fim");
+    var meses = 0;
+    if (s.entrega && s.entrega !== "9999-12") {
+      var hoje = new Date(), a = Number(s.entrega.slice(0, 4)), m = Number(s.entrega.slice(5, 7));
+      meses = Math.max(1, (a - hoje.getFullYear()) * 12 + (m - 1 - hoje.getMonth()));
+    }
+    var desenhar = function () {
+      var f = new FormData(form);
+      var hojeV = num(f.get("hoje")), mes = num(f.get("mes")), renda = num(f.get("renda")), fgts = num(f.get("fgts"));
+      var preench = hojeV || mes || renda || fgts;
+      var etapas = [];
+      var st = function (ok, txtOk, txtFalta) { return preench ? { ok: ok, s: ok ? txtOk : txtFalta } : { ok: null, s: "" }; };
+      if (s.entrada) {
+        var r = st(hojeV >= s.entrada, "Cabe. Sobram " + fmt(hojeV - s.entrada) + ".", "Faltam " + fmt(s.entrada - hojeV) + ".");
+        etapas.push({ q: "Na assinatura", t: "Entrada", v: fmt(s.entrada), r: r });
+      }
+      if (s.mensal) {
+        var mesEq = s.mensal + (s.anual && s.anual_qtd ? (s.anual * s.anual_qtd) / Math.max(s.mensal_qtd, 1) : 0);
+        var r2 = st(mes >= s.mensal, "Cabe no seu mês.", "Faltam " + fmt(s.mensal - mes) + " por mês.");
+        etapas.push({ q: "Durante a obra", t: "Parcelas mensais", v: s.mensal_qtd + " × " + fmt(s.mensal), r: r2 });
+        if (s.anual) {
+          var guardaAnual = s.anual / 12;
+          etapas.push({ q: "Durante a obra", t: "Parcelas anuais", v: s.anual_qtd + " × " + fmt(s.anual),
+            r: preench ? { ok: mes >= s.mensal + guardaAnual, s: "Guarde cerca de " + fmt(guardaAnual) + " por mês para cada anual." } : { ok: null, s: "" } });
+        }
+      }
+      if (s.chaves) {
+        var sobraEntrada = Math.max(0, hojeV - s.entrada);
+        var faltaChaves = Math.max(0, s.chaves - fgts - sobraEntrada);
+        var porMes = meses ? faltaChaves / meses : faltaChaves;
+        etapas.push({ q: "Na entrega das chaves", t: "Parcela das chaves", v: fmt(s.chaves),
+          r: preench ? { ok: faltaChaves === 0, s: faltaChaves === 0 ? "Coberta pelo FGTS e pela sobra da entrada." : "Guarde cerca de " + fmt(porMes) + " por mês até a entrega." } : { ok: null, s: meses ? "Cerca de " + fmt(s.chaves / meses) + " por mês até a entrega." : "" } });
+      }
+      if (s.saldo) {
+        var r4 = s.renda ? st(renda >= s.renda, "Renda dentro do indicado.", "Renda indicada: " + fmt(s.renda) + ". Pode somar mais de uma pessoa.") : { ok: null, s: "" };
+        etapas.push({ q: "Após a entrega", t: s.direto ? "Saldo direto com a construtora" : "Saldo pelo banco", v: fmt(s.saldo), r: r4 });
+      }
+      ol.innerHTML = "";
+      etapas.forEach(function (e, i) {
+        var li = document.createElement("li");
+        if (e.r.ok === true) li.className = "ok";
+        if (e.r.ok === false) li.className = "falta";
+        li.innerHTML = '<p class="q"></p><p class="t"></p><p class="v"></p><p class="s"></p>';
+        li.querySelector(".q").textContent = (i + 1) + " · " + e.q;
+        li.querySelector(".t").textContent = e.t;
+        li.querySelector(".v").textContent = e.v;
+        li.querySelector(".s").textContent = e.r.s;
+        ol.appendChild(li);
+      });
+      if (!preench) { fim.textContent = ""; return; }
+      var faltas = etapas.filter(function (e) { return e.r.ok === false; }).length;
+      fim.innerHTML = faltas === 0
+        ? "<strong>Pelos valores publicados, o plano cabe no seu orçamento.</strong> Peça a tabela para escolher a unidade."
+        : "<strong>" + faltas + (faltas === 1 ? " etapa ainda não fecha" : " etapas ainda não fecham") + ".</strong> Dá para negociar entrada e parcelas com a construtora; o Carlos monta a condição com você.";
+    };
+    form.addEventListener("input", desenhar);
+    desenhar();
+  }
+})();

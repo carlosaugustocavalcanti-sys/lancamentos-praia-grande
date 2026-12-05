@@ -1,0 +1,11 @@
+# Lançamentos em Praia Grande
+
+Site estático com os lançamentos em obras de Praia Grande: fotos, ficha, fluxo de pagamento, simulador e filtros. Separado do painel imobiliário.
+
+- `scripts/extrair.py` lê as fichas de murraylancamentos.com.br e grava `dados/lancamentos.json` e `fotos/`.
+- `scripts/gerar.py` gera `index.html` e `imoveis/<slug>/index.html` a partir dos dados e de `config.json`.
+- `.github/workflows/atualizar.yml` roda os dois a cada 3 dias e publica no GitHub Pages.
+
+Rodar local: `python3 -m venv .venv && .venv/bin/pip install pillow && .venv/bin/python scripts/extrair.py && .venv/bin/python scripts/gerar.py`
+
+WhatsApp dos botões: preencha `whatsapp` em `config.json` (vazio = botões abrem o direct do Instagram).
