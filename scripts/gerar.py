@@ -14,7 +14,11 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(RAIZ, "config.json"), encoding="utf-8"))
 DADOS = json.load(open(os.path.join(RAIZ, "dados", "lancamentos.json"), encoding="utf-8"))
 _painel = os.path.join(RAIZ, "dados", "painel.json")
-EXTRA = json.load(open(_painel, encoding="utf-8"))["lancamentos"] if os.path.exists(_painel) else []
+_PJ = json.load(open(_painel, encoding="utf-8")) if os.path.exists(_painel) else {}
+EXTRA = _PJ.get("lancamentos", [])
+for _it in DADOS["lancamentos"]:
+    _it["unidades"] = _PJ.get("unidades_murray", {}).get(_it["slug"], [])
+    _it["unidades_tabela"] = _PJ.get("tabela_murray", {}).get(_it["slug"])
 
 import unicodedata
 
@@ -275,6 +279,7 @@ def cartao(it, prefixo):
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>{e(ent_curta)}</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento">{''.join(linhas)}{total}</dl>
+      {f'<p class="cartao__unid">{len(it["unidades"])} {"unidade disponível" if len(it["unidades"]) == 1 else "unidades disponíveis"}</p>' if it.get("unidades") else ''}
       <span class="botao botao--largo cartao__ver">Ver detalhes</span>
     </div>
   </a>
@@ -406,6 +411,79 @@ def pagina_inicial():
     return cabeca(titulo, desc, "", "", foto) + corpo + rodape("")
 
 
+def secao_unidades(it):
+    us = it.get("unidades") or []
+    nome = it["nome"]
+    if not us:
+        if it.get("origem") == "construtora" and not it.get("ficha", {}).get("Unidades disponíveis"):
+            return ""
+        qtd = it.get("ficha", {}).get("Unidades disponíveis")
+        txt = f"{qtd} unidades disponíveis. " if qtd else ""
+        return f"""<section class="secao" id="unidades">
+  <div class="secao__cab"><p class="etiqueta">Unidades disponíveis</p><h2>Escolha a <mark>unidade</mark></h2>
+  <p class="secao__sub">{e(txt)}A tabela com andar, metragem e valor de cada unidade é enviada na hora pelo WhatsApp.</p></div>
+  <a class="botao" href="{e(wa(f'Olá, Carlos! Quero a tabela de unidades disponíveis do {nome}.'))}" target="_blank" rel="noopener">Receber a tabela de unidades</a>
+</section>"""
+    tem = lambda k: any(u.get(k) for u in us)
+    per = next((u["periodicas"][2] for u in us if u.get("periodicas")), "anuais")
+    cols = [("predio", "Torre")] if tem("predio") else []
+    cols += [("unidade", "Unidade")] + ([("andar", "Andar")] if tem("andar") else []) + [("tipologia", "Tipologia"), ("area", "Área")]
+    cols += ([("vagas", "Vagas")] if tem("vagas") else []) + [("valor", "Valor")]
+    cols += [("entrada", "Entrada")] if tem("entrada") else []
+    cols += [("mensais", "Mensais")] if tem("mensais") else []
+    cols += [("periodicas", per.capitalize())] if tem("periodicas") else []
+    cols += [("unica", "Parcela única")] if tem("unica") else []
+    cols += [("chaves", "Chaves")] if tem("chaves") else []
+    cols += [("saldo", "Saldo")] if tem("saldo") else []
+
+    def cel(u, k):
+        v = u.get(k)
+        if v in (None, "", []):
+            return "–"
+        if k == "area":
+            return f"{v:.2f}".replace(".", ",") + " m²"
+        if k in ("valor", "chaves", "saldo", "unica"):
+            return reais(v)
+        if k == "entrada":
+            return reais(v) + (f" <small>em {u['entrada_qtd']}x</small>" if u.get("entrada_qtd") else "")
+        if k in ("mensais", "periodicas"):
+            return f"{v[0]} × {reais(v[1])}"
+        if k == "andar":
+            return f"{v}º"
+        if k == "tipologia" and u.get("vista"):
+            return f"{e(v)} <small>· {e(u['vista'])}</small>"
+        return e(v)
+
+    dms = sorted({u.get("dm") for u in us if u.get("dm")}, key=lambda x: (x != "k", x))
+    rot_dm = lambda d: "Kitnet" if d == "k" else (f"{d} dorm." if d == "1" else f"{d} dorms.")
+    chips = ""
+    if len(dms) > 1:
+        chips = '<div class="unid__chips" role="group" aria-label="Filtrar por dormitórios"><button type="button" class="chip ativo" data-dm="">Todas</button>' + "".join(
+            f'<button type="button" class="chip" data-dm="{e(d)}">{rot_dm(d)} <span>{sum(1 for u in us if u.get("dm") == d)}</span></button>' for d in dms) + "</div>"
+    linhas = []
+    for i, u in enumerate(us):
+        ref = f"unidade {u['unidade']}" if u.get("unidade") else u.get("tipologia", "")
+        link = wa(f"Olá, Carlos! Tenho interesse na {ref} do {nome}" + (f" ({u['predio']})" if u.get("predio") else "") + f", de {reais(u['valor'])}.")
+        tds = "".join(f'<td data-rot="{e(r)}"><span>{cel(u, k)}</span></td>' for k, r in cols)
+        extra = ' class="extra"' if i >= 15 else ""
+        linhas.append(f'<tr data-dm="{e(u.get("dm") or "")}" data-valor="{u["valor"]}" data-entrada="{u.get("entrada") or u["valor"]}" data-andar="{u.get("andar") or 0}"{extra}>{tds}'
+                      f'<td class="unid__acao"><a href="{e(link)}" target="_blank" rel="noopener">Quero esta</a></td></tr>')
+    cab = "".join(f"<th>{e(r)}</th>" for _, r in cols) + '<th><span class="sr">Ação</span></th>'
+    mais = f'<button type="button" class="botao botao--claro unid__mais">Ver todas as {len(us)} unidades</button>' if len(us) > 15 else ""
+    tab = f"Tabela de {it['unidades_tabela']}. " if it.get("unidades_tabela") else ""
+    return f"""<section class="secao" id="unidades">
+  <div class="secao__cab"><p class="etiqueta">Unidades disponíveis</p><h2>{len(us)} {'unidade' if len(us) == 1 else 'unidades'} <mark>à venda</mark></h2>
+  <p class="secao__sub">{e(tab)}Valores e fluxo de cada unidade conforme a tabela da construtora. Clique em “Quero esta” para reservar ou tirar dúvidas.</p></div>
+  <div class="unid" data-total="{len(us)}">
+    <div class="unid__barra">{chips}<label class="unid__ordem">Ordenar<select><option value="valor">Menor valor</option><option value="entrada">Menor entrada</option><option value="andar">Andar mais alto</option></select></label></div>
+    <p class="unid__cont" aria-live="polite"></p>
+    <div class="unid__rolagem"><table class="tabela tabela--unid"><thead><tr>{cab}</tr></thead><tbody>{''.join(linhas)}</tbody></table></div>
+    {mais}
+  </div>
+  <p class="nota">Disponibilidade muda a cada venda; confirme a unidade antes de fechar. Saldo indicado como financiamento bancário, salvo quando o pagamento é direto com a construtora.</p>
+</section>"""
+
+
 def pagina_imovel(it):
     p = "../../"
     nome, curto = it["nome"], nome_curto(it)
@@ -499,6 +577,7 @@ def pagina_imovel(it):
         {"@type": "Question", "name": q["pergunta"], "acceptedAnswer": {"@type": "Answer", "text": q["resposta"]}} for q in it["faq"]]}
 
     atual = f"Valores atualizados em {it['valores_atualizados_em']}" if it.get("valores_atualizados_em") else f"Conferido em {CONFERIDO}"
+    unidades_html = secao_unidades(it)
     sobre = ""
     if it.get("sobre"):
         sobre = f"""<section class="secao secao--sobre"><div class="secao__cab"><p class="etiqueta">Sobre o empreendimento</p><h2>{e(it.get('titulo_sobre') or curto)}</h2></div><p class="sobre__texto">{e(it['sobre'])}</p></section>"""
@@ -520,6 +599,7 @@ def pagina_imovel(it):
       <dl>{''.join(resumo_linhas)}{total}</dl>
       {renda}
       <a class="botao botao--largo" href="{e(wa(msg))}" target="_blank" rel="noopener">Receber tabela e plantas</a>
+      {f'<a class="link" href="#unidades">Ver as {len(it["unidades"])} unidades disponíveis →</a><br>' if len(it.get("unidades") or []) > 1 else ''}
       <a class="link" href="#simulador">Simular se cabe no meu bolso →</a>
       <p class="nota">Valores da unidade de referência. Sujeitos a alteração e à disponibilidade.</p>
     </div>
@@ -527,6 +607,7 @@ def pagina_imovel(it):
 </section>
 
 {sobre}
+{unidades_html}
 <section class="secao" id="fluxo">
   <div class="secao__cab"><p class="etiqueta">Condições de pagamento</p><h2>Como o pagamento é <mark>dividido</mark></h2><p class="secao__sub">Da assinatura até depois da entrega das chaves.</p></div>
   <ol class="fluxo">{''.join(etapas)}</ol>

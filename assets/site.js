@@ -155,6 +155,42 @@
     });
   }
 
+  /* ---------- Unidades disponíveis ---------- */
+  document.querySelectorAll(".unid").forEach(function (box) {
+    var tbody = box.querySelector("tbody");
+    var linhas = Array.prototype.slice.call(tbody.querySelectorAll("tr"));
+    var cont = box.querySelector(".unid__cont");
+    var mais = box.querySelector(".unid__mais");
+    var ordem = box.querySelector(".unid__ordem select");
+    var dm = "", todas = !mais;
+    var desenhar = function () {
+      var chave = ordem.value;
+      linhas.sort(function (a, b) {
+        if (chave === "andar") return Number(b.dataset.andar) - Number(a.dataset.andar) || Number(a.dataset.valor) - Number(b.dataset.valor);
+        return Number(a.dataset[chave]) - Number(b.dataset[chave]);
+      });
+      var vis = 0;
+      linhas.forEach(function (tr) {
+        var ok = !dm || tr.dataset.dm === dm;
+        if (ok) vis++;
+        tr.hidden = !ok || (!todas && vis > 15);
+        tbody.appendChild(tr);
+      });
+      cont.textContent = (dm ? vis + " de " + linhas.length : linhas.length) + (linhas.length === 1 ? " unidade" : " unidades") + (!todas && vis > 15 ? ", mostrando 15" : "");
+      if (mais) mais.hidden = todas || vis <= 15;
+    };
+    box.querySelectorAll(".chip").forEach(function (c) {
+      c.addEventListener("click", function () {
+        dm = c.dataset.dm;
+        box.querySelectorAll(".chip").forEach(function (x) { x.classList.toggle("ativo", x === c); x.setAttribute("aria-pressed", x === c); });
+        desenhar();
+      });
+    });
+    ordem.addEventListener("change", desenhar);
+    if (mais) mais.addEventListener("click", function () { todas = true; desenhar(); });
+    desenhar();
+  });
+
   /* ---------- Simulador do imóvel ---------- */
   var sim = document.querySelector(".sim");
   if (sim) {

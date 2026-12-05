@@ -99,6 +99,51 @@ def soma_fluxo(f):
     return t
 
 
+def unidades_publicas(p, rotulo_predio=None):
+    """Unidades disponíveis da tabela da construtora, só com dados de vitrine (sem obs/fonte/contato)."""
+    vistas, saida = set(), []
+    for u in p.get("unidades", []):
+        if u.get("mercado") != "construtora" or u.get("status") != "disponivel" or not u.get("valor"):
+            continue
+        chave = (str(u.get("unidade") or ""), round(u["valor"]))
+        if chave in vistas:
+            continue
+        vistas.add(chave)
+        f = u.get("fluxo") or {}
+        r = {"unidade": u.get("unidade"), "andar": u.get("andar") if isinstance(u.get("andar"), int) else None,
+             "tipologia": re.sub(r"\s*\([^)]*m²\)", "", u.get("tipologia") or ""),
+             "dm": u.get("dm"), "area": u.get("area"), "valor": round(u["valor"])}
+        m = re.match(r"\d", str(u.get("vagas") or ""))
+        if m:
+            r["vagas"] = int(m.group(0))
+        if u.get("vista") and "mar" in str(u["vista"]).lower():
+            r["vista"] = "Vista mar"
+        if rotulo_predio:
+            r["predio"] = rotulo_predio
+        if f.get("entrada"):
+            r["entrada"] = round(f["entrada"])
+            if (f.get("entradaQtd") or 0) > 1:
+                r["entrada_qtd"] = f["entradaQtd"]
+            if f.get("parcQtd") and f.get("parcVal"):
+                r["mensais"] = [f["parcQtd"], round(f["parcVal"])]
+            if f.get("anualQtd") and f.get("anualVal"):
+                r["periodicas"] = [f["anualQtd"], round(f["anualVal"]), "semestrais" if f.get("periodo") == "semestral" else "anuais"]
+            if f.get("chaves"):
+                r["chaves"] = round(f["chaves"])
+            if f.get("unica"):
+                r["unica"] = round(f["unica"])
+            saldo = f.get("financiamento")
+            if not saldo:
+                resto = u["valor"] - soma_fluxo(f)
+                saldo = resto if resto > u["valor"] * 0.05 else None
+            if saldo:
+                r["saldo"] = round(saldo)
+        elif u.get("entrada"):
+            r["entrada"] = round(u["entrada"])
+        saida.append(r)
+    return sorted(saida, key=lambda r: (r["valor"]))
+
+
 def montar(p, fotos_painel):
     lanc = p.get("lanc") or {}
     us = [u for u in p["unidades"] if u.get("mercado") == "construtora" and u.get("status") == "disponivel"
@@ -238,6 +283,7 @@ def montar(p, fotos_painel):
         "endereco": p.get("endereco"), "cep": None, "geo": None, "preco_total": round(valor),
         "entrega_iso": ent_iso, "tipologias": tip, "fluxo": etapas, "fluxo_notas": notas,
         "financiamento_direto": direto and tem_fluxo, "diferenciais": difs, "entorno": [], "faq": faq,
+        "unidades": unidades_publicas(p), "unidades_tabela": atual,
         "fotos_origem": fotos, "ordem": 500 + {"lancamento": 0, "obra": 100}.get(p["fase"], 200) + (lanc.get("ordem") or 99), "distancia_mar": None,
     }
 
@@ -267,19 +313,31 @@ def main():
     chaves_m = [(norm(x["nome"]), x["bairro"]) for x in murray]
 
     def na_murray(p):
+        """Slug da Murray que é o mesmo prédio, ou None."""
         if p["id"] in NUNCA_CASAR:
-            return False
+            return None
         if SEMPRE_CASAR.get(p["id"]) in {x["slug"] for x in murray}:
-            return True
+            return SEMPRE_CASAR[p["id"]]
         n, b = norm(p["nome"]), BAIRROS.get(p["bairro"], p["bairro"])
-        return any(k and (k == n or k in n or n in k) and bm == b for k, bm in chaves_m)
+        for x in murray:
+            k = norm(x["nome"])
+            if k and (k == n or k in n or n in k) and x["bairro"] == b:
+                return x["slug"]
+        return None
 
-    itens, casados = [], []
+    itens, casados, unid_murray, tab_murray = [], [], {}, {}
     for p in estoque:
         if not any(u.get("mercado") == "construtora" for u in p.get("unidades", [])):
             continue
-        if na_murray(p):
-            casados.append(p["nome"]); continue
+        slug_m = na_murray(p)
+        if slug_m:
+            casados.append(p["nome"])
+            torre = re.search(r"torre\s+\w+", p["nome"], re.I)
+            unid_murray.setdefault(slug_m, []).extend(unidades_publicas(p, torre.group(0).title() if torre else None))
+            for t in p.get("tabelas", []):
+                if t.get("atualizadoEm") and t.get("origem") in ("lancamentos", "lanc-drive"):
+                    tab_murray[slug_m] = t["atualizadoEm"]
+            continue
         it = montar(p, fotos_painel)
         if it:
             itens.append(it)
@@ -307,7 +365,9 @@ def main():
 
     with open(os.path.join(RAIZ, "dados", "painel.json"), "w", encoding="utf-8") as f:
         json.dump({"conferido_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                   "ja_na_murray": sorted(casados), "lancamentos": itens}, f, ensure_ascii=False, indent=1)
+                   "ja_na_murray": sorted(casados),
+                   "unidades_murray": {k: sorted(v, key=lambda r: r["valor"]) for k, v in unid_murray.items()},
+                   "tabela_murray": tab_murray, "lancamentos": itens}, f, ensure_ascii=False, indent=1)
     print(f"painel: {len(itens)} prédios novos no site, {len(casados)} já estavam pela Murray, "
           f"{sum(len(i['fotos']) for i in itens)} fotos")
 
