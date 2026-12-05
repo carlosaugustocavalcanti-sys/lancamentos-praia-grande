@@ -63,6 +63,7 @@
     <h2>Escolha seu <mark>empreendimento</mark></h2>
   </div>
   <div class="filtros" id="filtros">
+    <label class="filtros__nome">Nome do empreendimento<input type="search" name="nome" placeholder="Digite o nome, ex.: Vertis" autocomplete="off"></label>
     <label>Bairro<select name="bairro"><option value="">Todos</option><option value="Aviação">Aviação</option><option value="Boqueirão">Boqueirão</option><option value="Caiçara">Caiçara</option><option value="Canto do Forte">Canto do Forte</option><option value="Centro">Centro</option><option value="Flórida">Flórida</option><option value="Guilhermina">Guilhermina</option><option value="Jardim Imperador">Jardim Imperador</option><option value="Jardim Real">Jardim Real</option><option value="Maracanã">Maracanã</option><option value="Ocian">Ocian</option><option value="Solemar">Solemar</option><option value="Tupi">Tupi</option><option value="Vila Mirim">Vila Mirim</option><option value="Vilamar">Vilamar</option></select></label>
     <label>Dormitórios<select name="dorms"><option value="">Qualquer</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
     <label>Entrada até<select name="entrada"><option value="">Qualquer</option><option value="35000">R$ 35 mil</option><option value="50000">R$ 50 mil</option><option value="75000">R$ 75 mil</option><option value="100000">R$ 100 mil</option><option value="150000">R$ 150 mil</option></select></label>
@@ -74,7 +75,7 @@
   </div>
   <p class="contagem" id="contagem" aria-live="polite">168 empreendimentos</p>
   <div class="grade" id="grade">
-<article class="cartao" data-bairro="Aviação" data-dorms="2" data-entrada="78456" data-mensal="3256" data-entrega="2029-02" data-mar="300" data-area="0" data-direto="1" data-ordem="0" data-renda="0" data-nome="Vertis" data-fase="Em obras">
+<article class="cartao" data-bairro="Aviação" data-dorms="2" data-entrada="78456" data-mensal="3256" data-entrega="2029-02" data-mar="300" data-area="0" data-direto="1" data-ordem="0" data-renda="0" data-nome="residencialvertis vertis" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/vertis/index.html">
     <div class="cartao__foto"><img src="fotos/vertis/01.jpg" alt="Fachada do Residencial Vertis" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -90,7 +91,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2" data-entrada="99116" data-mensal="3504" data-entrega="2028-03" data-mar="150" data-area="0" data-direto="1" data-ordem="1" data-renda="0" data-nome="Oasis Camboriú" data-fase="Em obras">
+<article class="cartao" data-bairro="Aviação" data-dorms="2" data-entrada="99116" data-mensal="3504" data-entrega="2028-03" data-mar="150" data-area="0" data-direto="1" data-ordem="1" data-renda="0" data-nome="residencialoasiscamboriu oasiscamboriu" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/oasis-camboriu/index.html">
     <div class="cartao__foto"><img src="fotos/oasis-camboriu/01.jpg" alt="Fachada do Residencial Oasis Camboriú" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -106,7 +107,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="72152" data-mensal="2505" data-entrega="2029-11" data-mar="350" data-area="143" data-direto="0" data-ordem="2" data-renda="25000" data-nome="Copenhagen" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="72152" data-mensal="2505" data-entrega="2029-11" data-mar="350" data-area="143" data-direto="0" data-ordem="2" data-renda="25000" data-nome="residencialcopenhagen copenhagen" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/copenhagen/index.html">
     <div class="cartao__foto"><img src="fotos/copenhagen/01.jpg" alt="Fachada do Residencial Copenhagen" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -122,7 +123,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2" data-entrada="30000" data-mensal="2367" data-entrega="2029-03" data-mar="500" data-area="70" data-direto="0" data-ordem="3" data-renda="13500" data-nome="Palermo" data-fase="Em obras">
+<article class="cartao" data-bairro="Aviação" data-dorms="2" data-entrada="30000" data-mensal="2367" data-entrega="2029-03" data-mar="500" data-area="70" data-direto="0" data-ordem="3" data-renda="13500" data-nome="residencialpalermo palermo" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/palermo/index.html">
     <div class="cartao__foto"><img src="fotos/palermo/01.jpg" alt="Fachada do Residencial Palermo" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -138,7 +139,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="34777" data-mensal="2608" data-entrega="2029-09" data-mar="400" data-area="80" data-direto="0" data-ordem="4" data-renda="15500" data-nome="Maya Guilhermina" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="34777" data-mensal="2608" data-entrega="2029-09" data-mar="400" data-area="80" data-direto="0" data-ordem="4" data-renda="15500" data-nome="residencialmayaguilhermina mayaguilhermina" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/mayaguilhermina/index.html">
     <div class="cartao__foto"><img src="fotos/mayaguilhermina/01.jpg" alt="Fachada do Residencial Maya Guilhermina" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -154,7 +155,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="85348" data-mensal="2312" data-entrega="2030-05" data-mar="100" data-area="144" data-direto="0" data-ordem="5" data-renda="25000" data-nome="Vivá" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="85348" data-mensal="2312" data-entrega="2030-05" data-mar="100" data-area="144" data-direto="0" data-ordem="5" data-renda="25000" data-nome="residencialviva viva" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/viva/index.html">
     <div class="cartao__foto"><img src="fotos/viva/01.jpg" alt="Fachada do Residencial Vivá" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -170,7 +171,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="29900" data-mensal="3512" data-entrega="2029-01" data-mar="450" data-area="0" data-direto="0" data-ordem="6" data-renda="17500" data-nome="Park Avenue" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="29900" data-mensal="3512" data-entrega="2029-01" data-mar="450" data-area="0" data-direto="0" data-ordem="6" data-renda="17500" data-nome="residencialparkavenue parkavenue" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/park-avenue/index.html">
     <div class="cartao__foto"><img src="fotos/park-avenue/01.jpg" alt="Fachada do Residencial Park Avenue" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -186,7 +187,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Ocian" data-dorms="2,3" data-entrada="42000" data-mensal="2500" data-entrega="2028-12" data-mar="80" data-area="101" data-direto="0" data-ordem="7" data-renda="13000" data-nome="Villaggio di Fiori" data-fase="Em obras">
+<article class="cartao" data-bairro="Ocian" data-dorms="2,3" data-entrada="42000" data-mensal="2500" data-entrega="2028-12" data-mar="80" data-area="101" data-direto="0" data-ordem="7" data-renda="13000" data-nome="residencialvillaggiodifiori villaggiodifiori" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/villaggiodifiori/index.html">
     <div class="cartao__foto"><img src="fotos/villaggiodifiori/01.jpg" alt="Fachada do Residencial Villaggio di Fiori" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -202,7 +203,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="1,2" data-entrada="61665" data-mensal="1845" data-entrega="9999-12" data-mar="600" data-area="71" data-direto="1" data-ordem="8" data-renda="0" data-nome="Palazzo" data-fase="Em obras">
+<article class="cartao" data-bairro="Caiçara" data-dorms="1,2" data-entrada="61665" data-mensal="1845" data-entrega="9999-12" data-mar="600" data-area="71" data-direto="1" data-ordem="8" data-renda="0" data-nome="residencialpalazzo palazzo" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/palazzo/index.html">
     <div class="cartao__foto"><img src="fotos/palazzo/01.jpg" alt="Fachada do Residencial Palazzo" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -218,7 +219,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="56473" data-mensal="0" data-entrega="2026-08" data-mar="250" data-area="68" data-direto="0" data-ordem="9" data-renda="15000" data-nome="Max 10" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="56473" data-mensal="0" data-entrega="2026-08" data-mar="250" data-area="68" data-direto="0" data-ordem="9" data-renda="15000" data-nome="residencialmax10 max10" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/max-10/index.html">
     <div class="cartao__foto"><img src="fotos/max-10/01.jpg" alt="Fachada do Residencial Max 10" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -234,7 +235,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="25000" data-mensal="0" data-entrega="2026-08" data-mar="200" data-area="76" data-direto="0" data-ordem="10" data-renda="15500" data-nome="Arcoli 4" data-fase="Em obras">
+<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="25000" data-mensal="0" data-entrega="2026-08" data-mar="200" data-area="76" data-direto="0" data-ordem="10" data-renda="15500" data-nome="residencialarcoli4 arcoli4" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/arcoli-4/index.html">
     <div class="cartao__foto"><img src="fotos/arcoli-4/01.jpg" alt="Fachada do Residencial Arcoli 4" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -250,7 +251,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="52813" data-mensal="2362" data-entrega="2029-12" data-mar="60" data-area="80" data-direto="0" data-ordem="11" data-renda="16000" data-nome="Cabernet" data-fase="Em obras">
+<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="52813" data-mensal="2362" data-entrega="2029-12" data-mar="60" data-area="80" data-direto="0" data-ordem="11" data-renda="16000" data-nome="residencialcabernet cabernet" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/cabernet/index.html">
     <div class="cartao__foto"><img src="fotos/cabernet/01.jpg" alt="Fachada do Residencial Cabernet" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -266,7 +267,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="135519" data-mensal="2055" data-entrega="2027-12" data-mar="300" data-area="118" data-direto="1" data-ordem="12" data-renda="0" data-nome="Plácido Carvalho" data-fase="Em obras">
+<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="135519" data-mensal="2055" data-entrega="2027-12" data-mar="300" data-area="118" data-direto="1" data-ordem="12" data-renda="0" data-nome="residencialplacidocarvalho placidocarvalho" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/placido-carvalho/index.html">
     <div class="cartao__foto"><img src="fotos/placido-carvalho/01.jpg" alt="Fachada do Residencial Plácido Carvalho" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -282,7 +283,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="191760" data-mensal="7457" data-entrega="2028-08" data-mar="750" data-area="134" data-direto="1" data-ordem="13" data-renda="0" data-nome="Jequitibá" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="191760" data-mensal="7457" data-entrega="2028-08" data-mar="750" data-area="134" data-direto="1" data-ordem="13" data-renda="0" data-nome="residencialjequitiba jequitiba" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/jequitiba/index.html">
     <div class="cartao__foto"><img src="fotos/jequitiba/01.jpg" alt="Fachada do Residencial Jequitibá" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -298,7 +299,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="77713" data-mensal="3970" data-entrega="2028-09" data-mar="350" data-area="129" data-direto="0" data-ordem="14" data-renda="28500" data-nome="Vaz 300" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="77713" data-mensal="3970" data-entrega="2028-09" data-mar="350" data-area="129" data-direto="0" data-ordem="14" data-renda="28500" data-nome="residencialvaz300 vaz300" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/vaz-300/index.html">
     <div class="cartao__foto"><img src="fotos/vaz-300/01.jpg" alt="Fachada do Residencial Vaz 300" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -314,7 +315,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="28997" data-mensal="2659" data-entrega="2028-12" data-mar="400" data-area="89" data-direto="0" data-ordem="15" data-renda="15000" data-nome="Atlantic Square" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="28997" data-mensal="2659" data-entrega="2028-12" data-mar="400" data-area="89" data-direto="0" data-ordem="15" data-renda="15000" data-nome="residencialatlanticsquare atlanticsquare" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/atlantic-square/index.html">
     <div class="cartao__foto"><img src="fotos/atlantic-square/01.jpg" alt="Fachada do Residencial Atlantic Square" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -330,7 +331,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="1" data-entrada="33300" data-mensal="634" data-entrega="2028-04" data-mar="50" data-area="43" data-direto="0" data-ordem="16" data-renda="9500" data-nome="Paolo Veronese" data-fase="Em obras">
+<article class="cartao" data-bairro="Aviação" data-dorms="1" data-entrada="33300" data-mensal="634" data-entrega="2028-04" data-mar="50" data-area="43" data-direto="0" data-ordem="16" data-renda="9500" data-nome="residencialpaoloveronese paoloveronese" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/paolo-veronese/index.html">
     <div class="cartao__foto"><img src="fotos/paolo-veronese/01.jpg" alt="Fachada do Residencial Paolo Veronese" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -346,7 +347,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Jardim Real" data-dorms="2,3" data-entrada="114659" data-mensal="3821" data-entrega="2027-08" data-mar="0" data-area="107" data-direto="0" data-ordem="17" data-renda="13500" data-nome="Maya" data-fase="Em obras">
+<article class="cartao" data-bairro="Jardim Real" data-dorms="2,3" data-entrada="114659" data-mensal="3821" data-entrega="2027-08" data-mar="0" data-area="107" data-direto="0" data-ordem="17" data-renda="13500" data-nome="residencialmaya maya" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/maya/index.html">
     <div class="cartao__foto"><img src="fotos/maya/01.jpg" alt="Fachada do Residencial Maya" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -362,7 +363,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="1,2,3" data-entrada="100000" data-mensal="2833" data-entrega="2027-11" data-mar="100" data-area="118" data-direto="0" data-ordem="18" data-renda="0" data-nome="Natallia Maia" data-fase="Em obras">
+<article class="cartao" data-bairro="Aviação" data-dorms="1,2,3" data-entrada="100000" data-mensal="2833" data-entrega="2027-11" data-mar="100" data-area="118" data-direto="0" data-ordem="18" data-renda="0" data-nome="residencialnatalliamaia natalliamaia" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/natallia-maia/index.html">
     <div class="cartao__foto"><img src="fotos/natallia-maia/01.jpg" alt="Fachada do Residencial Natallia Maia" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -378,7 +379,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="120000" data-mensal="4468" data-entrega="2027-07" data-mar="350" data-area="69" data-direto="0" data-ordem="19" data-renda="0" data-nome="Ilha do Forte" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="120000" data-mensal="4468" data-entrega="2027-07" data-mar="350" data-area="69" data-direto="0" data-ordem="19" data-renda="0" data-nome="residencialilhadoforte ilhadoforte" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/ilha-do-forte/index.html">
     <div class="cartao__foto"><img src="fotos/ilha-do-forte/01.jpg" alt="Fachada do Residencial Ilha do Forte" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -394,7 +395,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="94500" data-mensal="2362" data-entrega="2029-08" data-mar="0" data-area="171" data-direto="0" data-ordem="20" data-renda="23000" data-nome="Costa Del Mare" data-fase="Em obras">
+<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="94500" data-mensal="2362" data-entrega="2029-08" data-mar="0" data-area="171" data-direto="0" data-ordem="20" data-renda="23000" data-nome="residencialcostadelmare costadelmare" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/costa-del-mare/index.html">
     <div class="cartao__foto"><img src="fotos/costa-del-mare/01.jpg" alt="Fachada do Residencial Costa Del Mare" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -410,7 +411,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="29900" data-mensal="2967" data-entrega="2028-11" data-mar="500" data-area="0" data-direto="0" data-ordem="21" data-renda="14500" data-nome="Infinity" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="29900" data-mensal="2967" data-entrega="2028-11" data-mar="500" data-area="0" data-direto="0" data-ordem="21" data-renda="14500" data-nome="residencialinfinity infinity" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/infinity/index.html">
     <div class="cartao__foto"><img src="fotos/infinity/01.jpg" alt="Fachada do Residencial Infinity" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -426,7 +427,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="40430" data-mensal="2740" data-entrega="2028-07" data-mar="800" data-area="82" data-direto="0" data-ordem="22" data-renda="12000" data-nome="Azure" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="40430" data-mensal="2740" data-entrega="2028-07" data-mar="800" data-area="82" data-direto="0" data-ordem="22" data-renda="12000" data-nome="residencialazure azure" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/residencial-azure/index.html">
     <div class="cartao__foto"><img src="fotos/residencial-azure/01.jpg" alt="Fachada do Residencial Azure" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -442,7 +443,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="43800" data-mensal="3650" data-entrega="2027-10" data-mar="600" data-area="80" data-direto="0" data-ordem="23" data-renda="14500" data-nome="Allure" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="43800" data-mensal="3650" data-entrega="2027-10" data-mar="600" data-area="80" data-direto="0" data-ordem="23" data-renda="14500" data-nome="residencialallure allure" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/allure/index.html">
     <div class="cartao__foto"><img src="fotos/allure/01.jpg" alt="Fachada do Residencial Allure" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -458,7 +459,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="67200" data-mensal="2986" data-entrega="2028-03" data-mar="950" data-area="73" data-direto="0" data-ordem="24" data-renda="15500" data-nome="House Garden" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="67200" data-mensal="2986" data-entrega="2028-03" data-mar="950" data-area="73" data-direto="0" data-ordem="24" data-renda="15500" data-nome="residencialhousegarden housegarden" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/house-garden/index.html">
     <div class="cartao__foto"><img src="fotos/house-garden/01.jpg" alt="Fachada do Residencial House Garden" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -474,7 +475,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="32241" data-mensal="2419" data-entrega="2028-08" data-mar="400" data-area="90" data-direto="0" data-ordem="25" data-renda="12000" data-nome="Valparaiso" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="32241" data-mensal="2419" data-entrega="2028-08" data-mar="400" data-area="90" data-direto="0" data-ordem="25" data-renda="12000" data-nome="residencialvalparaiso valparaiso" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/valparaiso/index.html">
     <div class="cartao__foto"><img src="fotos/valparaiso/01.jpg" alt="Fachada do Residencial Valparaiso" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -490,7 +491,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="48400" data-mensal="3630" data-entrega="2027-12" data-mar="600" data-area="98" data-direto="0" data-ordem="26" data-renda="14500" data-nome="Xixova" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="48400" data-mensal="3630" data-entrega="2027-12" data-mar="600" data-area="98" data-direto="0" data-ordem="26" data-renda="14500" data-nome="residencialxixova xixova" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/xixova/index.html">
     <div class="cartao__foto"><img src="fotos/xixova/01.jpg" alt="Fachada do Residencial Xixova" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -506,7 +507,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Solemar" data-dorms="1,2" data-entrada="71000" data-mensal="3155" data-entrega="2027-12" data-mar="0" data-area="96" data-direto="0" data-ordem="27" data-renda="16000" data-nome="Vision" data-fase="Em obras">
+<article class="cartao" data-bairro="Solemar" data-dorms="1,2" data-entrada="71000" data-mensal="3155" data-entrega="2027-12" data-mar="0" data-area="96" data-direto="0" data-ordem="27" data-renda="16000" data-nome="residencialvision vision" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/vision/index.html">
     <div class="cartao__foto"><img src="fotos/vision/01.jpg" alt="Fachada do Residencial Vision" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -522,7 +523,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="52500" data-mensal="2625" data-entrega="2028-02" data-mar="600" data-area="65" data-direto="0" data-ordem="28" data-renda="13500" data-nome="Maina" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="52500" data-mensal="2625" data-entrega="2028-02" data-mar="600" data-area="65" data-direto="0" data-ordem="28" data-renda="13500" data-nome="residencialmaina maina" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/maina/index.html">
     <div class="cartao__foto"><img src="fotos/maina/01.jpg" alt="Fachada do Residencial Maina" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -538,7 +539,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="50000" data-mensal="2500" data-entrega="2027-03" data-mar="450" data-area="73" data-direto="0" data-ordem="29" data-renda="15500" data-nome="Lagos" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="50000" data-mensal="2500" data-entrega="2027-03" data-mar="450" data-area="73" data-direto="0" data-ordem="29" data-renda="15500" data-nome="residenciallagos lagos" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/lagos/index.html">
     <div class="cartao__foto"><img src="fotos/lagos/01.jpg" alt="Fachada do Residencial Lagos" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -554,7 +555,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Flórida" data-dorms="2,3" data-entrada="100000" data-mensal="4487" data-entrega="2027-03" data-mar="0" data-area="136" data-direto="0" data-ordem="30" data-renda="18500" data-nome="Miosotis" data-fase="Em obras">
+<article class="cartao" data-bairro="Flórida" data-dorms="2,3" data-entrada="100000" data-mensal="4487" data-entrega="2027-03" data-mar="0" data-area="136" data-direto="0" data-ordem="30" data-renda="18500" data-nome="residencialmiosotis miosotis" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/miosotis/index.html">
     <div class="cartao__foto"><img src="fotos/miosotis/01.jpg" alt="Fachada do Residencial Miosotis" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -570,7 +571,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Jardim Imperador" data-dorms="2" data-entrada="102968" data-mensal="4209" data-entrega="2027-02" data-mar="0" data-area="79" data-direto="1" data-ordem="31" data-renda="0" data-nome="Araucarias" data-fase="Em obras">
+<article class="cartao" data-bairro="Jardim Imperador" data-dorms="2" data-entrada="102968" data-mensal="4209" data-entrega="2027-02" data-mar="0" data-area="79" data-direto="1" data-ordem="31" data-renda="0" data-nome="residencialaraucarias araucarias" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/araucarias/index.html">
     <div class="cartao__foto"><img src="fotos/araucarias/01.jpg" alt="Fachada do Residencial Araucarias" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -586,7 +587,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="1,2" data-entrada="64500" data-mensal="3225" data-entrega="2027-03" data-mar="200" data-area="75" data-direto="0" data-ordem="32" data-renda="17000" data-nome="Grena" data-fase="Em obras">
+<article class="cartao" data-bairro="Caiçara" data-dorms="1,2" data-entrada="64500" data-mensal="3225" data-entrega="2027-03" data-mar="200" data-area="75" data-direto="0" data-ordem="32" data-renda="17000" data-nome="residencialgrena grena" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/grena/index.html">
     <div class="cartao__foto"><img src="fotos/grena/01.jpg" alt="Fachada do Residencial Grena" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -602,7 +603,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Boqueirão" data-dorms="2,3" data-entrada="0" data-mensal="0" data-entrega="2026-10" data-mar="9999" data-area="106" data-direto="0" data-ordem="502" data-renda="23200" data-nome="Bella Collina" data-fase="Lançamento">
+<article class="cartao" data-bairro="Boqueirão" data-dorms="2,3" data-entrada="653000" data-mensal="0" data-entrega="2026-10" data-mar="9999" data-area="106" data-direto="0" data-ordem="502" data-renda="23200" data-nome="bellacollina bellacollina" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-bela-colina/index.html">
     <div class="cartao__foto"><img src="fotos/painel/bela-colina/01.jpg" alt="Fachada do Bella Collina" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Lançamento</span></div></div>
     <div class="cartao__corpo">
@@ -610,7 +611,7 @@
       <h3 class="cartao__nome">Bella Collina</h3>
       <ul class="cartao__specs"><li>2 ou 3 dorms.</li><li>80 a 106 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 653.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Out / 2026</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 653.000</dd></div></dl>
@@ -618,7 +619,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="493619" data-mensal="14958" data-entrega="2026-09" data-mar="9999" data-area="103" data-direto="0" data-ordem="503" data-renda="0" data-nome="Berilo" data-fase="Lançamento">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="493619" data-mensal="14958" data-entrega="2026-09" data-mar="9999" data-area="103" data-direto="0" data-ordem="503" data-renda="0" data-nome="berilo berilo" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-berilo/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Berilo</span></div><div class="cartao__selos"><span class="selo selo--escuro">Lançamento</span></div></div>
     <div class="cartao__corpo">
@@ -634,7 +635,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="108667" data-mensal="2927" data-entrega="2027-08" data-mar="9999" data-area="179" data-direto="1" data-ordem="504" data-renda="0" data-nome="Porto Marina" data-fase="Lançamento">
+<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="108667" data-mensal="2927" data-entrega="2027-08" data-mar="9999" data-area="179" data-direto="1" data-ordem="504" data-renda="0" data-nome="portomarina portomarina" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-porto-marina/index.html">
     <div class="cartao__foto"><img src="fotos/painel/porto-marina/01.jpg" alt="Fachada do Porto Marina" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -650,7 +651,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Vila Mirim" data-dorms="1,2,3" data-entrada="60000" data-mensal="2756" data-entrega="2027-07" data-mar="9999" data-area="253" data-direto="1" data-ordem="509" data-renda="0" data-nome="Fátima II" data-fase="Lançamento">
+<article class="cartao" data-bairro="Vila Mirim" data-dorms="1,2,3" data-entrada="60000" data-mensal="2756" data-entrega="2027-07" data-mar="9999" data-area="253" data-direto="1" data-ordem="509" data-renda="0" data-nome="fatimaii fatimaii" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-fatima/index.html">
     <div class="cartao__foto"><img src="fotos/painel/fatima/01.jpg" alt="Fachada do Fátima II" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -666,7 +667,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Jardim Real" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2028-07" data-mar="9999" data-area="62" data-direto="0" data-ordem="510" data-renda="14000" data-nome="Romero" data-fase="Lançamento">
+<article class="cartao" data-bairro="Jardim Real" data-dorms="2" data-entrada="381443" data-mensal="0" data-entrega="2028-07" data-mar="9999" data-area="62" data-direto="0" data-ordem="510" data-renda="14000" data-nome="residencialromero romero" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-romero/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Romero</span></div><div class="cartao__selos"><span class="selo selo--escuro">Lançamento</span></div></div>
     <div class="cartao__corpo">
@@ -674,7 +675,7 @@
       <h3 class="cartao__nome">Residencial Romero</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>56 a 62 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 381.443</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Jul / 2028</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 381.443</dd></div></dl>
@@ -682,7 +683,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="1,2" data-entrada="0" data-mensal="0" data-entrega="2027-04" data-mar="9999" data-area="79" data-direto="0" data-ordem="513" data-renda="0" data-nome="Beach Park" data-fase="Lançamento">
+<article class="cartao" data-bairro="Caiçara" data-dorms="1,2" data-entrada="360000" data-mensal="0" data-entrega="2027-04" data-mar="9999" data-area="79" data-direto="0" data-ordem="513" data-renda="0" data-nome="beachpark beachpark" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-beach-park/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Beach Park</span></div><div class="cartao__selos"><span class="selo selo--escuro">Lançamento</span></div></div>
     <div class="cartao__corpo">
@@ -690,7 +691,7 @@
       <h3 class="cartao__nome">Beach Park</h3>
       <ul class="cartao__specs"><li>1 ou 2 dorms.</li><li>52 a 79 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 360.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Abr / 2027</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 360.000</dd></div></dl>
@@ -698,7 +699,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="1,2" data-entrada="0" data-mensal="0" data-entrega="2026-11" data-mar="9999" data-area="78" data-direto="0" data-ordem="514" data-renda="0" data-nome="Bela Ipanema" data-fase="Lançamento">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="1,2" data-entrada="555475" data-mensal="0" data-entrega="2026-11" data-mar="9999" data-area="78" data-direto="0" data-ordem="514" data-renda="0" data-nome="belaipanema belaipanema" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-bela-ipanema/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Bela Ipanema</span></div><div class="cartao__selos"><span class="selo selo--escuro">Lançamento</span></div></div>
     <div class="cartao__corpo">
@@ -706,7 +707,7 @@
       <h3 class="cartao__nome">Bela Ipanema</h3>
       <ul class="cartao__specs"><li>1 ou 2 dorms.</li><li>49 a 78 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 555.475</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Nov / 2026</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 555.475</dd></div></dl>
@@ -714,7 +715,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Maracanã" data-dorms="2" data-entrada="63115" data-mensal="2719" data-entrega="2027-06" data-mar="9999" data-area="74" data-direto="1" data-ordem="515" data-renda="0" data-nome="Erilio Soares Alves" data-fase="Lançamento">
+<article class="cartao" data-bairro="Maracanã" data-dorms="2" data-entrada="63115" data-mensal="2719" data-entrega="2027-06" data-mar="9999" data-area="74" data-direto="1" data-ordem="515" data-renda="0" data-nome="eriliosoaresalves eriliosoaresalves" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-erilio/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Erilio Soares Alves</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -730,7 +731,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2027-02" data-mar="9999" data-area="66" data-direto="0" data-ordem="516" data-renda="0" data-nome="Francisco de Goya" data-fase="Lançamento">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="470500" data-mensal="0" data-entrega="2027-02" data-mar="9999" data-area="66" data-direto="0" data-ordem="516" data-renda="0" data-nome="franciscodegoya franciscodegoya" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-francisco-de-goya/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Francisco de Goya</span></div><div class="cartao__selos"><span class="selo selo--escuro">Lançamento</span></div></div>
     <div class="cartao__corpo">
@@ -738,7 +739,7 @@
       <h3 class="cartao__nome">Francisco de Goya</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>60 a 66 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 470.500</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Fev / 2027</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 470.500</dd></div></dl>
@@ -746,7 +747,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="1,2" data-entrada="193240" data-mensal="2416" data-entrega="2026-12" data-mar="9999" data-area="87" data-direto="1" data-ordem="517" data-renda="0" data-nome="Green Village" data-fase="Lançamento">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="1,2" data-entrada="193240" data-mensal="2416" data-entrega="2026-12" data-mar="9999" data-area="87" data-direto="1" data-ordem="517" data-renda="0" data-nome="greenvillage greenvillage" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-green-village/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Green Village</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -762,7 +763,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="376584" data-mensal="5021" data-entrega="2026-12" data-mar="9999" data-area="101" data-direto="1" data-ordem="518" data-renda="0" data-nome="Jardins do Mathilde" data-fase="Lançamento">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="376584" data-mensal="5021" data-entrega="2026-12" data-mar="9999" data-area="101" data-direto="1" data-ordem="518" data-renda="0" data-nome="jardinsdomathilde jardinsdomathilde" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-jardim-do-mathilde/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Jardins do Mathilde</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -778,7 +779,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Vila Mirim" data-dorms="" data-entrada="84994" data-mensal="1700" data-entrega="2027-10" data-mar="9999" data-area="81" data-direto="1" data-ordem="519" data-renda="0" data-nome="José Felício" data-fase="Lançamento">
+<article class="cartao" data-bairro="Vila Mirim" data-dorms="" data-entrada="84994" data-mensal="1700" data-entrega="2027-10" data-mar="9999" data-area="81" data-direto="1" data-ordem="519" data-renda="0" data-nome="josefelicio josefelicio" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-jose-felicio/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>José Felício</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -794,7 +795,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Ocian" data-dorms="" data-entrada="0" data-mensal="0" data-entrega="2026-12" data-mar="9999" data-area="101" data-direto="0" data-ordem="520" data-renda="19100" data-nome="Merlot Residence" data-fase="Lançamento">
+<article class="cartao" data-bairro="Ocian" data-dorms="" data-entrada="604089" data-mensal="0" data-entrega="2026-12" data-mar="9999" data-area="101" data-direto="0" data-ordem="520" data-renda="19100" data-nome="merlotresidence merlot" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-merlot-residence/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Merlot Residence</span></div><div class="cartao__selos"><span class="selo selo--escuro">Lançamento</span></div></div>
     <div class="cartao__corpo">
@@ -802,7 +803,7 @@
       <h3 class="cartao__nome">Merlot Residence</h3>
       <ul class="cartao__specs"><li>Sob consulta</li><li>63 a 101 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 604.089</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Dez / 2026</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 604.089</dd></div></dl>
@@ -810,7 +811,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Solemar" data-dorms="2,3" data-entrada="176750" data-mensal="2272" data-entrega="2026-12" data-mar="9999" data-area="108" data-direto="1" data-ordem="521" data-renda="0" data-nome="Panorama" data-fase="Lançamento">
+<article class="cartao" data-bairro="Solemar" data-dorms="2,3" data-entrada="176750" data-mensal="2272" data-entrega="2026-12" data-mar="9999" data-area="108" data-direto="1" data-ordem="521" data-renda="0" data-nome="panorama panorama" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-panorama/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Panorama</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -826,7 +827,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="258790" data-mensal="5636" data-entrega="2026-12" data-mar="9999" data-area="103" data-direto="1" data-ordem="522" data-renda="0" data-nome="Paradise" data-fase="Lançamento">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="258790" data-mensal="5636" data-entrega="2026-12" data-mar="9999" data-area="103" data-direto="1" data-ordem="522" data-renda="0" data-nome="paradise paradise" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-paradise/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Paradise</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -842,7 +843,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="72000" data-mensal="4800" data-entrega="2026-12" data-mar="9999" data-area="73" data-direto="1" data-ordem="523" data-renda="9600" data-nome="Perfect" data-fase="Lançamento">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="72000" data-mensal="4800" data-entrega="2026-12" data-mar="9999" data-area="73" data-direto="1" data-ordem="523" data-renda="9600" data-nome="perfect perfect" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-perfect/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Perfect</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -858,7 +859,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="1,2" data-entrada="28000" data-mensal="3600" data-entrega="2026-12" data-mar="9999" data-area="64" data-direto="1" data-ordem="524" data-renda="0" data-nome="Pettra Itararé" data-fase="Lançamento">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="1,2" data-entrada="28000" data-mensal="3600" data-entrega="2026-12" data-mar="9999" data-area="64" data-direto="1" data-ordem="524" data-renda="0" data-nome="pettraitarare pettraitarare" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-pettra-itarare/index.html">
     <div class="cartao__foto"><img src="fotos/painel/pettra-itarare/01.jpg" alt="Fachada do Pettra Itararé" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -874,7 +875,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="120000" data-mensal="3833" data-entrega="2026-12" data-mar="9999" data-area="65" data-direto="1" data-ordem="525" data-renda="0" data-nome="Primícia Plaza" data-fase="Lançamento">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="120000" data-mensal="3833" data-entrega="2026-12" data-mar="9999" data-area="65" data-direto="1" data-ordem="525" data-renda="0" data-nome="primiciaplaza primiciaplaza" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-primicia-plaza/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Primícia Plaza</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -890,7 +891,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="89703" data-mensal="6667" data-entrega="2026-12" data-mar="9999" data-area="192" data-direto="1" data-ordem="526" data-renda="0" data-nome="Primor Square Garden - Torre Alice" data-fase="Lançamento">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="89703" data-mensal="6667" data-entrega="2026-12" data-mar="9999" data-area="192" data-direto="1" data-ordem="526" data-renda="0" data-nome="primorsquaregardentorrealice primorsquaregardentorrealice" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-primor-alice/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Primor Square Garden - Torre Alice</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -906,7 +907,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="67155" data-mensal="4991" data-entrega="2026-12" data-mar="9999" data-area="111" data-direto="1" data-ordem="527" data-renda="0" data-nome="Primor Square Garden - Torre Antonela" data-fase="Lançamento">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="67155" data-mensal="4991" data-entrega="2026-12" data-mar="9999" data-area="111" data-direto="1" data-ordem="527" data-renda="0" data-nome="primorsquaregardentorreantonela primorsquaregardentorreantonela" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-primor-antonela/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Primor Square Garden - Torre Antonela</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -922,7 +923,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Tupi" data-dorms="2,3" data-entrada="82570" data-mensal="3922" data-entrega="2026-08" data-mar="9999" data-area="100" data-direto="1" data-ordem="528" data-renda="0" data-nome="Square" data-fase="Lançamento">
+<article class="cartao" data-bairro="Tupi" data-dorms="2,3" data-entrada="82570" data-mensal="3922" data-entrega="2026-08" data-mar="9999" data-area="100" data-direto="1" data-ordem="528" data-renda="0" data-nome="square square" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-square/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Square</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -938,7 +939,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="320000" data-mensal="8083" data-entrega="2026-12" data-mar="9999" data-area="111" data-direto="1" data-ordem="529" data-renda="0" data-nome="Torres" data-fase="Lançamento">
+<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="320000" data-mensal="8083" data-entrega="2026-12" data-mar="9999" data-area="111" data-direto="1" data-ordem="529" data-renda="0" data-nome="torres torres" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-torres/index.html">
     <div class="cartao__foto"><img src="fotos/painel/torres/01.jpg" alt="Fachada do Torres" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -954,7 +955,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="2" data-entrada="80000" data-mensal="3992" data-entrega="9999-12" data-mar="9999" data-area="75" data-direto="1" data-ordem="599" data-renda="0" data-nome="Golden Park" data-fase="Lançamento">
+<article class="cartao" data-bairro="Caiçara" data-dorms="2" data-entrada="80000" data-mensal="3992" data-entrega="9999-12" data-mar="9999" data-area="75" data-direto="1" data-ordem="599" data-renda="0" data-nome="goldenpark goldenpark" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-golden-park/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Golden Park</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -970,7 +971,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="36000" data-mensal="1084" data-entrega="2029-06" data-mar="9999" data-area="118" data-direto="0" data-ordem="599" data-renda="0" data-nome="Harmony Residence" data-fase="Lançamento">
+<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="36000" data-mensal="1084" data-entrega="2029-06" data-mar="9999" data-area="118" data-direto="0" data-ordem="599" data-renda="0" data-nome="harmonyresidence harmony" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-harmony-residence/index.html">
     <div class="cartao__foto"><img src="fotos/painel/harmony-residence/01.jpg" alt="Fachada do Harmony Residence" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Lançamento</span></div></div>
     <div class="cartao__corpo">
@@ -986,7 +987,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Vilamar" data-dorms="1" data-entrada="201400" data-mensal="1237" data-entrega="2028-12" data-mar="9999" data-area="58" data-direto="1" data-ordem="599" data-renda="0" data-nome="Praia Mar Flat Service" data-fase="Lançamento">
+<article class="cartao" data-bairro="Vilamar" data-dorms="1" data-entrada="201400" data-mensal="1237" data-entrega="2028-12" data-mar="9999" data-area="58" data-direto="1" data-ordem="599" data-renda="0" data-nome="praiamarflatservice praiamarflatservice" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-praia-mar/index.html">
     <div class="cartao__foto"><img src="fotos/painel/praia-mar/01.jpg" alt="Fachada do Praia Mar Flat Service" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1002,7 +1003,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Flórida" data-dorms="2,3" data-entrada="247566" data-mensal="4126" data-entrega="2028-07" data-mar="9999" data-area="120" data-direto="1" data-ordem="599" data-renda="0" data-nome="Res. Évora" data-fase="Lançamento">
+<article class="cartao" data-bairro="Flórida" data-dorms="2,3" data-entrada="247566" data-mensal="4126" data-entrega="2028-07" data-mar="9999" data-area="120" data-direto="1" data-ordem="599" data-renda="0" data-nome="resevora evora" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-evora/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Res. Évora</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1018,7 +1019,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="53168" data-mensal="1477" data-entrega="2029-04" data-mar="9999" data-area="159" data-direto="1" data-ordem="599" data-renda="0" data-nome="Romeu" data-fase="Lançamento">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="53168" data-mensal="1477" data-entrega="2029-04" data-mar="9999" data-area="159" data-direto="1" data-ordem="599" data-renda="0" data-nome="residencialromeu romeu" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-romeu/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Romeu</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1034,7 +1035,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="108250" data-mensal="4233" data-entrega="9999-12" data-mar="9999" data-area="133" data-direto="1" data-ordem="599" data-renda="0" data-nome="São Bento" data-fase="Lançamento">
+<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="108250" data-mensal="4233" data-entrega="9999-12" data-mar="9999" data-area="133" data-direto="1" data-ordem="599" data-renda="0" data-nome="residencialsaobento saobento" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-sao-bento/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>São Bento</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1050,7 +1051,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="35000" data-mensal="2168" data-entrega="2028-06" data-mar="9999" data-area="73" data-direto="1" data-ordem="599" data-renda="0" data-nome="Seven Guilhermina" data-fase="Lançamento">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="35000" data-mensal="2168" data-entrega="2028-06" data-mar="9999" data-area="73" data-direto="1" data-ordem="599" data-renda="0" data-nome="sevenguilhermina sevenguilhermina" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-seven-guilhermina/index.html">
     <div class="cartao__foto"><img src="fotos/painel/seven-guilhermina/01.jpg" alt="Fachada do Seven Guilhermina" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1066,7 +1067,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Tupi" data-dorms="3" data-entrada="0" data-mensal="0" data-entrega="9999-12" data-mar="9999" data-area="147" data-direto="0" data-ordem="599" data-renda="0" data-nome="Sobrados Rua Tupã, 193/197" data-fase="Lançamento">
+<article class="cartao" data-bairro="Tupi" data-dorms="3" data-entrada="1390000" data-mensal="0" data-entrega="9999-12" data-mar="9999" data-area="147" data-direto="0" data-ordem="599" data-renda="0" data-nome="sobradosruatupa193197 sobradosruatupa193197" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-sobrados-tupa-193/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Sobrados Rua Tupã, 193/197</span></div><div class="cartao__selos"><span class="selo selo--escuro">Lançamento</span></div></div>
     <div class="cartao__corpo">
@@ -1074,7 +1075,7 @@
       <h3 class="cartao__nome">Sobrados Rua Tupã, 193/197</h3>
       <ul class="cartao__specs"><li>3 dorms.</li><li>147 m²</li><li>3 vagas</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 1.390.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>A confirmar</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 1.390.000</dd></div></dl>
@@ -1082,7 +1083,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="124508" data-mensal="3193" data-entrega="9999-12" data-mar="9999" data-area="115" data-direto="0" data-ordem="599" data-renda="0" data-nome="Trivento Residence" data-fase="Lançamento">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="124508" data-mensal="3193" data-entrega="9999-12" data-mar="9999" data-area="115" data-direto="0" data-ordem="599" data-renda="0" data-nome="triventoresidence trivento" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-trivento-residence/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Trivento Residence</span></div><div class="cartao__selos"><span class="selo selo--escuro">Lançamento</span></div></div>
     <div class="cartao__corpo">
@@ -1098,7 +1099,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="38250" data-mensal="2746" data-entrega="2029-12" data-mar="9999" data-area="86" data-direto="1" data-ordem="599" data-renda="0" data-nome="Vila Mar Residence" data-fase="Lançamento">
+<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="38250" data-mensal="2746" data-entrega="2029-12" data-mar="9999" data-area="86" data-direto="1" data-ordem="599" data-renda="0" data-nome="vilamarresidence vilamar" data-fase="Lançamento">
   <a class="cartao__link" href="imoveis/p-vila-mar-residence/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Vila Mar Residence</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1114,7 +1115,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="372920" data-mensal="19430" data-entrega="2026-03" data-mar="9999" data-area="151" data-direto="1" data-ordem="641" data-renda="58700" data-nome="Essência Residencial" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="372920" data-mensal="19430" data-entrega="2026-03" data-mar="9999" data-area="151" data-direto="1" data-ordem="641" data-renda="58700" data-nome="essenciaresidencial essenciaresidencial" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-essencia-residencial/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Essência Residencial</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1130,7 +1131,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="" data-entrada="80000" data-mensal="4000" data-entrega="2026-09" data-mar="9999" data-area="202" data-direto="1" data-ordem="650" data-renda="28100" data-nome="Jardim do Forte" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="" data-entrada="80000" data-mensal="4000" data-entrega="2026-09" data-mar="9999" data-area="202" data-direto="1" data-ordem="650" data-renda="28100" data-nome="jardimdoforte jardimdoforte" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-jardim-do-forte/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Jardim do Forte</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1146,7 +1147,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="9999-12" data-mar="9999" data-area="86" data-direto="0" data-ordem="670" data-renda="23200" data-nome="Pedro Menezes" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="647575" data-mensal="0" data-entrega="9999-12" data-mar="9999" data-area="86" data-direto="0" data-ordem="670" data-renda="23200" data-nome="pedromenezes pedromenezes" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-pedro-menezes/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Pedro Menezes</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1154,7 +1155,7 @@
       <h3 class="cartao__nome">Pedro Menezes</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>68 a 86 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 647.575</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Obra em fase final (jul/2026)</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 647.575</dd></div></dl>
@@ -1162,7 +1163,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Jardim Real" data-dorms="1,2" data-entrada="114000" data-mensal="1267" data-entrega="2028-07" data-mar="9999" data-area="85" data-direto="1" data-ordem="699" data-renda="0" data-nome="Atlantic Flat Residence" data-fase="Em obras">
+<article class="cartao" data-bairro="Jardim Real" data-dorms="1,2" data-entrada="114000" data-mensal="1267" data-entrega="2028-07" data-mar="9999" data-area="85" data-direto="1" data-ordem="699" data-renda="0" data-nome="atlanticflatresidence atlanticflat" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-atlantic-flat/index.html">
     <div class="cartao__foto"><img src="fotos/painel/atlantic-flat/01.jpg" alt="Fachada do Atlantic Flat Residence" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1178,7 +1179,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Maracanã" data-dorms="3" data-entrada="0" data-mensal="0" data-entrega="2026-10" data-mar="9999" data-area="137" data-direto="0" data-ordem="699" data-renda="0" data-nome="Casa de esquina - Maracanã (New Start Home)" data-fase="Em obras">
+<article class="cartao" data-bairro="Maracanã" data-dorms="3" data-entrada="1100000" data-mensal="0" data-entrega="2026-10" data-mar="9999" data-area="137" data-direto="0" data-ordem="699" data-renda="0" data-nome="casadeesquinamaracananewstarthome casadeesquinamaracananewstarthome" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-casa-nsh-maracana-esquina/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Casa de esquina - Maracanã (New Start Home)</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1186,7 +1187,7 @@
       <h3 class="cartao__nome">Casa de esquina - Maracanã (New Start Home)</h3>
       <ul class="cartao__specs"><li>3 dorms.</li><li>137 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 1.100.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Out / 2026</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 1.100.000</dd></div></dl>
@@ -1194,7 +1195,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="2" data-entrada="100000" data-mensal="2500" data-entrega="2028-11" data-mar="9999" data-area="76" data-direto="1" data-ordem="699" data-renda="0" data-nome="Concept Residence" data-fase="Em obras">
+<article class="cartao" data-bairro="Caiçara" data-dorms="2" data-entrada="100000" data-mensal="2500" data-entrega="2028-11" data-mar="9999" data-area="76" data-direto="1" data-ordem="699" data-renda="0" data-nome="conceptresidence concept" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-concept-residence/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Concept Residence</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1210,7 +1211,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="190000" data-mensal="6333" data-entrega="9999-12" data-mar="9999" data-area="141" data-direto="0" data-ordem="699" data-renda="0" data-nome="Dumont Residence" data-fase="Em obras">
+<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="190000" data-mensal="6333" data-entrega="9999-12" data-mar="9999" data-area="141" data-direto="0" data-ordem="699" data-renda="0" data-nome="dumontresidence dumont" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-dumont-residence/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Dumont Residence</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1226,7 +1227,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="0" data-mensal="0" data-entrega="2026-06" data-mar="9999" data-area="125" data-direto="0" data-ordem="699" data-renda="0" data-nome="Ed. Francisco Camargo" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="1197000" data-mensal="0" data-entrega="2026-06" data-mar="9999" data-area="125" data-direto="0" data-ordem="699" data-renda="0" data-nome="edfranciscocamargo edfranciscocamargo" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-ed-francisco-camargo-m2/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Ed. Francisco Camargo</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1234,7 +1235,7 @@
       <h3 class="cartao__nome">Ed. Francisco Camargo</h3>
       <ul class="cartao__specs"><li>3 dorms.</li><li>106 a 125 m²</li><li>2 ou 3 vagas</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 1.197.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Jun / 2026</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 1.197.000</dd></div></dl>
@@ -1242,7 +1243,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2028-12" data-mar="9999" data-area="92" data-direto="0" data-ordem="699" data-renda="0" data-nome="Ed. Residencial Manoel Augusto Novais" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="504300" data-mensal="0" data-entrega="2028-12" data-mar="9999" data-area="92" data-direto="0" data-ordem="699" data-renda="0" data-nome="edresidencialmanoelaugustonovais edresidencialmanoelaugustonovais" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-manoel-augusto-novais/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Ed. Residencial Manoel Augusto Novais</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1250,7 +1251,7 @@
       <h3 class="cartao__nome">Ed. Residencial Manoel Augusto Novais</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>59 a 92 m²</li><li>1 vaga</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 504.300</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Dez / 2028</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 504.300</dd></div></dl>
@@ -1258,7 +1259,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="402996" data-mensal="4798" data-entrega="2029-04" data-mar="9999" data-area="189" data-direto="1" data-ordem="699" data-renda="0" data-nome="Giardino" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="402996" data-mensal="4798" data-entrega="2029-04" data-mar="9999" data-area="189" data-direto="1" data-ordem="699" data-renda="0" data-nome="giardino giardino" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-giardino/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Giardino</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1274,7 +1275,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="3,4" data-entrada="327250" data-mensal="2727" data-entrega="2027-11" data-mar="9999" data-area="159" data-direto="1" data-ordem="699" data-renda="0" data-nome="Jardim Europa" data-fase="Em obras">
+<article class="cartao" data-bairro="Caiçara" data-dorms="3,4" data-entrada="327250" data-mensal="2727" data-entrega="2027-11" data-mar="9999" data-area="159" data-direto="1" data-ordem="699" data-renda="0" data-nome="jardimeuropa jardimeuropa" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-jardim-europa/index.html">
     <div class="cartao__foto"><img src="fotos/painel/jardim-europa/01.jpg" alt="Fachada do Jardim Europa" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1290,7 +1291,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="229879" data-mensal="5219" data-entrega="9999-12" data-mar="9999" data-area="183" data-direto="1" data-ordem="699" data-renda="0" data-nome="Le Reve Residence" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="229879" data-mensal="5219" data-entrega="9999-12" data-mar="9999" data-area="183" data-direto="1" data-ordem="699" data-renda="0" data-nome="lereveresidence lereve" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-le-reve-residence/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Le Reve Residence</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1306,7 +1307,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2,3,4" data-entrada="42500" data-mensal="2431" data-entrega="2029-12" data-mar="9999" data-area="261" data-direto="1" data-ordem="699" data-renda="0" data-nome="Legacy Residence" data-fase="Em obras">
+<article class="cartao" data-bairro="Aviação" data-dorms="2,3,4" data-entrada="42500" data-mensal="2431" data-entrega="2029-12" data-mar="9999" data-area="261" data-direto="1" data-ordem="699" data-renda="0" data-nome="legacyresidence legacy" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-legacy-residence/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Legacy Residence</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1322,7 +1323,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="3" data-entrada="0" data-mensal="0" data-entrega="2027-12" data-mar="9999" data-area="104" data-direto="0" data-ordem="699" data-renda="0" data-nome="Maresias Beach" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="3" data-entrada="779000" data-mensal="0" data-entrega="2027-12" data-mar="9999" data-area="104" data-direto="0" data-ordem="699" data-renda="0" data-nome="maresiasbeach maresiasbeach" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-maresias-beach-guilhermina/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Maresias Beach</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1330,7 +1331,7 @@
       <h3 class="cartao__nome">Maresias Beach</h3>
       <ul class="cartao__specs"><li>3 dorms.</li><li>104 m²</li><li>3 vagas</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 779.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Dez / 2027</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 779.000</dd></div></dl>
@@ -1338,7 +1339,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="153176" data-mensal="3829" data-entrega="2027-12" data-mar="9999" data-area="122" data-direto="1" data-ordem="699" data-renda="0" data-nome="Napoli" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="153176" data-mensal="3829" data-entrega="2027-12" data-mar="9999" data-area="122" data-direto="1" data-ordem="699" data-renda="0" data-nome="napoli napoli" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-napoli/index.html">
     <div class="cartao__foto"><img src="fotos/painel/napoli/01.jpg" alt="Fachada do Napoli" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1354,7 +1355,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="418750" data-mensal="32212" data-entrega="2027-12" data-mar="9999" data-area="256" data-direto="1" data-ordem="699" data-renda="0" data-nome="Platinus Residence" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="418750" data-mensal="32212" data-entrega="2027-12" data-mar="9999" data-area="256" data-direto="1" data-ordem="699" data-renda="0" data-nome="platinusresidence platinus" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-platinus-residence/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Platinus Residence</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1370,7 +1371,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Maracanã" data-dorms="2" data-entrada="332000" data-mensal="4038" data-entrega="2027-10" data-mar="9999" data-area="70" data-direto="0" data-ordem="699" data-renda="0" data-nome="Porto Marina" data-fase="Em obras">
+<article class="cartao" data-bairro="Maracanã" data-dorms="2" data-entrada="332000" data-mensal="4038" data-entrega="2027-10" data-mar="9999" data-area="70" data-direto="0" data-ordem="699" data-renda="0" data-nome="portomarina portomarina" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-porto-marina-rj-frente-mar/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Porto Marina</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1386,7 +1387,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Vilamar" data-dorms="2" data-entrada="234000" data-mensal="2600" data-entrega="2027-12" data-mar="9999" data-area="83" data-direto="1" data-ordem="699" data-renda="0" data-nome="Praias do Atlântico" data-fase="Em obras">
+<article class="cartao" data-bairro="Vilamar" data-dorms="2" data-entrada="234000" data-mensal="2600" data-entrega="2027-12" data-mar="9999" data-area="83" data-direto="1" data-ordem="699" data-renda="0" data-nome="praiasdoatlantico praiasdoatlantico" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-praias-do-atlantico/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Praias do Atlântico</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1402,7 +1403,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="180000" data-mensal="9583" data-entrega="9999-12" data-mar="9999" data-area="93" data-direto="0" data-ordem="699" data-renda="0" data-nome="Primor Square Garden" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="180000" data-mensal="9583" data-entrega="9999-12" data-mar="9999" data-area="93" data-direto="0" data-ordem="699" data-renda="0" data-nome="primorsquaregarden primorsquaregarden" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-primor-square-garden/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Primor Square Garden</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1418,7 +1419,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2" data-entrada="120000" data-mensal="4500" data-entrega="9999-12" data-mar="9999" data-area="69" data-direto="0" data-ordem="699" data-renda="0" data-nome="Res. 14 Bis" data-fase="Em obras">
+<article class="cartao" data-bairro="Aviação" data-dorms="2" data-entrada="120000" data-mensal="4500" data-entrega="9999-12" data-mar="9999" data-area="69" data-direto="0" data-ordem="699" data-renda="0" data-nome="res14bis 14bis" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-res-14-bis/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Res. 14 Bis</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1434,7 +1435,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="100000" data-mensal="3216" data-entrega="2028-05" data-mar="9999" data-area="192" data-direto="1" data-ordem="699" data-renda="0" data-nome="Res. Alabama" data-fase="Em obras">
+<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="100000" data-mensal="3216" data-entrega="2028-05" data-mar="9999" data-area="192" data-direto="1" data-ordem="699" data-renda="0" data-nome="resalabama alabama" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-alabama/index.html">
     <div class="cartao__foto"><img src="fotos/painel/alabama/01.jpg" alt="Fachada do Res. Alabama" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1450,7 +1451,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="220000" data-mensal="8583" data-entrega="2026-11" data-mar="9999" data-area="115" data-direto="0" data-ordem="699" data-renda="0" data-nome="Res. Bellagio" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="220000" data-mensal="8583" data-entrega="2026-11" data-mar="9999" data-area="115" data-direto="0" data-ordem="699" data-renda="0" data-nome="resbellagio bellagio" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-bellagio/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Res. Bellagio</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1466,7 +1467,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Jardim Real" data-dorms="1,2" data-entrada="80625" data-mensal="2367" data-entrega="2028-06" data-mar="9999" data-area="74" data-direto="1" data-ordem="699" data-renda="0" data-nome="Res. Cravina" data-fase="Em obras">
+<article class="cartao" data-bairro="Jardim Real" data-dorms="1,2" data-entrada="80625" data-mensal="2367" data-entrega="2028-06" data-mar="9999" data-area="74" data-direto="1" data-ordem="699" data-renda="0" data-nome="rescravina cravina" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-cravina/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Res. Cravina</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1482,7 +1483,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2027-02" data-mar="9999" data-area="79" data-direto="0" data-ordem="699" data-renda="0" data-nome="Res. Mr. Seas Palace" data-fase="Em obras">
+<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="395000" data-mensal="0" data-entrega="2027-02" data-mar="9999" data-area="79" data-direto="0" data-ordem="699" data-renda="0" data-nome="resmrseaspalace mrseaspalace" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-mr-seas-palace/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Res. Mr. Seas Palace</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1490,7 +1491,7 @@
       <h3 class="cartao__nome">Res. Mr. Seas Palace</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>58 a 79 m²</li><li>1 ou 2 vagas</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 395.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Fev / 2027</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 395.000</dd></div></dl>
@@ -1498,7 +1499,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Tupi" data-dorms="1,2,3" data-entrada="150000" data-mensal="3393" data-entrega="2026-12" data-mar="9999" data-area="98" data-direto="0" data-ordem="699" data-renda="0" data-nome="Res. Pedro" data-fase="Em obras">
+<article class="cartao" data-bairro="Tupi" data-dorms="1,2,3" data-entrada="150000" data-mensal="3393" data-entrega="2026-12" data-mar="9999" data-area="98" data-direto="0" data-ordem="699" data-renda="0" data-nome="respedro pedro" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-pedro/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Res. Pedro</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1514,7 +1515,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Centro" data-dorms="2" data-entrada="300000" data-mensal="5000" data-entrega="2027-03" data-mar="9999" data-area="80" data-direto="0" data-ordem="699" data-renda="0" data-nome="Res. Platinum" data-fase="Em obras">
+<article class="cartao" data-bairro="Centro" data-dorms="2" data-entrada="300000" data-mensal="5000" data-entrega="2027-03" data-mar="9999" data-area="80" data-direto="0" data-ordem="699" data-renda="0" data-nome="resplatinum platinum" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-res-platinum/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Res. Platinum</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1530,7 +1531,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="249637" data-mensal="4161" data-entrega="2028-12" data-mar="9999" data-area="120" data-direto="1" data-ordem="699" data-renda="0" data-nome="Res. Portugal" data-fase="Em obras">
+<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="249637" data-mensal="4161" data-entrega="2028-12" data-mar="9999" data-area="120" data-direto="1" data-ordem="699" data-renda="0" data-nome="resportugal portugal" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-res-portugal/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Res. Portugal</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1546,7 +1547,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="210000" data-mensal="7417" data-entrega="9999-12" data-mar="9999" data-area="121" data-direto="0" data-ordem="699" data-renda="0" data-nome="Res. Raimundo Gomes" data-fase="Em obras">
+<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="210000" data-mensal="7417" data-entrega="9999-12" data-mar="9999" data-area="121" data-direto="0" data-ordem="699" data-renda="0" data-nome="resraimundogomes raimundogomes" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-res-raimundo-gomes/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Res. Raimundo Gomes</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1562,7 +1563,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="132352" data-mensal="4103" data-entrega="2026-03" data-mar="9999" data-area="112" data-direto="0" data-ordem="699" data-renda="0" data-nome="Res. Turim" data-fase="Em obras">
+<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="132352" data-mensal="4103" data-entrega="2026-03" data-mar="9999" data-area="112" data-direto="0" data-ordem="699" data-renda="0" data-nome="resturim turim" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-res-turim/index.html">
     <div class="cartao__foto"><img src="fotos/painel/res-turim/01.jpg" alt="Fachada do Res. Turim" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1578,7 +1579,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="350000" data-mensal="11167" data-entrega="2027-03" data-mar="9999" data-area="150" data-direto="1" data-ordem="699" data-renda="0" data-nome="Res. Unique" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="350000" data-mensal="11167" data-entrega="2027-03" data-mar="9999" data-area="150" data-direto="1" data-ordem="699" data-renda="0" data-nome="resunique unique" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-res-unique/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Res. Unique</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1594,7 +1595,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="3" data-entrada="170000" data-mensal="5111" data-entrega="9999-12" data-mar="9999" data-area="102" data-direto="0" data-ordem="699" data-renda="0" data-nome="Res. Volpi" data-fase="Em obras">
+<article class="cartao" data-bairro="Caiçara" data-dorms="3" data-entrada="170000" data-mensal="5111" data-entrega="9999-12" data-mar="9999" data-area="102" data-direto="0" data-ordem="699" data-renda="0" data-nome="resvolpi volpi" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-res-volpi/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Res. Volpi</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1610,7 +1611,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2027-03" data-mar="9999" data-area="0" data-direto="0" data-ordem="699" data-renda="0" data-nome="Backdoor" data-fase="Em obras">
+<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="379990" data-mensal="0" data-entrega="2027-03" data-mar="9999" data-area="0" data-direto="0" data-ordem="699" data-renda="0" data-nome="residencialbackdoor backdoor" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-res-backdoor/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Backdoor</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1618,7 +1619,7 @@
       <h3 class="cartao__nome">Residencial Backdoor</h3>
       <ul class="cartao__specs"><li>2 dorms.</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 379.990</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Mar / 2027</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 379.990</dd></div></dl>
@@ -1626,7 +1627,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Tupi" data-dorms="2,3" data-entrada="0" data-mensal="0" data-entrega="9999-12" data-mar="9999" data-area="105" data-direto="0" data-ordem="699" data-renda="0" data-nome="Costa Viva" data-fase="Em obras">
+<article class="cartao" data-bairro="Tupi" data-dorms="2,3" data-entrada="589338" data-mensal="0" data-entrega="9999-12" data-mar="9999" data-area="105" data-direto="0" data-ordem="699" data-renda="0" data-nome="residencialcostaviva costaviva" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-costa-viva/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Costa Viva</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1634,7 +1635,7 @@
       <h3 class="cartao__nome">Residencial Costa Viva</h3>
       <ul class="cartao__specs"><li>2 ou 3 dorms.</li><li>68 a 105 m²</li><li>1 ou 2 vagas</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 589.338</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>A confirmar</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 589.338</dd></div></dl>
@@ -1642,7 +1643,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="" data-entrada="0" data-mensal="0" data-entrega="9999-12" data-mar="9999" data-area="76" data-direto="0" data-ordem="699" data-renda="0" data-nome="Dante Alighieri" data-fase="Em obras">
+<article class="cartao" data-bairro="Aviação" data-dorms="" data-entrada="405300" data-mensal="0" data-entrega="9999-12" data-mar="9999" data-area="76" data-direto="0" data-ordem="699" data-renda="0" data-nome="residencialdantealighieri dantealighieri" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-dante-alighieri/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Dante Alighieri</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1650,7 +1651,7 @@
       <h3 class="cartao__nome">Residencial Dante Alighieri</h3>
       <ul class="cartao__specs"><li>kitnet</li><li>50 a 76 m²</li><li>1 vaga</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 405.300</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>A confirmar</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 405.300</dd></div></dl>
@@ -1658,7 +1659,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="145000" data-mensal="0" data-entrega="2027-06" data-mar="9999" data-area="107" data-direto="1" data-ordem="699" data-renda="0" data-nome="Dunas" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="145000" data-mensal="0" data-entrega="2027-06" data-mar="9999" data-area="107" data-direto="1" data-ordem="699" data-renda="0" data-nome="residencialdunas dunas" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-residencial-dunas/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Dunas</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1674,7 +1675,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Ocian" data-dorms="2" data-entrada="150000" data-mensal="4183" data-entrega="2027-08" data-mar="9999" data-area="92" data-direto="1" data-ordem="699" data-renda="0" data-nome="Pompéia III" data-fase="Em obras">
+<article class="cartao" data-bairro="Ocian" data-dorms="2" data-entrada="150000" data-mensal="4183" data-entrega="2027-08" data-mar="9999" data-area="92" data-direto="1" data-ordem="699" data-renda="0" data-nome="residencialpompeiaiii pompeiaiii" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-pompeia-iii/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Pompéia III</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1690,7 +1691,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="49436" data-mensal="1373" data-entrega="2029-08" data-mar="9999" data-area="114" data-direto="0" data-ordem="699" data-renda="0" data-nome="Praia do Sancho" data-fase="Em obras">
+<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="49436" data-mensal="1373" data-entrega="2029-08" data-mar="9999" data-area="114" data-direto="0" data-ordem="699" data-renda="0" data-nome="residencialpraiadosancho praiadosancho" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-praia-do-sancho/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Praia do Sancho</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1706,7 +1707,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="90146" data-mensal="3250" data-entrega="2027-12" data-mar="9999" data-area="145" data-direto="1" data-ordem="699" data-renda="0" data-nome="Rafaela" data-fase="Em obras">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="90146" data-mensal="3250" data-entrega="2027-12" data-mar="9999" data-area="145" data-direto="1" data-ordem="699" data-renda="0" data-nome="residencialrafaela rafaela" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-residencial-rafaela/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Rafaela</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1722,7 +1723,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Jardim Real" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="9999-12" data-mar="9999" data-area="59" data-direto="0" data-ordem="699" data-renda="0" data-nome="Rua Alamanda, 80" data-fase="Em obras">
+<article class="cartao" data-bairro="Jardim Real" data-dorms="2" data-entrada="372140" data-mensal="0" data-entrega="9999-12" data-mar="9999" data-area="59" data-direto="0" data-ordem="699" data-renda="0" data-nome="ruaalamanda80 ruaalamanda80" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-lesan-site-230/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Rua Alamanda, 80</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1730,7 +1731,7 @@
       <h3 class="cartao__nome">Rua Alamanda, 80</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>56 a 59 m²</li><li>1 vaga</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 372.140</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>2028</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 372.140</dd></div></dl>
@@ -1738,7 +1739,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Vila Mirim" data-dorms="1,2" data-entrada="0" data-mensal="0" data-entrega="9999-12" data-mar="9999" data-area="72" data-direto="0" data-ordem="699" data-renda="0" data-nome="Rua Vinte e Três de Maio, 282" data-fase="Em obras">
+<article class="cartao" data-bairro="Vila Mirim" data-dorms="1,2" data-entrada="440560" data-mensal="0" data-entrega="9999-12" data-mar="9999" data-area="72" data-direto="0" data-ordem="699" data-renda="0" data-nome="ruavinteetresdemaio282 ruavinteetresdemaio282" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-lesan-site-326/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Rua Vinte e Três de Maio, 282</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1746,7 +1747,7 @@
       <h3 class="cartao__nome">Rua Vinte e Três de Maio, 282</h3>
       <ul class="cartao__specs"><li>1 ou 2 dorms.</li><li>55 a 72 m²</li><li>1 vaga</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 440.560</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>2027</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 440.560</dd></div></dl>
@@ -1754,7 +1755,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="1" data-entrada="229532" data-mensal="2585" data-entrega="2026-12" data-mar="9999" data-area="46" data-direto="0" data-ordem="699" data-renda="0" data-nome="Santo Antônio 6" data-fase="Em obras">
+<article class="cartao" data-bairro="Caiçara" data-dorms="1" data-entrada="229532" data-mensal="2585" data-entrega="2026-12" data-mar="9999" data-area="46" data-direto="0" data-ordem="699" data-renda="0" data-nome="santoantonio6 santoantonio6" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-santo-antonio-6-maiorano/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Santo Antônio 6</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1770,7 +1771,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="0" data-mensal="0" data-entrega="2026-12" data-mar="9999" data-area="134" data-direto="0" data-ordem="699" data-renda="0" data-nome="Sobrado Av. Rio Branco, 1097" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="1650000" data-mensal="0" data-entrega="2026-12" data-mar="9999" data-area="134" data-direto="0" data-ordem="699" data-renda="0" data-nome="sobradoavriobranco1097 sobradoavriobranco1097" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-sobrado-rio-branco-1097/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Sobrado Av. Rio Branco, 1097</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1778,7 +1779,7 @@
       <h3 class="cartao__nome">Sobrado Av. Rio Branco, 1097</h3>
       <ul class="cartao__specs"><li>3 dorms.</li><li>134 m²</li><li>2 vagas</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 1.650.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Dez / 2026</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 1.650.000</dd></div></dl>
@@ -1786,7 +1787,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="4" data-entrada="1250000" data-mensal="69444" data-entrega="9999-12" data-mar="9999" data-area="355" data-direto="0" data-ordem="699" data-renda="0" data-nome="Sobrados Jardim Matilde" data-fase="Em obras">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="4" data-entrada="1250000" data-mensal="69444" data-entrega="9999-12" data-mar="9999" data-area="355" data-direto="0" data-ordem="699" data-renda="0" data-nome="sobradosjardimmatilde sobradosjardimmatilde" data-fase="Em obras">
   <a class="cartao__link" href="imoveis/p-sobrados-jardim-matilde/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Sobrados Jardim Matilde</span></div><div class="cartao__selos"><span class="selo selo--escuro">Em obras</span></div></div>
     <div class="cartao__corpo">
@@ -1802,7 +1803,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="1,2" data-entrada="200500" data-mensal="3342" data-entrega="2000-01" data-mar="9999" data-area="94" data-direto="1" data-ordem="731" data-renda="0" data-nome="Acauã" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Aviação" data-dorms="1,2" data-entrada="200500" data-mensal="3342" data-entrega="2000-01" data-mar="9999" data-area="94" data-direto="1" data-ordem="731" data-renda="0" data-nome="acaua acaua" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-acaua/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Acauã</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1818,7 +1819,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Jardim Real" data-dorms="1,2" data-entrada="144000" data-mensal="2229" data-entrega="2000-01" data-mar="9999" data-area="52" data-direto="1" data-ordem="732" data-renda="0" data-nome="Andaraguá" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Jardim Real" data-dorms="1,2" data-entrada="144000" data-mensal="2229" data-entrega="2000-01" data-mar="9999" data-area="52" data-direto="1" data-ordem="732" data-renda="0" data-nome="andaragua andaragua" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-andaragua/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Andaraguá</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1834,7 +1835,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="68" data-direto="0" data-ordem="733" data-renda="18200" data-nome="Apolo" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="482500" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="68" data-direto="0" data-ordem="733" data-renda="18200" data-nome="apolo apolo" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-apolo/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Apolo</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -1842,7 +1843,7 @@
       <h3 class="cartao__nome">Apolo</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>61 a 68 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 482.500</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 482.500</dd></div></dl>
@@ -1850,7 +1851,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="79" data-direto="0" data-ordem="734" data-renda="21800" data-nome="Arcoli 3" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="630000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="79" data-direto="0" data-ordem="734" data-renda="21800" data-nome="arcoli3 arcoli3" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-arcoli-3/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Arcoli 3</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -1858,7 +1859,7 @@
       <h3 class="cartao__nome">Arcoli 3</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>79 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 630.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 630.000</dd></div></dl>
@@ -1866,7 +1867,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="87" data-direto="0" data-ordem="735" data-renda="29200" data-nome="Ascot" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="840000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="87" data-direto="0" data-ordem="735" data-renda="29200" data-nome="ascot ascot" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-ascot/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Ascot</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -1874,7 +1875,7 @@
       <h3 class="cartao__nome">Ascot</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>87 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 840.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 840.000</dd></div></dl>
@@ -1882,7 +1883,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Boqueirão" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="60" data-direto="0" data-ordem="736" data-renda="0" data-nome="Chopin" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Boqueirão" data-dorms="2" data-entrada="484500" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="60" data-direto="0" data-ordem="736" data-renda="0" data-nome="chopin chopin" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-chopin/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Chopin</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -1890,7 +1891,7 @@
       <h3 class="cartao__nome">Chopin</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>57 a 60 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 484.500</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 484.500</dd></div></dl>
@@ -1898,7 +1899,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="68" data-direto="0" data-ordem="737" data-renda="0" data-nome="Costa Atlântica" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="549000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="68" data-direto="0" data-ordem="737" data-renda="0" data-nome="costaatlantica costaatlantica" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-costa-atlantica/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Costa Atlântica</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -1906,7 +1907,7 @@
       <h3 class="cartao__nome">Costa Atlântica</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>60 a 68 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 549.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 549.000</dd></div></dl>
@@ -1914,7 +1915,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="3,4" data-entrada="926000" data-mensal="7000" data-entrega="2000-01" data-mar="9999" data-area="185" data-direto="1" data-ordem="738" data-renda="0" data-nome="Costa Maggiore" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="3,4" data-entrada="926000" data-mensal="7000" data-entrega="2000-01" data-mar="9999" data-area="185" data-direto="1" data-ordem="738" data-renda="0" data-nome="costamaggiore costamaggiore" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-costa-maggiore/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Costa Maggiore</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1930,7 +1931,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="250000" data-mensal="2667" data-entrega="2000-01" data-mar="9999" data-area="133" data-direto="1" data-ordem="739" data-renda="0" data-nome="De Lucca" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="250000" data-mensal="2667" data-entrega="2000-01" data-mar="9999" data-area="133" data-direto="1" data-ordem="739" data-renda="0" data-nome="delucca delucca" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-de-lucca/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>De Lucca</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1946,7 +1947,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="3" data-entrada="330000" data-mensal="32083" data-entrega="2000-01" data-mar="9999" data-area="150" data-direto="1" data-ordem="740" data-renda="0" data-nome="Edifício Residencial Nicolas" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="3" data-entrada="330000" data-mensal="32083" data-entrega="2000-01" data-mar="9999" data-area="150" data-direto="1" data-ordem="740" data-renda="0" data-nome="edificioresidencialnicolas nicolas" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-nicolas/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Edifício Residencial Nicolas</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1962,7 +1963,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Tupi" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="62" data-direto="0" data-ordem="742" data-renda="16000" data-nome="Evoque" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Tupi" data-dorms="2" data-entrada="503470" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="62" data-direto="0" data-ordem="742" data-renda="16000" data-nome="evoque evoque" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-evoque/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Evoque</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -1970,7 +1971,7 @@
       <h3 class="cartao__nome">Evoque</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>56 a 62 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 503.470</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 503.470</dd></div></dl>
@@ -1978,7 +1979,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Flórida" data-dorms="2,3" data-entrada="164500" data-mensal="2115" data-entrega="2000-01" data-mar="9999" data-area="197" data-direto="1" data-ordem="743" data-renda="0" data-nome="Flamboyant" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Flórida" data-dorms="2,3" data-entrada="164500" data-mensal="2115" data-entrega="2000-01" data-mar="9999" data-area="197" data-direto="1" data-ordem="743" data-renda="0" data-nome="flamboyant flamboyant" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-flamboyant/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Flamboyant</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -1994,7 +1995,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="3" data-entrada="322016" data-mensal="5402" data-entrega="2000-01" data-mar="9999" data-area="126" data-direto="1" data-ordem="744" data-renda="0" data-nome="Funchal Residence" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="3" data-entrada="322016" data-mensal="5402" data-entrega="2000-01" data-mar="9999" data-area="126" data-direto="1" data-ordem="744" data-renda="0" data-nome="funchalresidence funchal" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-funchal-residence/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Funchal Residence</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2010,7 +2011,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="3,4" data-entrada="237160" data-mensal="5674" data-entrega="2000-01" data-mar="9999" data-area="205" data-direto="1" data-ordem="745" data-renda="0" data-nome="Green Garden" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="3,4" data-entrada="237160" data-mensal="5674" data-entrega="2000-01" data-mar="9999" data-area="205" data-direto="1" data-ordem="745" data-renda="0" data-nome="greengarden greengarden" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-green-garden/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Green Garden</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2026,7 +2027,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="475000" data-mensal="7917" data-entrega="2000-01" data-mar="9999" data-area="173" data-direto="1" data-ordem="746" data-renda="0" data-nome="Guayi" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="475000" data-mensal="7917" data-entrega="2000-01" data-mar="9999" data-area="173" data-direto="1" data-ordem="746" data-renda="0" data-nome="guayi guayi" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-guayi/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Guayi</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2042,7 +2043,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="84" data-direto="0" data-ordem="747" data-renda="0" data-nome="Ilha de Malta" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="710000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="84" data-direto="0" data-ordem="747" data-renda="0" data-nome="ilhademalta ilhademalta" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-ilha-de-malta/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Ilha de Malta</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2050,7 +2051,7 @@
       <h3 class="cartao__nome">Ilha de Malta</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>84 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 710.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 710.000</dd></div></dl>
@@ -2058,7 +2059,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="56" data-direto="0" data-ordem="748" data-renda="0" data-nome="Innovare II" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="445000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="56" data-direto="0" data-ordem="748" data-renda="0" data-nome="innovareii innovareii" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-innovare-ii/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Innovare II</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2066,7 +2067,7 @@
       <h3 class="cartao__nome">Innovare II</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>55 a 56 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 445.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 445.000</dd></div></dl>
@@ -2074,9 +2075,9 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Boqueirão" data-dorms="2" data-entrada="286164" data-mensal="3577" data-entrega="2000-01" data-mar="9999" data-area="89" data-direto="1" data-ordem="749" data-renda="0" data-nome="Jardim das Bromélias" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Boqueirão" data-dorms="2" data-entrada="286164" data-mensal="3577" data-entrega="2000-01" data-mar="9999" data-area="89" data-direto="1" data-ordem="749" data-renda="0" data-nome="jardimdasbromelias jardimdasbromelias" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-jardim-das-bromelias/index.html">
-    <div class="cartao__foto"><div class="cartao__vazio"><span>Jardim das Bromélias</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
+    <div class="cartao__foto"><img src="fotos/construtoras/a-bromelias/01.jpg" alt="Fachada do Jardim das Bromélias" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
       <p class="cartao__local">Boqueirão</p>
       <h3 class="cartao__nome">Jardim das Bromélias</h3>
@@ -2090,7 +2091,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Tupi" data-dorms="2,3" data-entrada="255000" data-mensal="4250" data-entrega="2000-01" data-mar="9999" data-area="124" data-direto="1" data-ordem="751" data-renda="0" data-nome="Jocelino IX" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Tupi" data-dorms="2,3" data-entrada="255000" data-mensal="4250" data-entrega="2000-01" data-mar="9999" data-area="124" data-direto="1" data-ordem="751" data-renda="0" data-nome="jocelinoix jocelinoix" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-jocelino-ix/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Jocelino IX</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2106,7 +2107,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="348000" data-mensal="5800" data-entrega="2000-01" data-mar="9999" data-area="76" data-direto="1" data-ordem="752" data-renda="0" data-nome="Jocelino VII" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Vila Mirim" data-dorms="2" data-entrada="348000" data-mensal="5800" data-entrega="2000-01" data-mar="9999" data-area="76" data-direto="1" data-ordem="752" data-renda="0" data-nome="jocelinovii jocelinovii" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-jocelino-vii/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Jocelino VII</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2122,7 +2123,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2,3,4" data-entrada="240000" data-mensal="6000" data-entrega="2000-01" data-mar="9999" data-area="205" data-direto="1" data-ordem="753" data-renda="0" data-nome="Jocelino VIII" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Aviação" data-dorms="2,3,4" data-entrada="240000" data-mensal="6000" data-entrega="2000-01" data-mar="9999" data-area="205" data-direto="1" data-ordem="753" data-renda="0" data-nome="jocelinoviii jocelinoviii" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-jocelino-viii/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Jocelino VIII</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2138,7 +2139,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="1,2,3" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="0" data-direto="0" data-ordem="754" data-renda="14300" data-nome="José Gonçalves" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="1,2,3" data-entrada="450000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="0" data-direto="0" data-ordem="754" data-renda="14300" data-nome="josegoncalves josegoncalves" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-jose-goncalves/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>José Gonçalves</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2146,7 +2147,7 @@
       <h3 class="cartao__nome">José Gonçalves</h3>
       <ul class="cartao__specs"><li>1, 2 ou 3 dorms.</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 450.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 450.000</dd></div></dl>
@@ -2154,7 +2155,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="230" data-direto="0" data-ordem="755" data-renda="30700" data-nome="Le Jardin" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="1100000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="230" data-direto="0" data-ordem="755" data-renda="30700" data-nome="lejardin lejardin" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-le-jardin/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Le Jardin</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2162,7 +2163,7 @@
       <h3 class="cartao__nome">Le Jardin</h3>
       <ul class="cartao__specs"><li>2 ou 3 dorms.</li><li>76 a 230 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 1.100.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 1.100.000</dd></div></dl>
@@ -2170,7 +2171,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="3" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="126" data-direto="0" data-ordem="756" data-renda="35800" data-nome="Liberty" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Aviação" data-dorms="3" data-entrada="1010000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="126" data-direto="0" data-ordem="756" data-renda="35800" data-nome="liberty liberty" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-liberty/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Liberty</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2178,7 +2179,7 @@
       <h3 class="cartao__nome">Liberty</h3>
       <ul class="cartao__specs"><li>3 dorms.</li><li>126 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 1.010.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 1.010.000</dd></div></dl>
@@ -2186,7 +2187,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Jardim Imperador" data-dorms="2,3" data-entrada="446883" data-mensal="4123" data-entrega="2000-01" data-mar="9999" data-area="110" data-direto="1" data-ordem="757" data-renda="18600" data-nome="Maria Fernandes Dias" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Jardim Imperador" data-dorms="2,3" data-entrada="446883" data-mensal="4123" data-entrega="2000-01" data-mar="9999" data-area="110" data-direto="1" data-ordem="757" data-renda="18600" data-nome="mariafernandesdias mariafernandesdias" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-maria-fernandes-dias/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Maria Fernandes Dias</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2202,7 +2203,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="532000" data-mensal="7283" data-entrega="2000-01" data-mar="9999" data-area="135" data-direto="1" data-ordem="758" data-renda="0" data-nome="Maria Hozana" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="532000" data-mensal="7283" data-entrega="2000-01" data-mar="9999" data-area="135" data-direto="1" data-ordem="758" data-renda="0" data-nome="mariahozana mariahozana" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-maria-hozana/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Maria Hozana</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2218,7 +2219,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="1,2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="77" data-direto="0" data-ordem="759" data-renda="15100" data-nome="Marino" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="1,2" data-entrada="475000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="77" data-direto="0" data-ordem="759" data-renda="15100" data-nome="marino marino" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-marino/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Marino</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2226,7 +2227,7 @@
       <h3 class="cartao__nome">Marino</h3>
       <ul class="cartao__specs"><li>1 ou 2 dorms.</li><li>51 a 77 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 475.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 475.000</dd></div></dl>
@@ -2234,7 +2235,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Jardim Imperador" data-dorms="1" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="63" data-direto="0" data-ordem="760" data-renda="0" data-nome="Melissa Miyazi" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Jardim Imperador" data-dorms="1" data-entrada="360000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="63" data-direto="0" data-ordem="760" data-renda="0" data-nome="melissamiyazi melissamiyazi" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-melissa-miyazi/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Melissa Miyazi</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2242,7 +2243,7 @@
       <h3 class="cartao__nome">Melissa Miyazi</h3>
       <ul class="cartao__specs"><li>1 dorm.</li><li>63 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 360.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 360.000</dd></div></dl>
@@ -2250,7 +2251,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="1,2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="71" data-direto="0" data-ordem="761" data-renda="0" data-nome="Montreal" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="1,2" data-entrada="400000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="71" data-direto="0" data-ordem="761" data-renda="0" data-nome="montreal montreal" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-montreal/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Montreal</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2258,7 +2259,7 @@
       <h3 class="cartao__nome">Montreal</h3>
       <ul class="cartao__specs"><li>1 ou 2 dorms.</li><li>41 a 71 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 400.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 400.000</dd></div></dl>
@@ -2266,7 +2267,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="1,2" data-entrada="247800" data-mensal="2090" data-entrega="2000-01" data-mar="9999" data-area="72" data-direto="1" data-ordem="762" data-renda="0" data-nome="New Jersey" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Caiçara" data-dorms="1,2" data-entrada="247800" data-mensal="2090" data-entrega="2000-01" data-mar="9999" data-area="72" data-direto="1" data-ordem="762" data-renda="0" data-nome="newjersey newjersey" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-new-jersey/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>New Jersey</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2282,7 +2283,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="2,3,4" data-entrada="409000" data-mensal="4900" data-entrega="2000-01" data-mar="9999" data-area="183" data-direto="1" data-ordem="763" data-renda="0" data-nome="Palazzo di Mare" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Caiçara" data-dorms="2,3,4" data-entrada="409000" data-mensal="4900" data-entrega="2000-01" data-mar="9999" data-area="183" data-direto="1" data-ordem="763" data-renda="0" data-nome="palazzodimare palazzodimare" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-palazzo-di-mare/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Palazzo di Mare</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2298,7 +2299,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="380000" data-mensal="10278" data-entrega="2000-01" data-mar="9999" data-area="109" data-direto="1" data-ordem="764" data-renda="0" data-nome="Palladium" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="380000" data-mensal="10278" data-entrega="2000-01" data-mar="9999" data-area="109" data-direto="1" data-ordem="764" data-renda="0" data-nome="palladium palladium" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-palladium/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Palladium</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2314,7 +2315,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="94" data-direto="0" data-ordem="766" data-renda="0" data-nome="Papito I" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Caiçara" data-dorms="2" data-entrada="650000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="94" data-direto="0" data-ordem="766" data-renda="0" data-nome="papitoi papitoi" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-papito-i/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Papito I</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2322,7 +2323,7 @@
       <h3 class="cartao__nome">Papito I</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>94 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 650.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 650.000</dd></div></dl>
@@ -2330,7 +2331,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="3,4" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="183" data-direto="0" data-ordem="767" data-renda="0" data-nome="Parque das Amoreiras" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="3,4" data-entrada="1200000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="183" data-direto="0" data-ordem="767" data-renda="0" data-nome="parquedasamoreiras parquedasamoreiras" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-parque-das-amoreiras/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Parque das Amoreiras</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2338,7 +2339,7 @@
       <h3 class="cartao__nome">Parque das Amoreiras</h3>
       <ul class="cartao__specs"><li>3 ou 4 dorms.</li><li>133 a 183 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 1.200.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 1.200.000</dd></div></dl>
@@ -2346,7 +2347,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="294796" data-mensal="5405" data-entrega="2000-01" data-mar="9999" data-area="124" data-direto="1" data-ordem="768" data-renda="0" data-nome="Parque dos Coqueiros" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Caiçara" data-dorms="2,3" data-entrada="294796" data-mensal="5405" data-entrega="2000-01" data-mar="9999" data-area="124" data-direto="1" data-ordem="768" data-renda="0" data-nome="parquedoscoqueiros parquedoscoqueiros" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-parque-dos-coqueiros/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Parque dos Coqueiros</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2362,7 +2363,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="88" data-direto="0" data-ordem="769" data-renda="0" data-nome="Parque dos Pássaros" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="720000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="88" data-direto="0" data-ordem="769" data-renda="0" data-nome="parquedospassaros parquedospassaros" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-parque-dos-passaros/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Parque dos Pássaros</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2370,7 +2371,7 @@
       <h3 class="cartao__nome">Parque dos Pássaros</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>88 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 720.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 720.000</dd></div></dl>
@@ -2378,7 +2379,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="82" data-direto="0" data-ordem="771" data-renda="0" data-nome="Personnalité" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Aviação" data-dorms="2" data-entrada="495000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="82" data-direto="0" data-ordem="771" data-renda="0" data-nome="personnalite personnalite" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-personnalite/index.html">
     <div class="cartao__foto"><img src="fotos/painel/personnalite/01.jpg" alt="Fachada do Personnalité" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2386,7 +2387,7 @@
       <h3 class="cartao__nome">Personnalité</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>80 a 82 m²</li><li>2 vagas</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 495.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 495.000</dd></div></dl>
@@ -2394,7 +2395,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Boqueirão" data-dorms="1" data-entrada="300000" data-mensal="3500" data-entrega="2000-01" data-mar="9999" data-area="0" data-direto="1" data-ordem="772" data-renda="0" data-nome="Pettra Boqueirão" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Boqueirão" data-dorms="1" data-entrada="300000" data-mensal="3500" data-entrega="2000-01" data-mar="9999" data-area="0" data-direto="1" data-ordem="772" data-renda="0" data-nome="pettraboqueirao pettraboqueirao" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-pettra-boqueirao/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Pettra Boqueirão</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2410,7 +2411,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,4" data-entrada="495579" data-mensal="6195" data-entrega="2000-01" data-mar="9999" data-area="422" data-direto="1" data-ordem="773" data-renda="0" data-nome="Première Mediterranee" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,4" data-entrada="495579" data-mensal="6195" data-entrega="2000-01" data-mar="9999" data-area="422" data-direto="1" data-ordem="773" data-renda="0" data-nome="premieremediterranee premieremediterranee" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-premiere-mediterranee/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Première Mediterranee</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2426,7 +2427,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="99000" data-mensal="2008" data-entrega="2000-01" data-mar="9999" data-area="121" data-direto="1" data-ordem="775" data-renda="0" data-nome="Raimundo Gomes" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Aviação" data-dorms="2,3" data-entrada="99000" data-mensal="2008" data-entrega="2000-01" data-mar="9999" data-area="121" data-direto="1" data-ordem="775" data-renda="0" data-nome="raimundogomes raimundogomes" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-raimundo-gomes/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Raimundo Gomes</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2442,9 +2443,9 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="150000" data-mensal="3271" data-entrega="2000-01" data-mar="9999" data-area="73" data-direto="1" data-ordem="776" data-renda="0" data-nome="Recanto das Figueiras" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2" data-entrada="150000" data-mensal="3271" data-entrega="2000-01" data-mar="9999" data-area="73" data-direto="1" data-ordem="776" data-renda="0" data-nome="recantodasfigueiras recantodasfigueiras" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-recanto-das-figueiras/index.html">
-    <div class="cartao__foto"><div class="cartao__vazio"><span>Recanto das Figueiras</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
+    <div class="cartao__foto"><img src="fotos/construtoras/a-recanto-das-figueiras/01.jpg" alt="Fachada do Recanto das Figueiras" loading="lazy" width="800" height="600"><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
       <p class="cartao__local">Guilhermina</p>
       <h3 class="cartao__nome">Recanto das Figueiras</h3>
@@ -2458,7 +2459,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Tupi" data-dorms="2,4" data-entrada="311600" data-mensal="6492" data-entrega="2000-01" data-mar="9999" data-area="200" data-direto="1" data-ordem="777" data-renda="0" data-nome="Havana" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Tupi" data-dorms="2,4" data-entrada="311600" data-mensal="6492" data-entrega="2000-01" data-mar="9999" data-area="200" data-direto="1" data-ordem="777" data-renda="0" data-nome="residencialhavana havana" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-havana/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Havana</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2474,7 +2475,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="2" data-entrada="232118" data-mensal="3482" data-entrega="2000-01" data-mar="9999" data-area="72" data-direto="1" data-ordem="778" data-renda="0" data-nome="Teresa" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Caiçara" data-dorms="2" data-entrada="232118" data-mensal="3482" data-entrega="2000-01" data-mar="9999" data-area="72" data-direto="1" data-ordem="778" data-renda="0" data-nome="residencialteresa teresa" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-residencial-teresa/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Teresa</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2490,7 +2491,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Tupi" data-dorms="2,3" data-entrada="370000" data-mensal="7708" data-entrega="2000-01" data-mar="9999" data-area="126" data-direto="1" data-ordem="779" data-renda="0" data-nome="Tupi" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Tupi" data-dorms="2,3" data-entrada="370000" data-mensal="7708" data-entrega="2000-01" data-mar="9999" data-area="126" data-direto="1" data-ordem="779" data-renda="0" data-nome="residencialtupi tupi" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-residencial-tupi/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Tupi</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2506,7 +2507,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Tupi" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="60" data-direto="0" data-ordem="780" data-renda="0" data-nome="Vancouver" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Tupi" data-dorms="2" data-entrada="482000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="60" data-direto="0" data-ordem="780" data-renda="0" data-nome="residencialvancouver vancouver" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-vancouver/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Vancouver</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2514,7 +2515,7 @@
       <h3 class="cartao__nome">Residencial Vancouver</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>60 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 482.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 482.000</dd></div></dl>
@@ -2522,7 +2523,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="3" data-entrada="183000" data-mensal="17792" data-entrega="2000-01" data-mar="9999" data-area="131" data-direto="1" data-ordem="781" data-renda="0" data-nome="Vinhas" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="3" data-entrada="183000" data-mensal="17792" data-entrega="2000-01" data-mar="9999" data-area="131" data-direto="1" data-ordem="781" data-renda="0" data-nome="residencialvinhas vinhas" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-residencial-vinhas/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Vinhas</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2538,7 +2539,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Ocian" data-dorms="3" data-entrada="215000" data-mensal="5200" data-entrega="2000-01" data-mar="9999" data-area="160" data-direto="1" data-ordem="782" data-renda="0" data-nome="Rio d&#x27;Ouro IX" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Ocian" data-dorms="3" data-entrada="215000" data-mensal="5200" data-entrega="2000-01" data-mar="9999" data-area="160" data-direto="1" data-ordem="782" data-renda="0" data-nome="riodouroix riodouroix" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-rio-douro-ix/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Rio d&#x27;Ouro IX</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2554,7 +2555,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Ocian" data-dorms="3" data-entrada="150000" data-mensal="4900" data-entrega="2000-01" data-mar="9999" data-area="129" data-direto="1" data-ordem="783" data-renda="0" data-nome="Rio d&#x27;Ouro XII" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Ocian" data-dorms="3" data-entrada="150000" data-mensal="4900" data-entrega="2000-01" data-mar="9999" data-area="129" data-direto="1" data-ordem="783" data-renda="0" data-nome="riodouroxii riodouroxii" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-rio-douro-xii/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Rio d&#x27;Ouro XII</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2570,7 +2571,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="420000" data-mensal="4500" data-entrega="2000-01" data-mar="9999" data-area="84" data-direto="1" data-ordem="784" data-renda="0" data-nome="Riviera Maya" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2" data-entrada="420000" data-mensal="4500" data-entrega="2000-01" data-mar="9999" data-area="84" data-direto="1" data-ordem="784" data-renda="0" data-nome="rivieramaya rivieramaya" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-riviera-maya/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Riviera Maya</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2586,7 +2587,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="230000" data-mensal="3461" data-entrega="2000-01" data-mar="9999" data-area="125" data-direto="1" data-ordem="785" data-renda="0" data-nome="Royale" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="2,3" data-entrada="230000" data-mensal="3461" data-entrega="2000-01" data-mar="9999" data-area="125" data-direto="1" data-ordem="785" data-renda="0" data-nome="royale royale" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-royale/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Royale</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2602,7 +2603,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="3" data-entrada="590000" data-mensal="7867" data-entrega="2000-01" data-mar="9999" data-area="150" data-direto="1" data-ordem="786" data-renda="0" data-nome="Safira" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="3" data-entrada="590000" data-mensal="7867" data-entrega="2000-01" data-mar="9999" data-area="150" data-direto="1" data-ordem="786" data-renda="0" data-nome="safira safira" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-safira/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Safira</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2618,7 +2619,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="350000" data-mensal="5357" data-entrega="2000-01" data-mar="9999" data-area="163" data-direto="1" data-ordem="787" data-renda="0" data-nome="Select Residence" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="3" data-entrada="350000" data-mensal="5357" data-entrega="2000-01" data-mar="9999" data-area="163" data-direto="1" data-ordem="787" data-renda="0" data-nome="selectresidence select" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-select-residence/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Select Residence</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2634,7 +2635,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="1,2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="93" data-direto="0" data-ordem="788" data-renda="12700" data-nome="Smart" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="1,2" data-entrada="356160" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="93" data-direto="0" data-ordem="788" data-renda="12700" data-nome="smart smart" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-smart/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Smart</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2642,7 +2643,7 @@
       <h3 class="cartao__nome">Smart</h3>
       <ul class="cartao__specs"><li>1 ou 2 dorms.</li><li>45 a 93 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 356.160</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 356.160</dd></div></dl>
@@ -2650,7 +2651,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Boqueirão" data-dorms="1" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="51" data-direto="0" data-ordem="789" data-renda="0" data-nome="Studio 65" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Boqueirão" data-dorms="1" data-entrada="340000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="51" data-direto="0" data-ordem="789" data-renda="0" data-nome="studio65 studio65" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-studio-65/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Studio 65</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2658,7 +2659,7 @@
       <h3 class="cartao__nome">Studio 65</h3>
       <ul class="cartao__specs"><li>1 dorm.</li><li>47 a 51 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 340.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 340.000</dd></div></dl>
@@ -2666,7 +2667,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="1" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="71" data-direto="0" data-ordem="790" data-renda="0" data-nome="The One" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="1" data-entrada="600000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="71" data-direto="0" data-ordem="790" data-renda="0" data-nome="theone theone" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-the-one/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>The One</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2674,7 +2675,7 @@
       <h3 class="cartao__nome">The One</h3>
       <ul class="cartao__specs"><li>1 dorm.</li><li>71 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 600.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 600.000</dd></div></dl>
@@ -2682,7 +2683,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="319247" data-mensal="5154" data-entrega="2000-01" data-mar="9999" data-area="116" data-direto="1" data-ordem="791" data-renda="0" data-nome="Versalhes Residence" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="319247" data-mensal="5154" data-entrega="2000-01" data-mar="9999" data-area="116" data-direto="1" data-ordem="791" data-renda="0" data-nome="versalhesresidence versalhes" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-versalhes-residence/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Versalhes Residence</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2698,7 +2699,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Ocian" data-dorms="2" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="82" data-direto="0" data-ordem="792" data-renda="0" data-nome="Viareggio" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Ocian" data-dorms="2" data-entrada="474000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="82" data-direto="0" data-ordem="792" data-renda="0" data-nome="viareggio viareggio" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-viareggio/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Viareggio</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2706,7 +2707,7 @@
       <h3 class="cartao__nome">Viareggio</h3>
       <ul class="cartao__specs"><li>2 dorms.</li><li>61 a 82 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 474.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 474.000</dd></div></dl>
@@ -2714,7 +2715,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Guilhermina" data-dorms="1,2" data-entrada="41180" data-mensal="5147" data-entrega="2000-01" data-mar="9999" data-area="82" data-direto="1" data-ordem="793" data-renda="13100" data-nome="Villa Verano" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Guilhermina" data-dorms="1,2" data-entrada="41180" data-mensal="5147" data-entrega="2000-01" data-mar="9999" data-area="82" data-direto="1" data-ordem="793" data-renda="13100" data-nome="villaverano villaverano" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-villa-verano/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Villa Verano</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">
@@ -2730,7 +2731,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Caiçara" data-dorms="3" data-entrada="0" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="101" data-direto="0" data-ordem="794" data-renda="0" data-nome="Vita Nostra" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Caiçara" data-dorms="3" data-entrada="699000" data-mensal="0" data-entrega="2000-01" data-mar="9999" data-area="101" data-direto="0" data-ordem="794" data-renda="0" data-nome="vitanostra vitanostra" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-vita-nostra/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Vita Nostra</span></div><div class="cartao__selos"><span class="selo selo--escuro">Pronto para morar</span></div></div>
     <div class="cartao__corpo">
@@ -2738,7 +2739,7 @@
       <h3 class="cartao__nome">Vita Nostra</h3>
       <ul class="cartao__specs"><li>3 dorms.</li><li>101 m²</li></ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada"></p></div>
+        <div><p class="cartao__rot">A partir de</p><p class="cartao__entrada">R$ 699.000</p></div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>Pronto</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento"><div class="cartao__total"><dt>Total</dt><dd>R$ 699.000</dd></div></dl>
@@ -2746,7 +2747,7 @@
     </div>
   </a>
 </article>
-<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="281424" data-mensal="8524" data-entrega="2000-01" data-mar="9999" data-area="141" data-direto="1" data-ordem="795" data-renda="0" data-nome="Águia de Haia" data-fase="Pronto para morar">
+<article class="cartao" data-bairro="Canto do Forte" data-dorms="2,3" data-entrada="281424" data-mensal="8524" data-entrega="2000-01" data-mar="9999" data-area="141" data-direto="1" data-ordem="795" data-renda="0" data-nome="aguiadehaia aguiadehaia" data-fase="Pronto para morar">
   <a class="cartao__link" href="imoveis/p-aguia-de-haia/index.html">
     <div class="cartao__foto"><div class="cartao__vazio"><span>Águia de Haia</span></div><div class="cartao__selos"><span class="selo selo--amarelo">Financiamento direto</span></div></div>
     <div class="cartao__corpo">

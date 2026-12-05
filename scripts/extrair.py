@@ -15,7 +15,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
-from PIL import Image
+from PIL import Image, ImageOps
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIGEM = "https://murraylancamentos.com.br"
@@ -199,8 +199,7 @@ def salvar_foto(url, destino):
         return destino
     try:
         bruto = baixar(url, binario=True)
-        im = Image.open(io.BytesIO(bruto))
-        im = im.convert("RGB")
+        im = ImageOps.exif_transpose(Image.open(io.BytesIO(bruto))).convert("RGB")
         if im.width > LARGURA_MAX:
             im = im.resize((LARGURA_MAX, round(im.height * LARGURA_MAX / im.width)), Image.LANCZOS)
         os.makedirs(os.path.dirname(destino), exist_ok=True)

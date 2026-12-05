@@ -1,6 +1,9 @@
 (function () {
   "use strict";
   var fmt = function (v) { return "R$ " + Math.round(v).toLocaleString("pt-BR"); };
+  var normalizar = function (t) {
+    return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
+  };
   var num = function (s) { return Number(String(s || "").replace(/\D/g, "")) || 0; };
 
   // Campos em reais: formata enquanto digita
@@ -22,7 +25,7 @@
 
     var aplicar = function () {
       var b = sel("bairro").value, d = sel("dorms").value, en = Number(sel("entrada").value || 0),
-          eg = sel("entrega").value, dir = sel("direto").value, ord = sel("ordem").value, fa = sel("fase").value;
+          eg = sel("entrega").value, dir = sel("direto").value, ord = sel("ordem").value, fa = sel("fase").value, nm = normalizar(sel("nome").value);
       var visiveis = 0;
       cartoes.forEach(function (c) {
         var ok = (!b || c.dataset.bairro === b) &&
@@ -30,7 +33,8 @@
           (!en || Number(c.dataset.entrada) <= en) &&
           (!eg || c.dataset.entrega <= eg) &&
           (!dir || c.dataset.direto === dir) &&
-          (!fa || c.dataset.fase === fa);
+          (!fa || c.dataset.fase === fa) &&
+          (!nm || c.dataset.nome.indexOf(nm) >= 0);
         c.hidden = !ok;
         if (ok) visiveis++;
       });
@@ -48,13 +52,14 @@
       contagem.textContent = visiveis + (visiveis === 1 ? " empreendimento" : " empreendimentos");
       vazio.hidden = visiveis > 0;
       var q = new URLSearchParams();
-      ["bairro", "dorms", "entrada", "entrega", "direto", "fase"].forEach(function (n) { if (sel(n).value) q.set(n, sel(n).value); });
+      ["nome", "bairro", "dorms", "entrada", "entrega", "direto", "fase"].forEach(function (n) { if (sel(n).value) q.set(n, sel(n).value); });
       if (ord !== "ordem") q.set("ordem", ord);
       history.replaceState(null, "", (q.toString() ? "?" + q : location.pathname) + location.hash);
     };
     filtros.addEventListener("change", aplicar);
+    sel("nome").addEventListener("input", aplicar);
 
-    var limpar = function () { filtros.querySelectorAll("select").forEach(function (s) { s.selectedIndex = 0; }); aplicar(); };
+    var limpar = function () { filtros.querySelectorAll("select").forEach(function (s) { s.selectedIndex = 0; }); sel("nome").value = ""; aplicar(); };
     document.getElementById("limpar").addEventListener("click", limpar);
     document.getElementById("limpar2").addEventListener("click", limpar);
 
@@ -75,7 +80,7 @@
     // Filtros vindos do endereço (?bairro=Aviação)
     var params = new URLSearchParams(location.search);
     var veio = false;
-    ["bairro", "dorms", "entrada", "entrega", "direto", "fase", "ordem"].forEach(function (n) {
+    ["nome", "bairro", "dorms", "entrada", "entrega", "direto", "fase", "ordem"].forEach(function (n) {
       if (params.get(n)) { sel(n).value = params.get(n); veio = true; }
     });
     if (veio) aplicar();

@@ -270,3 +270,7 @@ legend { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-sp
 .galeria--vazia { background: var(--preto); border-radius: var(--raio); aspect-ratio: 16 / 11; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; padding: 32px; text-align: center; }
 .galeria--vazia span { color: var(--amarelo); font-weight: 900; text-transform: uppercase; letter-spacing: -0.045em; font-size: clamp(36px, 5vw, 72px); line-height: 0.92; }
 .galeria--vazia p { color: rgba(255,255,255,.65); font-weight: 800; text-transform: uppercase; letter-spacing: 0.14em; font-size: 13px; margin: 0; }
+.filtros__nome { grid-column: 1 / -1; }
+.filtros__nome input { background: var(--branco); font-size: 17px; padding: 14px 14px; }
+.secao--sobre { padding-bottom: 0; }
+.sobre__texto { font-size: clamp(18px, 1.6vw, 21px); max-width: 70ch; margin: 0; line-height: 1.6; }

@@ -4,6 +4,7 @@ Site estático com os lançamentos em obras de Praia Grande: fotos, ficha, fluxo
 
 - `scripts/extrair.py` lê as fichas de murraylancamentos.com.br e grava `dados/lancamentos.json` e `fotos/`.
 - `scripts/painel.py` traz do painel imobiliário (estoque publicado no GitHub Pages) os prédios da aba Lançamentos que a Murray não tem; grava `dados/painel.json` e `fotos/painel/`.
+- `scripts/construtoras.py` lê os sites das construtoras (hoje Arco-Íris-Mar): completa fotos e descrição dos prédios que já estão no site e cria o card dos que faltam.
 - `scripts/gerar.py` gera `index.html` e `imoveis/<slug>/index.html` a partir dos dados e de `config.json`.
 - `.github/workflows/atualizar.yml` roda os dois a cada 3 dias e publica no GitHub Pages.
 

@@ -18,7 +18,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
-from PIL import Image
+from PIL import Image, ImageOps
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAINEL = "https://carlosaugustocavalcanti-sys.github.io/painel-imobiliaria/"
@@ -246,7 +246,7 @@ def salvar_foto(rel_painel, destino):
     if os.path.exists(destino):
         return True
     try:
-        im = Image.open(io.BytesIO(ler(rel_painel, binario=True))).convert("RGB")
+        im = ImageOps.exif_transpose(Image.open(io.BytesIO(ler(rel_painel, binario=True)))).convert("RGB")
         if im.width > 1600:
             im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
         os.makedirs(os.path.dirname(destino), exist_ok=True)

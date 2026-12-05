@@ -15,7 +15,61 @@ CFG = json.load(open(os.path.join(RAIZ, "config.json"), encoding="utf-8"))
 DADOS = json.load(open(os.path.join(RAIZ, "dados", "lancamentos.json"), encoding="utf-8"))
 _painel = os.path.join(RAIZ, "dados", "painel.json")
 EXTRA = json.load(open(_painel, encoding="utf-8"))["lancamentos"] if os.path.exists(_painel) else []
-ITENS = sorted(DADOS["lancamentos"] + EXTRA, key=lambda x: (x.get("ordem", 999), x["nome"]))
+
+import unicodedata
+
+
+def norm(t):
+    t = unicodedata.normalize("NFD", t.lower()).encode("ascii", "ignore").decode()
+    t = re.sub(r"[^a-z0-9]", "", t).replace("residence", "")
+    for pre in ("edificioresidencial", "edificio", "residencial", "res"):
+        if t.startswith(pre):
+            t = t[len(pre):]
+    return t
+
+
+def juntar_construtoras(itens):
+    """Completa os prédios com os dados do site da construtora e cria os que faltam."""
+    arq = os.path.join(RAIZ, "dados", "construtoras.json")
+    if not os.path.exists(arq):
+        return itens
+    for c in json.load(open(arq, encoding="utf-8"))["lancamentos"]:
+        n = norm(c["nome"])
+        par = [x for x in itens if norm(x["nome"]) and (norm(x["nome"]) == n or norm(x["nome"]) in n or n in norm(x["nome"]))]
+        if len(par) > 1:
+            par = [x for x in par if x["bairro"] == c["bairro"]] or par[:1]
+        if par:
+            x = par[0]
+            if not x["fotos"] and c["fotos"]:
+                x["fotos"] = c["fotos"]
+            x["sobre"], x["titulo_sobre"] = c["descricao"], c["titulo_sobre"]
+            x["ficha"].setdefault("Construtora", c["construtora"])
+            if not x.get("endereco") and c.get("endereco"):
+                x["endereco"] = c["endereco"]
+            continue
+        dorm = re.search(r"(\d)\s*dormit", c["descricao"] or "")
+        ficha = {"Dormitórios": f"{dorm.group(1)} dormitórios" if dorm else "Sob consulta",
+                 "Área privativa": (c["area"] or "Sob consulta").replace(" m² a ", " a "),
+                 "Suítes": c["suites"], "Vagas": (c["vagas"] + (" vaga" if c["vagas"] == "1" else " vagas")) if c["vagas"] else None,
+                 "Entrega prevista": (c["entrega_txt"] or "Pronto").capitalize().replace(" de ", " / "),
+                 "Construtora": c["construtora"], "Unidades disponíveis": (c["disponiveis"] or "").replace(" unidades", "").replace(" unidade", "")}
+        ficha = {k: v for k, v in ficha.items() if v}
+        vt = {"Preço total anunciado": reais(c["a_partir"])} if c["a_partir"] else {}
+        itens.append({
+            "slug": c["slug"], "origem": "construtora", "fase": c["fase"], "chamada": c["bairro"], "nome": c["nome"],
+            "subtitulo": c["titulo_sobre"], "local": f"{c['bairro']}, Praia Grande - SP", "bairro": c["bairro"],
+            "valores_atualizados_em": None, "ficha": ficha, "valores_texto": vt,
+            "valores": {"Preço total anunciado": c["a_partir"]} if c["a_partir"] else {},
+            "endereco": c["endereco"], "cep": None, "geo": None, "preco_total": c["a_partir"],
+            "entrega_iso": c["entrega_iso"], "tipologias": [{"tipologia": ficha["Dormitórios"], "area": ficha["Área privativa"],
+                                                             "vagas": ficha.get("Vagas", "Sob consulta")}],
+            "fluxo": [], "fluxo_notas": ["Peça a tabela com o fluxo de pagamento de cada unidade."],
+            "financiamento_direto": "direto com a construtora" in (c["descricao"] or "").lower(),
+            "diferenciais": [], "entorno": [], "faq": [], "fotos": c["fotos"], "ordem": 450,
+            "sobre": c["descricao"], "titulo_sobre": c["titulo_sobre"],
+        })
+    return itens
+
 
 MESES_CURTOS = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"]
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro",
@@ -30,6 +84,9 @@ def na(b):
 
 def reais(v):
     return "R$ " + f"{v:,.0f}".replace(",", ".") if isinstance(v, (int, float)) else ""
+
+
+ITENS = sorted(juntar_construtoras(DADOS["lancamentos"] + EXTRA), key=lambda x: (x.get("ordem", 999), x["nome"]))
 
 
 def nome_curto(it):
@@ -185,10 +242,10 @@ def cartao(it, prefixo):
     if it["ficha"].get("Vagas"):
         specs.append(it["ficha"]["Vagas"])
     attrs = {
-        "bairro": it["bairro"], "dorms": ",".join(map(str, dorms(it))), "entrada": ent or 0,
+        "bairro": it["bairro"], "dorms": ",".join(map(str, dorms(it))), "entrada": ent or it.get("preco_total") or 0,
         "mensal": m["valor"] if m else 0, "entrega": chave, "mar": distancia(it), "area": area_max(it),
         "direto": "1" if it["financiamento_direto"] else "0", "ordem": it.get("ordem", 999),
-        "renda": it["valores"].get("Renda familiar necessária") or 0, "nome": nome_curto(it), "fase": it["fase"],
+        "renda": it["valores"].get("Renda familiar necessária") or 0, "nome": re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", it["nome"].lower()).encode("ascii", "ignore").decode()) + " " + norm(it["nome"]), "fase": it["fase"],
     }
     data = " ".join(f'data-{k}="{e(v)}"' for k, v in attrs.items())
     img = (f'<img src="{prefixo}{e(foto)}" alt="Fachada do {e(it["nome"])}" loading="lazy" width="800" height="600">'
@@ -214,7 +271,7 @@ def cartao(it, prefixo):
       <h3 class="cartao__nome">{e(it['nome'])}</h3>
       <ul class="cartao__specs">{specs_html}</ul>
       <div class="cartao__preco">
-        <div><p class="cartao__rot">Entrada</p><p class="cartao__entrada">{reais(ent)}</p>{mens}</div>
+        <div><p class="cartao__rot">{'Entrada' if ent else 'A partir de'}</p><p class="cartao__entrada">{reais(ent) if ent else reais(it.get('preco_total'))}</p>{mens}</div>
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>{e(ent_curta)}</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento">{''.join(linhas)}{total}</dl>
@@ -277,6 +334,7 @@ def pagina_inicial():
     <h2>Escolha seu <mark>empreendimento</mark></h2>
   </div>
   <div class="filtros" id="filtros">
+    <label class="filtros__nome">Nome do empreendimento<input type="search" name="nome" placeholder="Digite o nome, ex.: Vertis" autocomplete="off"></label>
     <label>Bairro<select name="bairro"><option value="">Todos</option>{op_bairro}</select></label>
     <label>Dormitórios<select name="dorms"><option value="">Qualquer</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
     <label>Entrada até<select name="entrada"><option value="">Qualquer</option><option value="35000">R$ 35 mil</option><option value="50000">R$ 50 mil</option><option value="75000">R$ 75 mil</option><option value="100000">R$ 100 mil</option><option value="150000">R$ 150 mil</option></select></label>
@@ -441,6 +499,9 @@ def pagina_imovel(it):
         {"@type": "Question", "name": q["pergunta"], "acceptedAnswer": {"@type": "Answer", "text": q["resposta"]}} for q in it["faq"]]}
 
     atual = f"Valores atualizados em {it['valores_atualizados_em']}" if it.get("valores_atualizados_em") else f"Conferido em {CONFERIDO}"
+    sobre = ""
+    if it.get("sobre"):
+        sobre = f"""<section class="secao secao--sobre"><div class="secao__cab"><p class="etiqueta">Sobre o empreendimento</p><h2>{e(it.get('titulo_sobre') or curto)}</h2></div><p class="sobre__texto">{e(it['sobre'])}</p></section>"""
     corpo = f"""
 <nav class="trilha" aria-label="Você está em"><a href="{p}index.html">Lançamentos</a> / <a href="{p}index.html?bairro={urllib.parse.quote(it['bairro'])}#lancamentos">{e(it['bairro'])}</a> / <span>{e(curto)}</span></nav>
 
@@ -465,6 +526,7 @@ def pagina_imovel(it):
   </aside>
 </section>
 
+{sobre}
 <section class="secao" id="fluxo">
   <div class="secao__cab"><p class="etiqueta">Condições de pagamento</p><h2>Como o pagamento é <mark>dividido</mark></h2><p class="secao__sub">Da assinatura até depois da entrega das chaves.</p></div>
   <ol class="fluxo">{''.join(etapas)}</ol>
@@ -541,7 +603,7 @@ def pagina_imovel(it):
 <script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>
 """
     ent_txt = reais(v.get("Entrada"))
-    titulo = f"{nome}: lançamento {dist_txt(it).lower()} {na(it['bairro'])}, Praia Grande | entrada {ent_txt}"
+    titulo = f"{nome}: {('lançamento' if not it['fase'].startswith('Pronto') else 'pronto para morar')} {dist_txt(it).lower()} {na(it['bairro'])}, Praia Grande | " + (f"entrada {ent_txt}" if v.get("Entrada") else f"a partir de {reais(it.get('preco_total'))}")
     desc = f"{nome}, {it['ficha'].get('Dormitórios','')}, {it['ficha'].get('Área privativa','')}, entrega {ent_longa}. Entrada de {ent_txt} e fluxo de pagamento completo."
     return cabeca(titulo, desc, p, f"imoveis/{it['slug']}/", fotos[0] if fotos else None) + corpo + rodape(p)
 
