@@ -295,8 +295,8 @@ legend { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-sp
 .tabela--unid th:first-child { background: var(--preto); }
 .tabela--unid tbody td:first-child { background: var(--branco); font-weight: 900; }
 .tabela--unid small { color: var(--cinza); font-weight: 600; }
-.unid__acao a { display: inline-block; background: var(--amarelo); color: var(--preto); font-weight: 800; text-decoration: none; border-radius: 8px; padding: 7px 12px; font-size: 14px; }
-.unid__acao a:hover { background: #ffc21a; }
+.unid__acao a, .unid__card { display: inline-block; border: 0; cursor: pointer; font-family: inherit; background: var(--amarelo); color: var(--preto); font-weight: 800; text-decoration: none; border-radius: 8px; padding: 7px 12px; font-size: 14px; }
+.unid__acao a:hover, .unid__card:hover { background: #ffc21a; }
 .tabela--unid tr[hidden] { display: none; }
 .botao--claro { background: var(--preto); color: var(--branco); margin-top: 16px; }
 .botao--claro:hover { background: #333; }
@@ -312,5 +312,29 @@ legend { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-sp
   .tabela--unid td:first-child { position: static; font-size: 18px; }
   .tabela--unid td.unid__acao { padding-top: 10px; }
   .tabela--unid td.unid__acao::before { content: none; }
-  .unid__acao a { width: 100%; text-align: center; padding: 11px; }
+  .unid__acao a, .unid__card { width: 100%; text-align: center; padding: 11px; }
+}
+
+/* Janela do card da unidade */
+.card-dlg { border: 0; padding: 0; border-radius: var(--raio); max-width: min(980px, 94vw); width: 100%; background: var(--branco); color: var(--preto); }
+.card-dlg::backdrop { background: rgba(28,28,28,.82); }
+.card-dlg__in { position: relative; display: grid; grid-template-columns: minmax(0, 420px) 1fr; gap: 32px; padding: 32px; align-items: start; }
+.card-dlg__fechar { position: absolute; top: 10px; right: 14px; background: none; border: 0; font-size: 36px; line-height: 1; cursor: pointer; color: var(--preto); }
+.card-dlg__previa { background: var(--gelo); border-radius: 16px; aspect-ratio: 9 / 16; display: grid; place-items: center; overflow: hidden; }
+.card-dlg__previa img { width: 100%; height: 100%; object-fit: contain; }
+.card-dlg__previa img[hidden] { display: none; }
+.card-dlg__carregando { font-weight: 800; color: var(--cinza); }
+.card-dlg__lado { display: flex; flex-direction: column; gap: 12px; padding-top: 8px; }
+.card-dlg__lado .etiqueta { align-self: flex-start; margin: 0; }
+.card-dlg__tit { font-size: clamp(24px, 3vw, 34px); }
+.card-dlg__txt { color: var(--cinza); margin: 0 0 8px; }
+.card-dlg__baixar:not([href]) { opacity: .5; pointer-events: none; }
+.card-dlg .botao[hidden] { display: none; }
+@media (max-width: 700px) {
+  .card-dlg { max-height: 94vh; overflow-y: auto; }
+  .card-dlg__in { grid-template-columns: 1fr; padding: 20px; gap: 18px; }
+  .card-dlg__lado { order: -1; padding-top: 18px; gap: 10px; }
+  .card-dlg__txt { display: none; }
+  .card-dlg__tit { font-size: 22px; padding-right: 36px; }
+  .card-dlg__previa { max-width: 300px; width: 100%; margin: 0 auto; }
 }

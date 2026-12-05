@@ -226,6 +226,7 @@ def rodape(prefixo):
   </div>
   <p class="rodape__nota">Valores e condições conferidos em {CONFERIDO}, conforme tabelas publicadas. Sujeitos a alteração e à disponibilidade das unidades. Imagens ilustrativas: divulgação das construtoras.</p>
 </footer>
+{'<script src="' + prefixo + 'assets/card.js"></script>' if prefixo else ''}
 <script src="{prefixo}assets/site.js"></script>
 </body>
 </html>
@@ -467,10 +468,21 @@ def secao_unidades(it):
         tds = "".join(f'<td data-rot="{e(r)}"><span>{cel(u, k)}</span></td>' for k, r in cols)
         extra = ' class="extra"' if i >= 15 else ""
         linhas.append(f'<tr data-dm="{e(u.get("dm") or "")}" data-valor="{u["valor"]}" data-entrada="{u.get("entrada") or u["valor"]}" data-andar="{u.get("andar") or 0}"{extra}>{tds}'
-                      f'<td class="unid__acao"><a href="{e(link)}" target="_blank" rel="noopener">Quero esta</a></td></tr>')
+                      f'<td class="unid__acao"><button type="button" class="unid__card" data-i="{i}" data-wa="{e(link)}">Quero esta</button></td></tr>')
     cab = "".join(f"<th>{e(r)}</th>" for _, r in cols) + '<th><span class="sr">Ação</span></th>'
     mais = f'<button type="button" class="botao botao--claro unid__mais">Ver todas as {len(us)} unidades</button>' if len(us) > 15 else ""
     tab = f"Tabela de {it['unidades_tabela']}. " if it.get("unidades_tabela") else ""
+    pc = dict(it.get("card_predio") or _PJ.get("card_murray", {}).get(it["slug"]) or {})
+    pc.setdefault("bairro", it["bairro"])
+    pc.setdefault("cidade", "Praia Grande")
+    pc.setdefault("nome", it["nome"])
+    if not pc.get("entrega") and it.get("entrega_iso"):
+        pc["entrega"] = entrega(it)[1].replace(" / ", "/")
+    if distancia(it) == 0:
+        pc["frenteMar"] = True
+    dados_card = {"predio": pc, "fotos": ["../../" + f for f in it["fotos"]], "unidades": [u.get("card") or {} for u in us],
+                  "arquivo": re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", it["nome"].lower()).encode("ascii", "ignore").decode()).strip("-") or it["slug"]}
+    json_card = json.dumps(dados_card, ensure_ascii=False).replace("</", "<\\/")
     return f"""<section class="secao" id="unidades">
   <div class="secao__cab"><p class="etiqueta">Unidades disponíveis</p><h2>{len(us)} {'unidade' if len(us) == 1 else 'unidades'} <mark>à venda</mark></h2>
   <p class="secao__sub">{e(tab)}Valores e fluxo de cada unidade conforme a tabela da construtora. Clique em “Quero esta” para reservar ou tirar dúvidas.</p></div>
@@ -481,7 +493,22 @@ def secao_unidades(it):
     {mais}
   </div>
   <p class="nota">Disponibilidade muda a cada venda; confirme a unidade antes de fechar. Saldo indicado como financiamento bancário, salvo quando o pagamento é direto com a construtora.</p>
-</section>"""
+</section>
+<script type="application/json" id="dados-card">{json_card}</script>
+<dialog class="card-dlg" id="card-dlg" aria-label="Card da unidade">
+  <div class="card-dlg__in">
+    <button type="button" class="card-dlg__fechar" aria-label="Fechar">×</button>
+    <div class="card-dlg__previa"><p class="card-dlg__carregando">Montando o card…</p><img alt="Card da unidade com o fluxo de pagamento" hidden></div>
+    <div class="card-dlg__lado">
+      <p class="etiqueta">Card da unidade</p>
+      <h2 class="card-dlg__tit"></h2>
+      <p class="card-dlg__txt">Imagem no formato de story (1080 × 1920), com o fluxo de pagamento da unidade, para enviar ao cliente.</p>
+      <button type="button" class="botao botao--largo card-dlg__compartilhar" hidden>Compartilhar card</button>
+      <a class="botao botao--largo card-dlg__baixar" download>Baixar card (PNG)</a>
+      <a class="botao botao--largo botao--claro card-dlg__wa" target="_blank" rel="noopener">Falar com o Carlos sobre esta unidade</a>
+    </div>
+  </div>
+</dialog>"""
 
 
 def pagina_imovel(it):

@@ -66,11 +66,26 @@
   <div class="unid" data-total="2">
     <div class="unid__barra"><label class="unid__ordem">Ordenar<select><option value="valor">Menor valor</option><option value="entrada">Menor entrada</option><option value="andar">Andar mais alto</option></select></label></div>
     <p class="unid__cont" aria-live="polite"></p>
-    <div class="unid__rolagem"><table class="tabela tabela--unid"><thead><tr><th>Unidade</th><th>Andar</th><th>Tipologia</th><th>Área</th><th>Valor</th><th>Entrada</th><th><span class="sr">Ação</span></th></tr></thead><tbody><tr data-dm="3" data-valor="1010000" data-entrada="101000" data-andar="10"><td data-rot="Unidade"><span>102</span></td><td data-rot="Andar"><span>10º</span></td><td data-rot="Tipologia"><span>3 dorms (2 suítes)</span></td><td data-rot="Área"><span>126,00 m²</span></td><td data-rot="Valor"><span>R$ 1.010.000</span></td><td data-rot="Entrada"><span>R$ 101.000</span></td><td class="unid__acao"><a href="https://wa.me/5513996454791?text=Ol%C3%A1%2C%20Carlos%21%20Tenho%20interesse%20na%20unidade%20102%20do%20Liberty%2C%20de%20R%24%201.010.000." target="_blank" rel="noopener">Quero esta</a></td></tr><tr data-dm="3" data-valor="1016000" data-entrada="101600" data-andar="11"><td data-rot="Unidade"><span>112</span></td><td data-rot="Andar"><span>11º</span></td><td data-rot="Tipologia"><span>3 dorms (2 suítes)</span></td><td data-rot="Área"><span>126,00 m²</span></td><td data-rot="Valor"><span>R$ 1.016.000</span></td><td data-rot="Entrada"><span>R$ 101.600</span></td><td class="unid__acao"><a href="https://wa.me/5513996454791?text=Ol%C3%A1%2C%20Carlos%21%20Tenho%20interesse%20na%20unidade%20112%20do%20Liberty%2C%20de%20R%24%201.016.000." target="_blank" rel="noopener">Quero esta</a></td></tr></tbody></table></div>
+    <div class="unid__rolagem"><table class="tabela tabela--unid"><thead><tr><th>Unidade</th><th>Andar</th><th>Tipologia</th><th>Área</th><th>Valor</th><th>Entrada</th><th><span class="sr">Ação</span></th></tr></thead><tbody><tr data-dm="3" data-valor="1010000" data-entrada="101000" data-andar="10"><td data-rot="Unidade"><span>102</span></td><td data-rot="Andar"><span>10º</span></td><td data-rot="Tipologia"><span>3 dorms (2 suítes)</span></td><td data-rot="Área"><span>126,00 m²</span></td><td data-rot="Valor"><span>R$ 1.010.000</span></td><td data-rot="Entrada"><span>R$ 101.000</span></td><td class="unid__acao"><button type="button" class="unid__card" data-i="0" data-wa="https://wa.me/5513996454791?text=Ol%C3%A1%2C%20Carlos%21%20Tenho%20interesse%20na%20unidade%20102%20do%20Liberty%2C%20de%20R%24%201.010.000.">Quero esta</button></td></tr><tr data-dm="3" data-valor="1016000" data-entrada="101600" data-andar="11"><td data-rot="Unidade"><span>112</span></td><td data-rot="Andar"><span>11º</span></td><td data-rot="Tipologia"><span>3 dorms (2 suítes)</span></td><td data-rot="Área"><span>126,00 m²</span></td><td data-rot="Valor"><span>R$ 1.016.000</span></td><td data-rot="Entrada"><span>R$ 101.600</span></td><td class="unid__acao"><button type="button" class="unid__card" data-i="1" data-wa="https://wa.me/5513996454791?text=Ol%C3%A1%2C%20Carlos%21%20Tenho%20interesse%20na%20unidade%20112%20do%20Liberty%2C%20de%20R%24%201.016.000.">Quero esta</button></td></tr></tbody></table></div>
     
   </div>
   <p class="nota">Disponibilidade muda a cada venda; confirme a unidade antes de fechar. Saldo indicado como financiamento bancário, salvo quando o pagamento é direto com a construtora.</p>
 </section>
+<script type="application/json" id="dados-card">{"predio": {"bairro": "Aviação", "cidade": "Praia Grande", "entrega": "Entregue", "endereco": "Av. Jorge Hagge, 145 - Aviação - Praia Grande/SP", "nome": "Liberty", "lazer": [], "diferenciais": ["Empreendimento concluído em dezembro/2023", "Vista mar em todas as unidades", "Apenas 10% de entrada - últimas unidades"], "modalidade": "bancario", "tabelas": {"lancamentos": "promoção até 31/08/2026"}}, "fotos": [], "unidades": [{"unidade": "102", "dm": "3", "tipologia": "3 dorms (2 suítes)", "area": 126, "valor": 1010000, "entrada": 101000, "financ": 909000, "parcela": 10738.47, "renda": 35800, "fase": "pronto", "tabela": "promoção até 31/08/2026"}, {"unidade": "112", "dm": "3", "tipologia": "3 dorms (2 suítes)", "area": 126, "valor": 1016000, "entrada": 101600, "financ": 914400, "parcela": 10802.12, "renda": 36100, "fase": "pronto", "tabela": "promoção até 31/08/2026"}], "arquivo": "liberty"}</script>
+<dialog class="card-dlg" id="card-dlg" aria-label="Card da unidade">
+  <div class="card-dlg__in">
+    <button type="button" class="card-dlg__fechar" aria-label="Fechar">×</button>
+    <div class="card-dlg__previa"><p class="card-dlg__carregando">Montando o card…</p><img alt="Card da unidade com o fluxo de pagamento" hidden></div>
+    <div class="card-dlg__lado">
+      <p class="etiqueta">Card da unidade</p>
+      <h2 class="card-dlg__tit"></h2>
+      <p class="card-dlg__txt">Imagem no formato de story (1080 × 1920), com o fluxo de pagamento da unidade, para enviar ao cliente.</p>
+      <button type="button" class="botao botao--largo card-dlg__compartilhar" hidden>Compartilhar card</button>
+      <a class="botao botao--largo card-dlg__baixar" download>Baixar card (PNG)</a>
+      <a class="botao botao--largo botao--claro card-dlg__wa" target="_blank" rel="noopener">Falar com o Carlos sobre esta unidade</a>
+    </div>
+  </div>
+</dialog>
 <section class="secao" id="fluxo">
   <div class="secao__cab"><p class="etiqueta">Condições de pagamento</p><h2>Como o pagamento é <mark>dividido</mark></h2><p class="secao__sub">Da assinatura até depois da entrega das chaves.</p></div>
   <ol class="fluxo"></ol>
@@ -212,6 +227,7 @@
   </div>
   <p class="rodape__nota">Valores e condições conferidos em 05/12/2026, conforme tabelas publicadas. Sujeitos a alteração e à disponibilidade das unidades. Imagens ilustrativas: divulgação das construtoras.</p>
 </footer>
+<script src="../../assets/card.js"></script>
 <script src="../../assets/site.js"></script>
 </body>
 </html>

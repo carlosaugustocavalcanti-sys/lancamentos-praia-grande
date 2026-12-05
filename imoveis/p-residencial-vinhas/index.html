@@ -66,11 +66,26 @@
   <div class="unid" data-total="1">
     <div class="unid__barra"><label class="unid__ordem">Ordenar<select><option value="valor">Menor valor</option><option value="entrada">Menor entrada</option><option value="andar">Andar mais alto</option></select></label></div>
     <p class="unid__cont" aria-live="polite"></p>
-    <div class="unid__rolagem"><table class="tabela tabela--unid"><thead><tr><th>Unidade</th><th>Andar</th><th>Tipologia</th><th>Área</th><th>Valor</th><th>Entrada</th><th>Mensais</th><th><span class="sr">Ação</span></th></tr></thead><tbody><tr data-dm="3" data-valor="610000" data-entrada="183000" data-andar="12"><td data-rot="Unidade"><span>1203</span></td><td data-rot="Andar"><span>12º</span></td><td data-rot="Tipologia"><span>3 dormitórios</span></td><td data-rot="Área"><span>131,41 m²</span></td><td data-rot="Valor"><span>R$ 610.000</span></td><td data-rot="Entrada"><span>R$ 183.000</span></td><td data-rot="Mensais"><span>24 × R$ 17.792</span></td><td class="unid__acao"><a href="https://wa.me/5513996454791?text=Ol%C3%A1%2C%20Carlos%21%20Tenho%20interesse%20na%20unidade%201203%20do%20Residencial%20Vinhas%2C%20de%20R%24%20610.000." target="_blank" rel="noopener">Quero esta</a></td></tr></tbody></table></div>
+    <div class="unid__rolagem"><table class="tabela tabela--unid"><thead><tr><th>Unidade</th><th>Andar</th><th>Tipologia</th><th>Área</th><th>Valor</th><th>Entrada</th><th>Mensais</th><th><span class="sr">Ação</span></th></tr></thead><tbody><tr data-dm="3" data-valor="610000" data-entrada="183000" data-andar="12"><td data-rot="Unidade"><span>1203</span></td><td data-rot="Andar"><span>12º</span></td><td data-rot="Tipologia"><span>3 dormitórios</span></td><td data-rot="Área"><span>131,41 m²</span></td><td data-rot="Valor"><span>R$ 610.000</span></td><td data-rot="Entrada"><span>R$ 183.000</span></td><td data-rot="Mensais"><span>24 × R$ 17.792</span></td><td class="unid__acao"><button type="button" class="unid__card" data-i="0" data-wa="https://wa.me/5513996454791?text=Ol%C3%A1%2C%20Carlos%21%20Tenho%20interesse%20na%20unidade%201203%20do%20Residencial%20Vinhas%2C%20de%20R%24%20610.000.">Quero esta</button></td></tr></tbody></table></div>
     
   </div>
   <p class="nota">Disponibilidade muda a cada venda; confirme a unidade antes de fechar. Saldo indicado como financiamento bancário, salvo quando o pagamento é direto com a construtora.</p>
 </section>
+<script type="application/json" id="dados-card">{"predio": {"bairro": "Guilhermina", "cidade": "Praia Grande", "entrega": "Entregue", "endereco": "Av. Castelo Branco, 2514", "nome": "Residencial Vinhas", "lazer": [], "diferenciais": [], "modalidade": "direto", "tabelas": {"lancamentos": "Novembro 2026 (bloco no PDF do Edifício Nicolas)"}}, "fotos": [], "unidades": [{"unidade": "1203", "dm": "3", "tipologia": "3 dormitórios", "area": 131.41, "valor": 610000, "entrada": 183000, "fase": "pronto", "tabela": "Novembro 2026 (bloco no PDF do Edifício Nicolas)", "fluxo": {"entrada": 183000, "anualQtd": 0, "anualVal": 0, "parcQtd": 24, "parcVal": 17791.66}}], "arquivo": "residencial-vinhas"}</script>
+<dialog class="card-dlg" id="card-dlg" aria-label="Card da unidade">
+  <div class="card-dlg__in">
+    <button type="button" class="card-dlg__fechar" aria-label="Fechar">×</button>
+    <div class="card-dlg__previa"><p class="card-dlg__carregando">Montando o card…</p><img alt="Card da unidade com o fluxo de pagamento" hidden></div>
+    <div class="card-dlg__lado">
+      <p class="etiqueta">Card da unidade</p>
+      <h2 class="card-dlg__tit"></h2>
+      <p class="card-dlg__txt">Imagem no formato de story (1080 × 1920), com o fluxo de pagamento da unidade, para enviar ao cliente.</p>
+      <button type="button" class="botao botao--largo card-dlg__compartilhar" hidden>Compartilhar card</button>
+      <a class="botao botao--largo card-dlg__baixar" download>Baixar card (PNG)</a>
+      <a class="botao botao--largo botao--claro card-dlg__wa" target="_blank" rel="noopener">Falar com o Carlos sobre esta unidade</a>
+    </div>
+  </div>
+</dialog>
 <section class="secao" id="fluxo">
   <div class="secao__cab"><p class="etiqueta">Condições de pagamento</p><h2>Como o pagamento é <mark>dividido</mark></h2><p class="secao__sub">Da assinatura até depois da entrega das chaves.</p></div>
   <ol class="fluxo"><li class="etapa">
@@ -218,6 +233,7 @@
   </div>
   <p class="rodape__nota">Valores e condições conferidos em 05/12/2026, conforme tabelas publicadas. Sujeitos a alteração e à disponibilidade das unidades. Imagens ilustrativas: divulgação das construtoras.</p>
 </footer>
+<script src="../../assets/card.js"></script>
 <script src="../../assets/site.js"></script>
 </body>
 </html>

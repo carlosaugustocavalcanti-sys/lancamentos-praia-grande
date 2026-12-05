@@ -191,6 +191,50 @@
     desenhar();
   });
 
+  /* ---------- Card da unidade ("Quero esta") ---------- */
+  var dlg = document.getElementById("card-dlg");
+  var dadosCard = document.getElementById("dados-card");
+  if (dlg && dadosCard && window.cardDaUnidade) {
+    var dc = JSON.parse(dadosCard.textContent);
+    var previa = dlg.querySelector(".card-dlg__previa img");
+    var carregando = dlg.querySelector(".card-dlg__carregando");
+    var baixar = dlg.querySelector(".card-dlg__baixar");
+    var compartilhar = dlg.querySelector(".card-dlg__compartilhar");
+    var arquivoAtual = null, urlAtual = null;
+    dlg.querySelector(".card-dlg__fechar").addEventListener("click", function () { dlg.close(); });
+    dlg.addEventListener("click", function (ev) { if (ev.target === dlg) dlg.close(); });
+    dlg.addEventListener("close", function () { document.body.style.overflow = ""; });
+    compartilhar.addEventListener("click", function () {
+      if (arquivoAtual) navigator.share({ files: [arquivoAtual], title: dlg.querySelector(".card-dlg__tit").textContent }).catch(function () {});
+    });
+    document.querySelectorAll(".unid__card").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var u = dc.unidades[Number(b.dataset.i)] || {};
+        var nomeU = u.unidade ? "Unidade " + u.unidade : "Unidade";
+        dlg.querySelector(".card-dlg__tit").textContent = nomeU + " · " + (dc.predio.nome || "");
+        dlg.querySelector(".card-dlg__wa").href = b.dataset.wa;
+        previa.hidden = true; carregando.hidden = false; carregando.textContent = "Montando o card…";
+        baixar.removeAttribute("href"); compartilhar.hidden = true; arquivoAtual = null;
+        if (urlAtual) { URL.revokeObjectURL(urlAtual); urlAtual = null; }
+        document.body.style.overflow = "hidden";
+        dlg.showModal();
+        window.cardDaUnidade(dc.predio, u, dc.fotos).then(function (tela) {
+          tela.toBlob(function (blob) {
+            if (!blob) { carregando.textContent = "Não consegui montar o card. Tente de novo."; return; }
+            var nomeArq = "card-" + dc.arquivo + (u.unidade ? "-unidade-" + String(u.unidade).replace(/[^0-9a-z]+/gi, "-") : "") + ".png";
+            urlAtual = URL.createObjectURL(blob);
+            previa.src = urlAtual; previa.hidden = false; carregando.hidden = true;
+            baixar.href = urlAtual; baixar.download = nomeArq;
+            try {
+              arquivoAtual = new File([blob], nomeArq, { type: "image/png" });
+              compartilhar.hidden = !(navigator.canShare && navigator.canShare({ files: [arquivoAtual] }));
+            } catch (e) { compartilhar.hidden = true; }
+          }, "image/png");
+        });
+      });
+    });
+  }
+
   /* ---------- Simulador do imóvel ---------- */
   var sim = document.querySelector(".sim");
   if (sim) {

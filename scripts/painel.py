@@ -120,6 +120,16 @@ def unidades_publicas(p, rotulo_predio=None):
             r["vista"] = "Vista mar"
         if rotulo_predio:
             r["predio"] = rotulo_predio
+        # dados crus para o card da unidade (mesmas regras do card do painel)
+        c = {k: u[k] for k in ("unidade", "dm", "dorm", "suites", "tipologia", "det", "area", "vagas", "valor", "entrada",
+                               "chaves", "financ", "parcela", "renda", "valorDireto", "vista", "vistaMar", "fase",
+                               "entregaUnidade", "tabela", "posicao") if u.get(k) not in (None, "", [])}
+        if f:
+            c["fluxo"] = {k: v for k, v in f.items() if k in ("entrada", "entradaQtd", "entradaPrazos", "chaves", "anualQtd",
+                                                              "anualVal", "periodo", "parcQtd", "parcVal", "unica", "financiamento")}
+        if "frente-mar" in (u.get("origens") or []):
+            c["frenteMarOrigem"] = True
+        r["card"] = c
         if f.get("entrada"):
             r["entrada"] = round(f["entrada"])
             if (f.get("entradaQtd") or 0) > 1:
@@ -142,6 +152,18 @@ def unidades_publicas(p, rotulo_predio=None):
             r["entrada"] = round(u["entrada"])
         saida.append(r)
     return sorted(saida, key=lambda r: (r["valor"]))
+
+
+def card_predio(p):
+    """Dados do prédio que o card usa: local, entrega, lazer e diferenciais (sem nada interno)."""
+    lanc = p.get("lanc") or {}
+    lazer = [re.sub(r"\s*\(.*?\)\s*", " ", x).strip() for x in ((lanc.get("book") or {}).get("lazer") or p.get("lazer") or [])][:8]
+    difs = [d for d in (lanc.get("diferenciais") or p.get("diferenciais") or [])
+            if not INTERNO.search(d) and not re.match(r"^pronto para morar$", d, re.I)][:3]
+    tabs = {t.get("origem"): t.get("atualizadoEm") for t in p.get("tabelas", []) if t.get("atualizadoEm")}
+    return {"bairro": BAIRROS.get(p["bairro"], p["bairro"]), "cidade": p.get("cidade") or "Praia Grande",
+            "entrega": p.get("entrega") or "", "endereco": p.get("endereco") or "", "nome": p["nome"],
+            "lazer": lazer, "diferenciais": difs, "modalidade": lanc.get("modalidade") or "", "tabelas": tabs}
 
 
 def montar(p, fotos_painel):
@@ -283,7 +305,7 @@ def montar(p, fotos_painel):
         "endereco": p.get("endereco"), "cep": None, "geo": None, "preco_total": round(valor),
         "entrega_iso": ent_iso, "tipologias": tip, "fluxo": etapas, "fluxo_notas": notas,
         "financiamento_direto": direto and tem_fluxo, "diferenciais": difs, "entorno": [], "faq": faq,
-        "unidades": unidades_publicas(p), "unidades_tabela": atual,
+        "unidades": unidades_publicas(p), "unidades_tabela": atual, "card_predio": card_predio(p),
         "fotos_origem": fotos, "ordem": 500 + {"lancamento": 0, "obra": 100}.get(p["fase"], 200) + (lanc.get("ordem") or 99), "distancia_mar": None,
     }
 
@@ -325,7 +347,7 @@ def main():
                 return x["slug"]
         return None
 
-    itens, casados, unid_murray, tab_murray = [], [], {}, {}
+    itens, casados, unid_murray, tab_murray, card_murray = [], [], {}, {}, {}
     for p in estoque:
         if not any(u.get("mercado") == "construtora" for u in p.get("unidades", [])):
             continue
@@ -334,6 +356,7 @@ def main():
             casados.append(p["nome"])
             torre = re.search(r"torre\s+\w+", p["nome"], re.I)
             unid_murray.setdefault(slug_m, []).extend(unidades_publicas(p, torre.group(0).title() if torre else None))
+            card_murray.setdefault(slug_m, card_predio(p))
             for t in p.get("tabelas", []):
                 if t.get("atualizadoEm") and t.get("origem") in ("lancamentos", "lanc-drive"):
                     tab_murray[slug_m] = t["atualizadoEm"]
@@ -367,7 +390,7 @@ def main():
         json.dump({"conferido_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                    "ja_na_murray": sorted(casados),
                    "unidades_murray": {k: sorted(v, key=lambda r: r["valor"]) for k, v in unid_murray.items()},
-                   "tabela_murray": tab_murray, "lancamentos": itens}, f, ensure_ascii=False, indent=1)
+                   "tabela_murray": tab_murray, "card_murray": card_murray, "lancamentos": itens}, f, ensure_ascii=False, indent=1)
     print(f"painel: {len(itens)} prédios novos no site, {len(casados)} já estavam pela Murray, "
           f"{sum(len(i['fotos']) for i in itens)} fotos")
 

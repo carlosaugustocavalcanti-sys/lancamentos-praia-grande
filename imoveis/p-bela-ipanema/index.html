@@ -66,11 +66,26 @@
   <div class="unid" data-total="2">
     <div class="unid__barra"><div class="unid__chips" role="group" aria-label="Filtrar por dormitórios"><button type="button" class="chip ativo" data-dm="">Todas</button><button type="button" class="chip" data-dm="1">1 dorm. <span>1</span></button><button type="button" class="chip" data-dm="2">2 dorms. <span>1</span></button></div><label class="unid__ordem">Ordenar<select><option value="valor">Menor valor</option><option value="entrada">Menor entrada</option><option value="andar">Andar mais alto</option></select></label></div>
     <p class="unid__cont" aria-live="polite"></p>
-    <div class="unid__rolagem"><table class="tabela tabela--unid"><thead><tr><th>Unidade</th><th>Andar</th><th>Tipologia</th><th>Área</th><th>Valor</th><th>Entrada</th><th><span class="sr">Ação</span></th></tr></thead><tbody><tr data-dm="1" data-valor="555475" data-entrada="33328" data-andar="1"><td data-rot="Unidade"><span>12</span></td><td data-rot="Andar"><span>1º</span></td><td data-rot="Tipologia"><span>1 suíte</span></td><td data-rot="Área"><span>48,53 m²</span></td><td data-rot="Valor"><span>R$ 555.475</span></td><td data-rot="Entrada"><span>R$ 33.328</span></td><td class="unid__acao"><a href="https://wa.me/5513996454791?text=Ol%C3%A1%2C%20Carlos%21%20Tenho%20interesse%20na%20unidade%2012%20do%20Bela%20Ipanema%2C%20de%20R%24%20555.475." target="_blank" rel="noopener">Quero esta</a></td></tr><tr data-dm="2" data-valor="931430" data-entrada="65200" data-andar="1"><td data-rot="Unidade"><span>11</span></td><td data-rot="Andar"><span>1º</span></td><td data-rot="Tipologia"><span>2 suítes</span></td><td data-rot="Área"><span>77,53 m²</span></td><td data-rot="Valor"><span>R$ 931.430</span></td><td data-rot="Entrada"><span>R$ 65.200</span></td><td class="unid__acao"><a href="https://wa.me/5513996454791?text=Ol%C3%A1%2C%20Carlos%21%20Tenho%20interesse%20na%20unidade%2011%20do%20Bela%20Ipanema%2C%20de%20R%24%20931.430." target="_blank" rel="noopener">Quero esta</a></td></tr></tbody></table></div>
+    <div class="unid__rolagem"><table class="tabela tabela--unid"><thead><tr><th>Unidade</th><th>Andar</th><th>Tipologia</th><th>Área</th><th>Valor</th><th>Entrada</th><th><span class="sr">Ação</span></th></tr></thead><tbody><tr data-dm="1" data-valor="555475" data-entrada="33328" data-andar="1"><td data-rot="Unidade"><span>12</span></td><td data-rot="Andar"><span>1º</span></td><td data-rot="Tipologia"><span>1 suíte</span></td><td data-rot="Área"><span>48,53 m²</span></td><td data-rot="Valor"><span>R$ 555.475</span></td><td data-rot="Entrada"><span>R$ 33.328</span></td><td class="unid__acao"><button type="button" class="unid__card" data-i="0" data-wa="https://wa.me/5513996454791?text=Ol%C3%A1%2C%20Carlos%21%20Tenho%20interesse%20na%20unidade%2012%20do%20Bela%20Ipanema%2C%20de%20R%24%20555.475.">Quero esta</button></td></tr><tr data-dm="2" data-valor="931430" data-entrada="65200" data-andar="1"><td data-rot="Unidade"><span>11</span></td><td data-rot="Andar"><span>1º</span></td><td data-rot="Tipologia"><span>2 suítes</span></td><td data-rot="Área"><span>77,53 m²</span></td><td data-rot="Valor"><span>R$ 931.430</span></td><td data-rot="Entrada"><span>R$ 65.200</span></td><td class="unid__acao"><button type="button" class="unid__card" data-i="1" data-wa="https://wa.me/5513996454791?text=Ol%C3%A1%2C%20Carlos%21%20Tenho%20interesse%20na%20unidade%2011%20do%20Bela%20Ipanema%2C%20de%20R%24%20931.430.">Quero esta</button></td></tr></tbody></table></div>
     
   </div>
   <p class="nota">Disponibilidade muda a cada venda; confirme a unidade antes de fechar. Saldo indicado como financiamento bancário, salvo quando o pagamento é direto com a construtora.</p>
 </section>
+<script type="application/json" id="dados-card">{"predio": {"bairro": "Guilhermina", "cidade": "Praia Grande", "entrega": "Nov/2026", "endereco": "Rua Ipanema, 187 - Guilhermina - Praia Grande/SP", "nome": "Bela Ipanema", "lazer": [], "diferenciais": ["Áreas comuns entregues mobiliadas pela construtora", "Unidades com porcelanato (pisos e revestimentos)", "Forro de gesso decorativo e infra para ar-condicionado"], "modalidade": "direto", "tabelas": {"lancamentos": "27/11/2026"}}, "fotos": [], "unidades": [{"unidade": "12", "dm": "1", "tipologia": "1 suíte", "area": 48.53, "valor": 555475, "entrada": 33328.5, "financ": 522146.5, "fase": "lancamento", "tabela": "27/11/2026"}, {"unidade": "11", "dm": "2", "tipologia": "2 suítes", "area": 77.53, "valor": 931430, "entrada": 65200.1, "financ": 866229.9, "fase": "lancamento", "tabela": "27/11/2026"}], "arquivo": "bela-ipanema"}</script>
+<dialog class="card-dlg" id="card-dlg" aria-label="Card da unidade">
+  <div class="card-dlg__in">
+    <button type="button" class="card-dlg__fechar" aria-label="Fechar">×</button>
+    <div class="card-dlg__previa"><p class="card-dlg__carregando">Montando o card…</p><img alt="Card da unidade com o fluxo de pagamento" hidden></div>
+    <div class="card-dlg__lado">
+      <p class="etiqueta">Card da unidade</p>
+      <h2 class="card-dlg__tit"></h2>
+      <p class="card-dlg__txt">Imagem no formato de story (1080 × 1920), com o fluxo de pagamento da unidade, para enviar ao cliente.</p>
+      <button type="button" class="botao botao--largo card-dlg__compartilhar" hidden>Compartilhar card</button>
+      <a class="botao botao--largo card-dlg__baixar" download>Baixar card (PNG)</a>
+      <a class="botao botao--largo botao--claro card-dlg__wa" target="_blank" rel="noopener">Falar com o Carlos sobre esta unidade</a>
+    </div>
+  </div>
+</dialog>
 <section class="secao" id="fluxo">
   <div class="secao__cab"><p class="etiqueta">Condições de pagamento</p><h2>Como o pagamento é <mark>dividido</mark></h2><p class="secao__sub">Da assinatura até depois da entrega das chaves.</p></div>
   <ol class="fluxo"></ol>
@@ -212,6 +227,7 @@
   </div>
   <p class="rodape__nota">Valores e condições conferidos em 05/12/2026, conforme tabelas publicadas. Sujeitos a alteração e à disponibilidade das unidades. Imagens ilustrativas: divulgação das construtoras.</p>
 </footer>
+<script src="../../assets/card.js"></script>
 <script src="../../assets/site.js"></script>
 </body>
 </html>
