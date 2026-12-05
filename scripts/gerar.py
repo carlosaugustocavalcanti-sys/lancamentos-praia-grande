@@ -95,6 +95,29 @@ def reais(v):
 
 ITENS = sorted(juntar_construtoras(DADOS["lancamentos"] + EXTRA), key=lambda x: (x.get("ordem", 999), x["nome"]))
 
+
+def pagamento(it):
+    """Modalidades que o prédio aceita: {"direto", "banco"} (um, outro ou os dois)."""
+    mod = str((it.get("card_predio") or {}).get("modalidade") or "").lower()
+    notas = " ".join(it.get("fluxo_notas") or []).lower()
+    vt, vv = it.get("valores_texto") or {}, it.get("valores") or {}
+    m = set()
+    if it.get("financiamento_direto") or "direto" in mod or "ambos" in mod:
+        m.add("direto")
+    if "banc" in mod or "ambos" in mod or "Saldo bancário" in vt or "banc" in notas or vv.get("Renda familiar necessária"):
+        m.add("banco")
+    if not m:
+        # sem modalidade escrita: se as parcelas pagam quase todo o preço, o saldo é direto com a construtora
+        mens, anu = vv.get("Mensais") or {}, vv.get("Anuais") or {}
+        pago = (vv.get("Entrada") or 0) + (vv.get("Chaves") or 0) + mens.get("qtd", 0) * mens.get("valor", 0) + anu.get("qtd", 0) * anu.get("valor", 0)
+        if it.get("preco_total") and pago >= 0.85 * it["preco_total"]:
+            m.add("direto")
+    return m
+
+
+for _it in ITENS:
+    _it["pagamento"] = pagamento(_it)
+
 # books e fotos da pasta de lançamentos do OneDrive (scripts/onedrive.py)
 for _it in ITENS:
     _o = _OD.get("predios", {}).get(_it["slug"])
@@ -246,14 +269,24 @@ def rodape(prefixo):
 """
 
 
+def selo_pagamento(it):
+    m = it.get("pagamento") or set()
+    if m == {"direto", "banco"}:
+        return '<span class="selo selo--amarelo">Direto ou bancário</span>'
+    if "direto" in m:
+        return '<span class="selo selo--amarelo">Financiamento direto</span>'
+    if "banco" in m:
+        return '<span class="selo selo--claro">Financiamento bancário</span>'
+    return ""
+
+
 def cartao(it, prefixo):
     ent = it["valores"].get("Entrada")
     m = mensal(it)
     chave, ent_curta, _ = entrega(it)
     foto = it["fotos"][0] if it["fotos"] else None
     selos = '<span class="selo">Em obras</span>' if it["fase"] == "Em obras" else f'<span class="selo">{e(it["fase"])}</span>'
-    if it["financiamento_direto"]:
-        selos += '<span class="selo selo--amarelo">Financiamento direto</span>'
+    selos += selo_pagamento(it)
     specs = [it["ficha"].get("Dormitórios", "").replace("dormitórios", "dorms.").replace("dormitório", "dorm.")]
     if it["ficha"].get("Área privativa") and it["ficha"]["Área privativa"] != "Sob consulta":
         specs.append(it["ficha"]["Área privativa"])
@@ -262,14 +295,13 @@ def cartao(it, prefixo):
     attrs = {
         "bairro": it["bairro"], "dorms": ",".join(map(str, dorms(it))), "entrada": ent or it.get("preco_total") or 0,
         "mensal": m["valor"] if m else 0, "entrega": chave, "mar": distancia(it), "area": area_max(it),
-        "direto": "1" if it["financiamento_direto"] else "0", "ordem": it.get("ordem", 999),
+        "pagamento": " ".join(sorted(it["pagamento"])), "ordem": it.get("ordem", 999),
         "renda": it["valores"].get("Renda familiar necessária") or 0, "nome": re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", it["nome"].lower()).encode("ascii", "ignore").decode()) + " " + norm(it["nome"]), "fase": it["fase"],
     }
     data = " ".join(f'data-{k}="{e(v)}"' for k, v in attrs.items())
     img = (f'<img src="{prefixo}{e(foto)}" alt="Fachada do {e(it["nome"])}" loading="lazy" width="800" height="600">'
            if foto else f'<div class="cartao__vazio"><span>{e(nome_curto(it))}</span></div>')
-    selo = ('<span class="selo selo--amarelo">Financiamento direto</span>' if it["financiamento_direto"]
-            else f'<span class="selo selo--escuro">{e(it["fase"])}</span>')
+    selo = f'<span class="selo selo--escuro">{e(it["fase"])}</span>' + selo_pagamento(it)
     mens = f'<p class="cartao__mensal">+ {m["qtd"]} mensais de {reais(m["valor"])}</p>' if m else ""
     vt = it["valores_texto"]
     linhas = []
@@ -302,6 +334,8 @@ def cartao(it, prefixo):
 
 def pagina_inicial():
     n = len(ITENS)
+    n_direto = sum(1 for x in ITENS if "direto" in x["pagamento"])
+    n_banco = sum(1 for x in ITENS if "banco" in x["pagamento"])
     frente = sum(1 for it in ITENS if distancia(it) == 0)
     op_bairro = "".join(f'<option value="{e(b)}">{e(b)}</option>' for b in sorted(BAIRROS))
     op_ano = "".join(f'<option value="{a}-12">{a}</option>' for a in ANOS)
@@ -353,13 +387,19 @@ def pagina_inicial():
     <h2>Escolha seu <mark>empreendimento</mark></h2>
   </div>
   <div class="filtros" id="filtros">
+    <fieldset class="filtros__pagamento">
+      <legend>Forma de pagamento</legend>
+      <label class="pag"><input type="radio" name="pagamento" value="" checked><span>Todos <small>{n}</small></span></label>
+      <label class="pag"><input type="radio" name="pagamento" value="direto"><span>Financiamento direto <small>{n_direto}</small></span></label>
+      <label class="pag"><input type="radio" name="pagamento" value="banco"><span>Financiamento bancário <small>{n_banco}</small></span></label>
+      <p class="filtros__ajuda">Direto: você paga as parcelas à construtora, sem banco. Bancário: entrada e parcelas na obra, e o saldo financiado pelo banco depois das chaves.</p>
+    </fieldset>
     <label class="filtros__nome">Nome do empreendimento<input type="search" name="nome" placeholder="Digite o nome, ex.: Vertis" autocomplete="off"></label>
     <label>Bairro<select name="bairro"><option value="">Todos</option>{op_bairro}</select></label>
     <label>Dormitórios<select name="dorms"><option value="">Qualquer</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
     <label>Entrada até<select name="entrada"><option value="">Qualquer</option><option value="35000">R$ 35 mil</option><option value="50000">R$ 50 mil</option><option value="75000">R$ 75 mil</option><option value="100000">R$ 100 mil</option><option value="150000">R$ 150 mil</option></select></label>
     <label>Entrega até<select name="entrega"><option value="">Qualquer</option>{op_ano}</select></label>
     <label>Fase<select name="fase"><option value="">Todas</option>{op_fase}</select></label>
-    <label>Pagamento<select name="direto"><option value="">Todos</option><option value="1">Financiamento direto</option><option value="0">Saldo pelo banco</option></select></label>
     <label>Ordenar<select name="ordem"><option value="ordem">Destaques</option><option value="entrada">Menor entrada</option><option value="entrega">Entrega mais próxima</option><option value="mar">Mais perto do mar</option><option value="area">Maior área</option></select></label>
     <button type="button" class="limpar" id="limpar">Limpar filtros</button>
   </div>
@@ -406,10 +446,10 @@ def pagina_inicial():
       <label class="opcao"><input type="radio" name="prioridade" value="entrega">Entrega rápida</label>
       <label class="opcao"><input type="radio" name="prioridade" value="area">Mais espaço</label>
     </fieldset>
-    <fieldset><legend>Saldo</legend>
-      <label class="opcao"><input type="radio" name="direto" value="" checked>Tanto faz</label>
-      <label class="opcao"><input type="radio" name="direto" value="1">Direto com a construtora</label>
-      <label class="opcao"><input type="radio" name="direto" value="0">Banco</label>
+    <fieldset><legend>Financiamento</legend>
+      <label class="opcao"><input type="radio" name="pagamento" value="" checked>Tanto faz</label>
+      <label class="opcao"><input type="radio" name="pagamento" value="direto">Direto com a construtora</label>
+      <label class="opcao"><input type="radio" name="pagamento" value="banco">Bancário</label>
     </fieldset>
     <button class="botao" type="submit">Mostrar os indicados</button>
   </form>
@@ -638,7 +678,7 @@ def pagina_imovel(it):
     {galeria}
   </div>
   <aside class="imovel__dir">
-    <div class="selos-linha"><span class="selo selo--escuro">{e(it['fase'])}</span>{'<span class="selo selo--amarelo">Financiamento direto</span>' if it['financiamento_direto'] else ''}</div>
+    <div class="selos-linha"><span class="selo selo--escuro">{e(it['fase'])}</span>{selo_pagamento(it)}</div>
     <p class="imovel__local">{e(local_txt(it))}</p>
     <h1>{e(nome)}</h1>
     <p class="imovel__end">{e(it.get('endereco') or '')}{' · ' if it.get('endereco') else ''}{e(it['local'])}</p>

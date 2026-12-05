@@ -36,6 +36,7 @@ mark { background: var(--amarelo); color: var(--preto); padding: 0 0.12em; box-d
 .selo { display: inline-block; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; padding: 5px 8px; border-radius: var(--raio-et); background: var(--branco); color: var(--preto); }
 .selo--amarelo { background: var(--amarelo); }
 .selo--escuro { background: var(--preto); color: var(--branco); }
+.selo--claro { background: var(--claro); }
 .botao { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--amarelo); color: var(--preto); font: inherit; font-weight: 800; text-decoration: none; border: 0; border-radius: 12px; padding: 16px 24px; cursor: pointer; transition: transform .15s ease, background .15s ease; }
 .botao:hover { transform: translateY(-1px); background: #ffc21a; }
 .botao--pequeno { padding: 10px 16px; font-size: 15px; }
@@ -81,7 +82,7 @@ select:focus, input:focus { border-color: var(--preto); outline: none; }
 .duas { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 72px); }
 
 /* Filtros */
-.filtros { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)) auto; gap: 12px; align-items: end; padding: 16px; background: var(--gelo); border-radius: var(--raio); }
+.filtros { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)) auto; gap: 12px; align-items: end; padding: 16px; background: var(--gelo); border-radius: var(--raio); }
 .filtros select { background: var(--branco); }
 .limpar { font: inherit; font-weight: 800; background: none; border: 0; text-decoration: underline; cursor: pointer; padding: 12px 4px; }
 .contagem { font-weight: 800; margin: 24px 0 16px; }
@@ -96,7 +97,8 @@ select:focus, input:focus { border-color: var(--preto); outline: none; }
 .cartao__foto { position: relative; aspect-ratio: 2 / 1.05; background: var(--claro); overflow: hidden; }
 .cartao__foto img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
 .cartao__selos { position: absolute; top: 0; left: 0; display: flex; }
-.cartao__selos .selo { border-radius: 0 0 var(--raio-et) 0; }
+.cartao__selos .selo { border-radius: 0; }
+.cartao__selos .selo:last-child { border-radius: 0 0 var(--raio-et) 0; }
 .cartao__corpo { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
 .cartao__local { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: var(--cinza); margin: 0 0 4px; }
 .cartao__nome { font-size: 24px; text-transform: none; letter-spacing: -0.025em; font-weight: 800; }
@@ -337,4 +339,22 @@ legend { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-sp
   .card-dlg__txt { display: none; }
   .card-dlg__tit { font-size: 22px; padding-right: 36px; }
   .card-dlg__previa { max-width: 300px; width: 100%; margin: 0 auto; }
+}
+
+/* Filtro de forma de pagamento: escolha principal, em botões */
+.filtros__pagamento { grid-column: 1 / -1; border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.filtros__pagamento legend { float: left; margin-right: 6px; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; color: var(--cinza); padding: 0; }
+.pag { position: relative; cursor: pointer; display: inline-flex; flex-direction: row; gap: 0; text-transform: none; letter-spacing: 0; font-size: 15px; }
+.pag input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.pag span { display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px; border-radius: var(--raio-et); background: var(--branco); border: 2px solid var(--claro); font-weight: 800; font-size: 15px; color: var(--preto); transition: background .15s, border-color .15s; }
+.pag span small { font-size: 12px; font-weight: 800; color: var(--cinza); }
+.pag:hover span { border-color: var(--preto); }
+.pag input:checked + span { background: var(--preto); border-color: var(--preto); color: var(--branco); }
+.pag input:checked + span small { color: var(--amarelo); }
+.pag input:focus-visible + span { outline: 3px solid var(--amarelo); outline-offset: 2px; }
+.filtros__ajuda { flex-basis: 100%; margin: 2px 0 0; font-size: 13px; color: var(--cinza); }
+@media (max-width: 560px) {
+  .filtros__pagamento legend { flex-basis: 100%; margin: 0 0 2px; }
+  .pag { flex: 1 1 auto; }
+  .pag span { width: 100%; justify-content: center; padding: 11px 10px; font-size: 14px; }
 }

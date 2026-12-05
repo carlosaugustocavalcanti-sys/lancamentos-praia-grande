@@ -22,17 +22,20 @@
     var contagem = document.getElementById("contagem");
     var vazio = document.getElementById("vazio");
     var sel = function (n) { return filtros.querySelector('[name="' + n + '"]'); };
+    var pag = function () { var r = filtros.querySelector('[name="pagamento"]:checked'); return r ? r.value : ""; };
+    var marcarPag = function (v) { filtros.querySelectorAll('[name="pagamento"]').forEach(function (r) { r.checked = r.value === v; }); };
+    var temPag = function (c, v) { return !v || (" " + c.dataset.pagamento + " ").indexOf(" " + v + " ") >= 0; };
 
     var aplicar = function () {
       var b = sel("bairro").value, d = sel("dorms").value, en = Number(sel("entrada").value || 0),
-          eg = sel("entrega").value, dir = sel("direto").value, ord = sel("ordem").value, fa = sel("fase").value, nm = normalizar(sel("nome").value);
+          eg = sel("entrega").value, dir = pag(), ord = sel("ordem").value, fa = sel("fase").value, nm = normalizar(sel("nome").value);
       var visiveis = 0;
       cartoes.forEach(function (c) {
         var ok = (!b || c.dataset.bairro === b) &&
           (!d || c.dataset.dorms.split(",").indexOf(d) >= 0) &&
           (!en || Number(c.dataset.entrada) <= en) &&
           (!eg || c.dataset.entrega <= eg) &&
-          (!dir || c.dataset.direto === dir) &&
+          temPag(c, dir) &&
           (!fa || c.dataset.fase === fa) &&
           (!nm || c.dataset.nome.indexOf(nm) >= 0);
         c.hidden = !ok;
@@ -52,14 +55,15 @@
       contagem.textContent = visiveis + (visiveis === 1 ? " empreendimento" : " empreendimentos");
       vazio.hidden = visiveis > 0;
       var q = new URLSearchParams();
-      ["nome", "bairro", "dorms", "entrada", "entrega", "direto", "fase"].forEach(function (n) { if (sel(n).value) q.set(n, sel(n).value); });
+      ["nome", "bairro", "dorms", "entrada", "entrega", "fase"].forEach(function (n) { if (sel(n).value) q.set(n, sel(n).value); });
+      if (dir) q.set("pagamento", dir);
       if (ord !== "ordem") q.set("ordem", ord);
       history.replaceState(null, "", (q.toString() ? "?" + q : location.pathname) + location.hash);
     };
     filtros.addEventListener("change", aplicar);
     sel("nome").addEventListener("input", aplicar);
 
-    var limpar = function () { filtros.querySelectorAll("select").forEach(function (s) { s.selectedIndex = 0; }); sel("nome").value = ""; aplicar(); };
+    var limpar = function () { filtros.querySelectorAll("select").forEach(function (s) { s.selectedIndex = 0; }); sel("nome").value = ""; marcarPag(""); aplicar(); };
     document.getElementById("limpar").addEventListener("click", limpar);
     document.getElementById("limpar2").addEventListener("click", limpar);
 
@@ -80,9 +84,12 @@
     // Filtros vindos do endereço (?bairro=Aviação)
     var params = new URLSearchParams(location.search);
     var veio = false;
-    ["nome", "bairro", "dorms", "entrada", "entrega", "direto", "fase", "ordem"].forEach(function (n) {
+    ["nome", "bairro", "dorms", "entrada", "entrega", "fase", "ordem"].forEach(function (n) {
       if (params.get(n)) { sel(n).value = params.get(n); veio = true; }
     });
+    // links antigos usavam ?direto=1 (direto) e ?direto=0 (banco)
+    var pv = params.get("pagamento") || { "1": "direto", "0": "banco" }[params.get("direto")];
+    if (pv === "direto" || pv === "banco") { marcarPag(pv); veio = true; }
     if (veio) aplicar();
 
     /* ---------- Imóvel ideal ---------- */
@@ -92,13 +99,13 @@
       ev.preventDefault();
       var f = new FormData(fi);
       var en = num(f.get("entrada")), me = num(f.get("mensal")), re = num(f.get("renda"));
-      var d = f.get("dorms"), pr = f.get("prioridade"), dir = f.get("direto");
+      var d = f.get("dorms"), pr = f.get("prioridade"), dir = f.get("pagamento");
       var lista = cartoes.filter(function (c) {
         return (!en || Number(c.dataset.entrada) <= en) &&
           (!me || !Number(c.dataset.mensal) || Number(c.dataset.mensal) <= me) &&
           (!re || !Number(c.dataset.renda) || Number(c.dataset.renda) <= re) &&
           (!d || c.dataset.dorms.split(",").indexOf(d) >= 0) &&
-          (!dir || c.dataset.direto === dir);
+          temPag(c, dir);
       });
       var k = { mar: function (c) { return Number(c.dataset.mar); }, entrada: function (c) { return Number(c.dataset.entrada); },
         entrega: function (c) { return c.dataset.entrega; }, area: function (c) { return -Number(c.dataset.area); } }[pr];
