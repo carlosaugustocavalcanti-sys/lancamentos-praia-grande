@@ -16,6 +16,9 @@ DADOS = json.load(open(os.path.join(RAIZ, "dados", "lancamentos.json"), encoding
 _painel = os.path.join(RAIZ, "dados", "painel.json")
 _PJ = json.load(open(_painel, encoding="utf-8")) if os.path.exists(_painel) else {}
 EXTRA = _PJ.get("lancamentos", [])
+_od = os.path.join(RAIZ, "dados", "onedrive.json")
+_OD = json.load(open(_od, encoding="utf-8")) if os.path.exists(_od) else {}
+EXTRA = EXTRA + _OD.get("lancamentos", [])
 for _it in DADOS["lancamentos"]:
     _it["unidades"] = _PJ.get("unidades_murray", {}).get(_it["slug"], [])
     _it["unidades_tabela"] = _PJ.get("tabela_murray", {}).get(_it["slug"])
@@ -91,6 +94,16 @@ def reais(v):
 
 
 ITENS = sorted(juntar_construtoras(DADOS["lancamentos"] + EXTRA), key=lambda x: (x.get("ordem", 999), x["nome"]))
+
+# books e fotos da pasta de lançamentos do OneDrive (scripts/onedrive.py)
+for _it in ITENS:
+    _o = _OD.get("predios", {}).get(_it["slug"])
+    if not _o:
+        continue
+    _it["fotos"] = list(_it.get("fotos") or []) + [f for f in _o.get("fotos", []) if f not in (_it.get("fotos") or [])]
+    if _o.get("book") and os.path.exists(os.path.join(RAIZ, _o["book"])):
+        _it["book"] = _o["book"]
+        _it["book_mb"] = max(1, round(os.path.getsize(os.path.join(RAIZ, _o["book"])) / 1e6))
 
 
 def nome_curto(it):
@@ -485,7 +498,7 @@ def secao_unidades(it):
     json_card = json.dumps(dados_card, ensure_ascii=False).replace("</", "<\\/")
     return f"""<section class="secao" id="unidades">
   <div class="secao__cab"><p class="etiqueta">Unidades disponíveis</p><h2>{len(us)} {'unidade' if len(us) == 1 else 'unidades'} <mark>à venda</mark></h2>
-  <p class="secao__sub">{e(tab)}Valores e fluxo de cada unidade conforme a tabela da construtora. Clique em “Quero esta” para reservar ou tirar dúvidas.</p></div>
+  <p class="secao__sub">{e(tab)}Valores e fluxo de cada unidade conforme a tabela da construtora. Clique em “Quero esta” para montar o card da unidade com o fluxo de pagamento.</p></div>
   <div class="unid" data-total="{len(us)}">
     <div class="unid__barra">{chips}<label class="unid__ordem">Ordenar<select><option value="valor">Menor valor</option><option value="entrada">Menor entrada</option><option value="andar">Andar mais alto</option></select></label></div>
     <p class="unid__cont" aria-live="polite"></p>
@@ -605,6 +618,15 @@ def pagina_imovel(it):
 
     atual = f"Valores atualizados em {it['valores_atualizados_em']}" if it.get("valores_atualizados_em") else f"Conferido em {CONFERIDO}"
     unidades_html = secao_unidades(it)
+    if it.get("book"):
+        plantas_html = (f'<p class="nota">As plantas de cada final estão no book do prédio.</p>'
+                        f'<a class="botao" href="{p}{e(it["book"])}" target="_blank" rel="noopener">Ver as plantas no book</a>')
+    else:
+        msg_pl = wa(f"Olá, Carlos! Quero as plantas do {nome}.")
+        plantas_html = (f'<p class="nota">As plantas de cada unidade são enviadas junto com a tabela.</p>'
+                        f'<a class="botao" href="{e(msg_pl)}" target="_blank" rel="noopener">Receber as plantas</a>')
+    book_html = (f'<a class="botao botao--largo botao--claro" href="{p}{e(it["book"])}" target="_blank" rel="noopener">'
+                 f'Ver o book do prédio <small>(PDF, {it["book_mb"]} MB)</small></a>') if it.get("book") else ""
     sobre = ""
     if it.get("sobre"):
         sobre = f"""<section class="secao secao--sobre"><div class="secao__cab"><p class="etiqueta">Sobre o empreendimento</p><h2>{e(it.get('titulo_sobre') or curto)}</h2></div><p class="sobre__texto">{e(it['sobre'])}</p></section>"""
@@ -626,6 +648,7 @@ def pagina_imovel(it):
       <dl>{''.join(resumo_linhas)}{total}</dl>
       {renda}
       <a class="botao botao--largo" href="{e(wa(msg))}" target="_blank" rel="noopener">Receber tabela e plantas</a>
+      {book_html}
       {f'<a class="link" href="#unidades">Ver as {len(it["unidades"])} unidades disponíveis →</a><br>' if len(it.get("unidades") or []) > 1 else ''}
       <a class="link" href="#simulador">Simular se cabe no meu bolso →</a>
       <p class="nota">Valores da unidade de referência. Sujeitos a alteração e à disponibilidade.</p>
@@ -647,8 +670,7 @@ def pagina_imovel(it):
     <div>
       <div class="secao__cab"><p class="etiqueta">Plantas</p><h2>Tipologias <mark>disponíveis</mark></h2></div>
       <table class="tabela"><thead><tr>{tip_cab}</tr></thead><tbody>{tip}</tbody></table>
-      <p class="nota">As plantas de cada unidade são enviadas junto com a tabela.</p>
-      <a class="botao" href="{e(wa(f'Olá, Carlos! Quero as plantas do {nome}.'))}" target="_blank" rel="noopener">Receber as plantas</a>
+      {plantas_html}
     </div>
     <div>
       <div class="secao__cab"><p class="etiqueta">Lazer e diferenciais</p><h2>O que o prédio <mark>oferece</mark></h2></div>

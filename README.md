@@ -11,3 +11,7 @@ Site estático com os lançamentos em obras de Praia Grande: fotos, ficha, fluxo
 Rodar local: `python3 -m venv .venv && .venv/bin/pip install pillow && .venv/bin/python scripts/extrair.py && .venv/bin/python scripts/gerar.py`
 
 WhatsApp dos botões: preencha `whatsapp` em `config.json` (vazio = botões abrem o direct do Instagram).
+
+## Books e fotos do OneDrive
+
+`scripts/onedrive.py` lê a pasta `OneDrive/Outros/Lesan/Lançamentos` do Mac do Carlos e grava `books/`, `fotos/onedrive/` e `dados/onedrive.json`. Roda só no Mac (o GitHub Actions não enxerga o OneDrive); o `gerar.py` junta esses dados ao site. Para outro prédio, acrescente a pasta nas listas do começo do script e rode `.venv/bin/python scripts/onedrive.py` e depois `scripts/gerar.py`. O PyMuPDF (`pip install pymupdf`) é necessário só para esse script.

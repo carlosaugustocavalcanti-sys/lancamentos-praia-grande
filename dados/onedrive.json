@@ -1,0 +1,1746 @@
+{
+ "conferido_em": "2026-12-05T11:47:34+00:00",
+ "predios": {
+  "p-natalia-maia": {
+   "fotos": [
+    "fotos/onedrive/p-natalia-maia/01.jpg",
+    "fotos/onedrive/p-natalia-maia/02.jpg",
+    "fotos/onedrive/p-natalia-maia/03.jpg"
+   ]
+  },
+  "p-raimundo-gomes": {
+   "fotos": [
+    "fotos/onedrive/p-raimundo-gomes/01.jpg",
+    "fotos/onedrive/p-raimundo-gomes/02.jpg",
+    "fotos/onedrive/p-raimundo-gomes/03.jpg",
+    "fotos/onedrive/p-raimundo-gomes/04.jpg",
+    "fotos/onedrive/p-raimundo-gomes/05.jpg",
+    "fotos/onedrive/p-raimundo-gomes/06.jpg",
+    "fotos/onedrive/p-raimundo-gomes/07.jpg",
+    "fotos/onedrive/p-raimundo-gomes/08.jpg",
+    "fotos/onedrive/p-raimundo-gomes/09.jpg",
+    "fotos/onedrive/p-raimundo-gomes/10.jpg",
+    "fotos/onedrive/p-raimundo-gomes/11.jpg",
+    "fotos/onedrive/p-raimundo-gomes/12.jpg",
+    "fotos/onedrive/p-raimundo-gomes/13.jpg",
+    "fotos/onedrive/p-raimundo-gomes/14.jpg",
+    "fotos/onedrive/p-raimundo-gomes/15.jpg",
+    "fotos/onedrive/p-raimundo-gomes/16.jpg",
+    "fotos/onedrive/p-raimundo-gomes/17.jpg",
+    "fotos/onedrive/p-raimundo-gomes/18.jpg",
+    "fotos/onedrive/p-raimundo-gomes/19.jpg",
+    "fotos/onedrive/p-raimundo-gomes/20.jpg",
+    "fotos/onedrive/p-raimundo-gomes/21.jpg",
+    "fotos/onedrive/p-raimundo-gomes/22.jpg",
+    "fotos/onedrive/p-raimundo-gomes/23.jpg",
+    "fotos/onedrive/p-raimundo-gomes/24.jpg",
+    "fotos/onedrive/p-raimundo-gomes/25.jpg",
+    "fotos/onedrive/p-raimundo-gomes/26.jpg",
+    "fotos/onedrive/p-raimundo-gomes/27.jpg",
+    "fotos/onedrive/p-raimundo-gomes/28.jpg",
+    "fotos/onedrive/p-raimundo-gomes/29.jpg"
+   ]
+  },
+  "palazzo": {
+   "fotos": [
+    "fotos/onedrive/palazzo/01.jpg"
+   ],
+   "book": "books/palazzo.pdf"
+  },
+  "residencial-azure": {
+   "fotos": [
+    "fotos/onedrive/residencial-azure/01.jpg",
+    "fotos/onedrive/residencial-azure/02.jpg",
+    "fotos/onedrive/residencial-azure/03.jpg",
+    "fotos/onedrive/residencial-azure/04.jpg",
+    "fotos/onedrive/residencial-azure/05.jpg",
+    "fotos/onedrive/residencial-azure/06.jpg"
+   ],
+   "book": "books/residencial-azure.pdf"
+  },
+  "oasis-camboriu": {
+   "fotos": [
+    "fotos/onedrive/oasis-camboriu/01.jpg",
+    "fotos/onedrive/oasis-camboriu/02.jpg",
+    "fotos/onedrive/oasis-camboriu/03.jpg",
+    "fotos/onedrive/oasis-camboriu/04.jpg",
+    "fotos/onedrive/oasis-camboriu/05.jpg",
+    "fotos/onedrive/oasis-camboriu/06.jpg",
+    "fotos/onedrive/oasis-camboriu/07.jpg"
+   ],
+   "book": "books/oasis-camboriu.pdf"
+  },
+  "p-ed-francisco-camargo-m2": {
+   "fotos": [
+    "fotos/onedrive/p-ed-francisco-camargo-m2/01.jpg",
+    "fotos/onedrive/p-ed-francisco-camargo-m2/02.jpg",
+    "fotos/onedrive/p-ed-francisco-camargo-m2/03.jpg",
+    "fotos/onedrive/p-ed-francisco-camargo-m2/04.jpg",
+    "fotos/onedrive/p-ed-francisco-camargo-m2/05.jpg",
+    "fotos/onedrive/p-ed-francisco-camargo-m2/06.jpg",
+    "fotos/onedrive/p-ed-francisco-camargo-m2/07.jpg",
+    "fotos/onedrive/p-ed-francisco-camargo-m2/08.jpg",
+    "fotos/onedrive/p-ed-francisco-camargo-m2/09.jpg",
+    "fotos/onedrive/p-ed-francisco-camargo-m2/10.jpg",
+    "fotos/onedrive/p-ed-francisco-camargo-m2/11.jpg",
+    "fotos/onedrive/p-ed-francisco-camargo-m2/12.jpg",
+    "fotos/onedrive/p-ed-francisco-camargo-m2/13.jpg",
+    "fotos/onedrive/p-ed-francisco-camargo-m2/14.jpg"
+   ]
+  },
+  "max-10": {
+   "fotos": [
+    "fotos/onedrive/max-10/01.jpg",
+    "fotos/onedrive/max-10/02.jpg",
+    "fotos/onedrive/max-10/03.jpg",
+    "fotos/onedrive/max-10/04.jpg",
+    "fotos/onedrive/max-10/05.jpg",
+    "fotos/onedrive/max-10/06.jpg",
+    "fotos/onedrive/max-10/07.jpg",
+    "fotos/onedrive/max-10/08.jpg",
+    "fotos/onedrive/max-10/09.jpg",
+    "fotos/onedrive/max-10/10.jpg",
+    "fotos/onedrive/max-10/11.jpg",
+    "fotos/onedrive/max-10/12.jpg",
+    "fotos/onedrive/max-10/13.jpg",
+    "fotos/onedrive/max-10/14.jpg",
+    "fotos/onedrive/max-10/15.jpg"
+   ],
+   "book": "books/max-10.pdf"
+  },
+  "placido-carvalho": {
+   "fotos": [
+    "fotos/onedrive/placido-carvalho/01.jpg",
+    "fotos/onedrive/placido-carvalho/02.jpg",
+    "fotos/onedrive/placido-carvalho/03.jpg",
+    "fotos/onedrive/placido-carvalho/04.jpg",
+    "fotos/onedrive/placido-carvalho/05.jpg",
+    "fotos/onedrive/placido-carvalho/06.jpg",
+    "fotos/onedrive/placido-carvalho/07.jpg",
+    "fotos/onedrive/placido-carvalho/08.jpg",
+    "fotos/onedrive/placido-carvalho/09.jpg",
+    "fotos/onedrive/placido-carvalho/10.jpg",
+    "fotos/onedrive/placido-carvalho/11.jpg",
+    "fotos/onedrive/placido-carvalho/12.jpg",
+    "fotos/onedrive/placido-carvalho/13.jpg",
+    "fotos/onedrive/placido-carvalho/14.jpg"
+   ]
+  },
+  "p-alabama": {
+   "book": "books/p-alabama.pdf"
+  },
+  "p-bela-colina": {
+   "book": "books/p-bela-colina.pdf"
+  },
+  "p-fatima": {
+   "book": "books/p-fatima.pdf"
+  },
+  "p-harmony-residence": {
+   "book": "books/p-harmony-residence.pdf"
+  },
+  "p-pettra-itarare": {
+   "book": "books/p-pettra-itarare.pdf"
+  },
+  "p-porto-marina": {
+   "book": "books/p-porto-marina.pdf"
+  },
+  "p-praia-mar": {
+   "book": "books/p-praia-mar.pdf"
+  },
+  "p-seven-guilhermina": {
+   "book": "books/p-seven-guilhermina.pdf"
+  }
+ },
+ "lancamentos": [
+  {
+   "slug": "p-natalia-maia",
+   "origem": "onedrive",
+   "id_painel": "natalia-maia",
+   "fase": "Lançamento",
+   "chamada": "Aviação",
+   "nome": "Residencial Natallia Maia",
+   "subtitulo": "Lançamento na Aviação, Praia Grande",
+   "local": "Aviação, Praia Grande - SP",
+   "bairro": "Aviação",
+   "valores_atualizados_em": "29/11/2026",
+   "ficha": {
+    "Dormitórios": "1, 2, 3 ou 4 dormitórios",
+    "Área privativa": "57 a 215 m²",
+    "Vagas": "1 ou 2 vagas",
+    "Entrega prevista": "A confirmar",
+    "Construtora": "JGA Empreendimentos",
+    "Unidades disponíveis": "34"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 92.500",
+    "Mensais": "100 × R$ 2.200",
+    "Anuais": "6 × R$ 6.250",
+    "Chaves": "R$ 80.000",
+    "Preço total anunciado": "R$ 430.000"
+   },
+   "valores": {
+    "Entrada": 92500,
+    "Mensais": {
+     "qtd": 100,
+     "valor": 2200
+    },
+    "Anuais": {
+     "qtd": 6,
+     "valor": 6250
+    },
+    "Chaves": 80000,
+    "Preço total anunciado": 430000
+   },
+   "endereco": "Rua Pedro Álvares Cabral, 108 - Aviação - Praia Grande/SP",
+   "cep": null,
+   "geo": null,
+   "preco_total": 430000,
+   "entrega_iso": null,
+   "tipologias": [
+    {
+     "tipologia": "1 dormitório",
+     "area": "57 m²",
+     "vagas": "1 vaga",
+     "a_partir": "R$ 430.000",
+     "qtd": 10
+    },
+    {
+     "tipologia": "2 dormitórios",
+     "area": "83 a 92 m²",
+     "vagas": "2 vagas",
+     "a_partir": "R$ 619.960",
+     "qtd": 13
+    },
+    {
+     "tipologia": "3 dormitórios",
+     "area": "118 a 215 m²",
+     "vagas": "2 vagas",
+     "a_partir": "R$ 887.000",
+     "qtd": 10
+    },
+    {
+     "tipologia": "4 dormitórios",
+     "area": "203 m²",
+     "vagas": "Sob consulta",
+     "a_partir": "R$ 1.667.000",
+     "qtd": 1
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 92.500",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "100 parcelas mensais",
+     "valor": "R$ 2.200",
+     "detalhe": "R$ 220.000 no total, mais 6 parcelas anuais de R$ 6.250."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 80.000",
+     "detalhe": ""
+    }
+   ],
+   "fluxo_notas": [
+    "Financiamento direto com a construtora. Correção pela poupança (mínimo de 0,5% ao mês) até o habite-se; depois, poupança mais 0,5%."
+   ],
+   "financiamento_direto": true,
+   "diferenciais": [
+    {
+     "titulo": "Apartamentos de 1, 2 e 3 dormitórios",
+     "texto": ""
+    },
+    {
+     "titulo": "Coberturas com até 4 suítes",
+     "texto": ""
+    },
+    {
+     "titulo": "Espaço técnico para ar-condicionado",
+     "texto": ""
+    },
+    {
+     "titulo": "Gás encanado",
+     "texto": ""
+    },
+    {
+     "titulo": "Parcelamento direto com a construtora em até 120 meses",
+     "texto": ""
+    },
+    {
+     "titulo": "Lazer",
+     "texto": "Piscina adulto e infantil, Salão de festas, Terraço grill, SPA center, Saunas úmida e seca, Fitness center, Brinquedoteca, Salão de jogos, Pet care"
+    }
+   ],
+   "entorno": [],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Residencial Natallia Maia?",
+     "resposta": "O Residencial Natallia Maia fica na Aviação, em Praia Grande (SP), Rua Pedro Álvares Cabral, 108 - Aviação - Praia Grande/SP."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Residencial Natallia Maia?",
+     "resposta": "A unidade de referência custa R$ 430.000. Há 34 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
+    },
+    {
+     "pergunta": "Qual a entrada do Residencial Natallia Maia e como fica o parcelamento?",
+     "resposta": "No fluxo da unidade de referência: entrada de R$ 92.500, 100 parcelas mensais de R$ 2.200, 6 parcelas anuais de R$ 6.250, R$ 80.000 nas chaves, saldo direto com a construtora. As condições podem mudar."
+    },
+    {
+     "pergunta": "Quando é a entrega do Residencial Natallia Maia?",
+     "resposta": "A entrega está prevista para a confirmar. Fase atual: lançamento."
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem do Residencial Natallia Maia?",
+     "resposta": "1, 2, 3 ou 4 dormitórios, área privativa de 57 a 215 m²."
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "46",
+     "andar": 4,
+     "tipologia": "1 dorm",
+     "dm": "1",
+     "area": 56.86,
+     "valor": 430000,
+     "vagas": 1,
+     "card": {
+      "unidade": "46",
+      "dm": "1",
+      "dorm": 1,
+      "tipologia": "1 dorm",
+      "area": 56.86,
+      "vagas": "1",
+      "valor": 430000,
+      "entrada": 92500.0,
+      "chaves": 80000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 92500.0,
+       "chaves": 80000.0,
+       "anualQtd": 6,
+       "anualVal": 6250.0,
+       "parcQtd": 100,
+       "parcVal": 2200.0
+      }
+     },
+     "entrada": 92500,
+     "mensais": [
+      100,
+      2200
+     ],
+     "periodicas": [
+      6,
+      6250,
+      "anuais"
+     ],
+     "chaves": 80000
+    },
+    {
+     "unidade": "56",
+     "andar": 5,
+     "tipologia": "1 dorm",
+     "dm": "1",
+     "area": 56.86,
+     "valor": 430000,
+     "vagas": 1,
+     "card": {
+      "unidade": "56",
+      "dm": "1",
+      "dorm": 1,
+      "tipologia": "1 dorm",
+      "area": 56.86,
+      "vagas": "1",
+      "valor": 430000,
+      "entrada": 92500.0,
+      "chaves": 80000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 92500.0,
+       "chaves": 80000.0,
+       "anualQtd": 6,
+       "anualVal": 6250.0,
+       "parcQtd": 100,
+       "parcVal": 2200.0
+      }
+     },
+     "entrada": 92500,
+     "mensais": [
+      100,
+      2200
+     ],
+     "periodicas": [
+      6,
+      6250,
+      "anuais"
+     ],
+     "chaves": 80000
+    },
+    {
+     "unidade": "66",
+     "andar": 6,
+     "tipologia": "1 dorm",
+     "dm": "1",
+     "area": 56.86,
+     "valor": 430000,
+     "vagas": 1,
+     "card": {
+      "unidade": "66",
+      "dm": "1",
+      "dorm": 1,
+      "tipologia": "1 dorm",
+      "area": 56.86,
+      "vagas": "1",
+      "valor": 430000,
+      "entrada": 92500.0,
+      "chaves": 80000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 92500.0,
+       "chaves": 80000.0,
+       "anualQtd": 6,
+       "anualVal": 6250.0,
+       "parcQtd": 100,
+       "parcVal": 2200.0
+      }
+     },
+     "entrada": 92500,
+     "mensais": [
+      100,
+      2200
+     ],
+     "periodicas": [
+      6,
+      6250,
+      "anuais"
+     ],
+     "chaves": 80000
+    },
+    {
+     "unidade": "76",
+     "andar": 7,
+     "tipologia": "1 dorm",
+     "dm": "1",
+     "area": 56.86,
+     "valor": 450000,
+     "vagas": 1,
+     "card": {
+      "unidade": "76",
+      "dm": "1",
+      "dorm": 1,
+      "tipologia": "1 dorm",
+      "area": 56.86,
+      "vagas": "1",
+      "valor": 450000,
+      "entrada": 92500.0,
+      "chaves": 80000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 92500.0,
+       "chaves": 80000.0,
+       "anualQtd": 6,
+       "anualVal": 6250.0,
+       "parcQtd": 100,
+       "parcVal": 2400.0
+      }
+     },
+     "entrada": 92500,
+     "mensais": [
+      100,
+      2400
+     ],
+     "periodicas": [
+      6,
+      6250,
+      "anuais"
+     ],
+     "chaves": 80000
+    },
+    {
+     "unidade": "106",
+     "andar": 10,
+     "tipologia": "1 dorm",
+     "dm": "1",
+     "area": 56.86,
+     "valor": 465000,
+     "vagas": 1,
+     "card": {
+      "unidade": "106",
+      "dm": "1",
+      "dorm": 1,
+      "tipologia": "1 dorm",
+      "area": 56.86,
+      "vagas": "1",
+      "valor": 465000,
+      "entrada": 92500.0,
+      "chaves": 80000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 92500.0,
+       "chaves": 80000.0,
+       "anualQtd": 6,
+       "anualVal": 6250.0,
+       "parcQtd": 100,
+       "parcVal": 2550.0
+      }
+     },
+     "entrada": 92500,
+     "mensais": [
+      100,
+      2550
+     ],
+     "periodicas": [
+      6,
+      6250,
+      "anuais"
+     ],
+     "chaves": 80000
+    },
+    {
+     "unidade": "116",
+     "andar": 11,
+     "tipologia": "1 dorm",
+     "dm": "1",
+     "area": 56.86,
+     "valor": 465000,
+     "vagas": 1,
+     "card": {
+      "unidade": "116",
+      "dm": "1",
+      "dorm": 1,
+      "tipologia": "1 dorm",
+      "area": 56.86,
+      "vagas": "1",
+      "valor": 465000,
+      "entrada": 92500.0,
+      "chaves": 80000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 92500.0,
+       "chaves": 80000.0,
+       "anualQtd": 6,
+       "anualVal": 6250.0,
+       "parcQtd": 100,
+       "parcVal": 2550.0
+      }
+     },
+     "entrada": 92500,
+     "mensais": [
+      100,
+      2550
+     ],
+     "periodicas": [
+      6,
+      6250,
+      "anuais"
+     ],
+     "chaves": 80000
+    },
+    {
+     "unidade": "126",
+     "andar": 12,
+     "tipologia": "1 dorm",
+     "dm": "1",
+     "area": 56.86,
+     "valor": 465000,
+     "vagas": 1,
+     "card": {
+      "unidade": "126",
+      "dm": "1",
+      "dorm": 1,
+      "tipologia": "1 dorm",
+      "area": 56.86,
+      "vagas": "1",
+      "valor": 465000,
+      "entrada": 92500.0,
+      "chaves": 80000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 92500.0,
+       "chaves": 80000.0,
+       "anualQtd": 6,
+       "anualVal": 6250.0,
+       "parcQtd": 100,
+       "parcVal": 2550.0
+      }
+     },
+     "entrada": 92500,
+     "mensais": [
+      100,
+      2550
+     ],
+     "periodicas": [
+      6,
+      6250,
+      "anuais"
+     ],
+     "chaves": 80000
+    },
+    {
+     "unidade": "136",
+     "andar": 13,
+     "tipologia": "1 dorm",
+     "dm": "1",
+     "area": 56.86,
+     "valor": 480000,
+     "vagas": 1,
+     "card": {
+      "unidade": "136",
+      "dm": "1",
+      "dorm": 1,
+      "tipologia": "1 dorm",
+      "area": 56.86,
+      "vagas": "1",
+      "valor": 480000,
+      "entrada": 92500.0,
+      "chaves": 80000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 92500.0,
+       "chaves": 80000.0,
+       "anualQtd": 6,
+       "anualVal": 6250.0,
+       "parcQtd": 100,
+       "parcVal": 2700.0
+      }
+     },
+     "entrada": 92500,
+     "mensais": [
+      100,
+      2700
+     ],
+     "periodicas": [
+      6,
+      6250,
+      "anuais"
+     ],
+     "chaves": 80000
+    },
+    {
+     "unidade": "146",
+     "andar": 14,
+     "tipologia": "1 dorm",
+     "dm": "1",
+     "area": 56.86,
+     "valor": 480000,
+     "vagas": 1,
+     "card": {
+      "unidade": "146",
+      "dm": "1",
+      "dorm": 1,
+      "tipologia": "1 dorm",
+      "area": 56.86,
+      "vagas": "1",
+      "valor": 480000,
+      "entrada": 92500.0,
+      "chaves": 80000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 92500.0,
+       "chaves": 80000.0,
+       "anualQtd": 6,
+       "anualVal": 6250.0,
+       "parcQtd": 100,
+       "parcVal": 2700.0
+      }
+     },
+     "entrada": 92500,
+     "mensais": [
+      100,
+      2700
+     ],
+     "periodicas": [
+      6,
+      6250,
+      "anuais"
+     ],
+     "chaves": 80000
+    },
+    {
+     "unidade": "156",
+     "andar": 15,
+     "tipologia": "1 dorm",
+     "dm": "1",
+     "area": 56.86,
+     "valor": 480000,
+     "vagas": 1,
+     "card": {
+      "unidade": "156",
+      "dm": "1",
+      "dorm": 1,
+      "tipologia": "1 dorm",
+      "area": 56.86,
+      "vagas": "1",
+      "valor": 480000,
+      "entrada": 92500.0,
+      "chaves": 80000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 92500.0,
+       "chaves": 80000.0,
+       "anualQtd": 6,
+       "anualVal": 6250.0,
+       "parcQtd": 100,
+       "parcVal": 2700.0
+      }
+     },
+     "entrada": 92500,
+     "mensais": [
+      100,
+      2700
+     ],
+     "periodicas": [
+      6,
+      6250,
+      "anuais"
+     ],
+     "chaves": 80000
+    },
+    {
+     "unidade": "55",
+     "andar": 5,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 82.58,
+     "valor": 619960,
+     "vagas": 2,
+     "card": {
+      "unidade": "55",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 82.58,
+      "vagas": "2",
+      "valor": 619960,
+      "entrada": 100000.0,
+      "chaves": 100000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 100000.0,
+       "chaves": 100000.0,
+       "anualQtd": 8,
+       "anualVal": 10000.0,
+       "parcQtd": 120,
+       "parcVal": 2833.0
+      }
+     },
+     "entrada": 100000,
+     "mensais": [
+      120,
+      2833
+     ],
+     "periodicas": [
+      8,
+      10000,
+      "anuais"
+     ],
+     "chaves": 100000
+    },
+    {
+     "unidade": "65",
+     "andar": 6,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 82.58,
+     "valor": 634999,
+     "vagas": 2,
+     "card": {
+      "unidade": "65",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 82.58,
+      "vagas": "2",
+      "valor": 634999,
+      "entrada": 105000.0,
+      "chaves": 100000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 105000.0,
+       "chaves": 100000.0,
+       "anualQtd": 8,
+       "anualVal": 10000.0,
+       "parcQtd": 120,
+       "parcVal": 2916.66
+      }
+     },
+     "entrada": 105000,
+     "mensais": [
+      120,
+      2917
+     ],
+     "periodicas": [
+      8,
+      10000,
+      "anuais"
+     ],
+     "chaves": 100000
+    },
+    {
+     "unidade": "44",
+     "andar": 4,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 85.97,
+     "valor": 645000,
+     "vagas": 2,
+     "card": {
+      "unidade": "44",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 85.97,
+      "vagas": "2",
+      "valor": 645000,
+      "entrada": 105000.0,
+      "chaves": 100000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 105000.0,
+       "chaves": 100000.0,
+       "anualQtd": 8,
+       "anualVal": 10000.0,
+       "parcQtd": 120,
+       "parcVal": 3000.0
+      }
+     },
+     "entrada": 105000,
+     "mensais": [
+      120,
+      3000
+     ],
+     "periodicas": [
+      8,
+      10000,
+      "anuais"
+     ],
+     "chaves": 100000
+    },
+    {
+     "unidade": "85",
+     "andar": 8,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 82.58,
+     "valor": 645000,
+     "vagas": 2,
+     "card": {
+      "unidade": "85",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 82.58,
+      "vagas": "2",
+      "valor": 645000,
+      "entrada": 110000.0,
+      "chaves": 100000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 110000.0,
+       "chaves": 100000.0,
+       "anualQtd": 8,
+       "anualVal": 10000.0,
+       "parcQtd": 120,
+       "parcVal": 2958.33
+      }
+     },
+     "entrada": 110000,
+     "mensais": [
+      120,
+      2958
+     ],
+     "periodicas": [
+      8,
+      10000,
+      "anuais"
+     ],
+     "chaves": 100000
+    },
+    {
+     "unidade": "54",
+     "andar": 5,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 85.97,
+     "valor": 649999,
+     "vagas": 2,
+     "card": {
+      "unidade": "54",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 85.97,
+      "vagas": "2",
+      "valor": 649999,
+      "entrada": 105000.0,
+      "chaves": 100000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 105000.0,
+       "chaves": 100000.0,
+       "anualQtd": 8,
+       "anualVal": 10000.0,
+       "parcQtd": 120,
+       "parcVal": 3041.66
+      }
+     },
+     "entrada": 105000,
+     "mensais": [
+      120,
+      3042
+     ],
+     "periodicas": [
+      8,
+      10000,
+      "anuais"
+     ],
+     "chaves": 100000
+    },
+    {
+     "unidade": "105",
+     "andar": 10,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 82.58,
+     "valor": 660000,
+     "vagas": 2,
+     "card": {
+      "unidade": "105",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 82.58,
+      "vagas": "2",
+      "valor": 660000,
+      "entrada": 110000.0,
+      "chaves": 100000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 110000.0,
+       "chaves": 100000.0,
+       "anualQtd": 8,
+       "anualVal": 10000.0,
+       "parcQtd": 120,
+       "parcVal": 3083.33
+      }
+     },
+     "entrada": 110000,
+     "mensais": [
+      120,
+      3083
+     ],
+     "periodicas": [
+      8,
+      10000,
+      "anuais"
+     ],
+     "chaves": 100000
+    },
+    {
+     "unidade": "115",
+     "andar": 11,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 82.58,
+     "valor": 660000,
+     "vagas": 2,
+     "card": {
+      "unidade": "115",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 82.58,
+      "vagas": "2",
+      "valor": 660000,
+      "entrada": 110000.0,
+      "chaves": 100000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 110000.0,
+       "chaves": 100000.0,
+       "anualQtd": 8,
+       "anualVal": 10000.0,
+       "parcQtd": 120,
+       "parcVal": 3083.33
+      }
+     },
+     "entrada": 110000,
+     "mensais": [
+      120,
+      3083
+     ],
+     "periodicas": [
+      8,
+      10000,
+      "anuais"
+     ],
+     "chaves": 100000
+    },
+    {
+     "unidade": "74",
+     "andar": 7,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 85.97,
+     "valor": 664999,
+     "vagas": 2,
+     "card": {
+      "unidade": "74",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 85.97,
+      "vagas": "2",
+      "valor": 664999,
+      "entrada": 105000.0,
+      "chaves": 100000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 105000.0,
+       "chaves": 100000.0,
+       "anualQtd": 8,
+       "anualVal": 10000.0,
+       "parcQtd": 120,
+       "parcVal": 3166.66
+      }
+     },
+     "entrada": 105000,
+     "mensais": [
+      120,
+      3167
+     ],
+     "periodicas": [
+      8,
+      10000,
+      "anuais"
+     ],
+     "chaves": 100000
+    },
+    {
+     "unidade": "84",
+     "andar": 8,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 85.97,
+     "valor": 664999,
+     "vagas": 2,
+     "card": {
+      "unidade": "84",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 85.97,
+      "vagas": "2",
+      "valor": 664999,
+      "entrada": 105000.0,
+      "chaves": 100000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 105000.0,
+       "chaves": 100000.0,
+       "anualQtd": 8,
+       "anualVal": 10000.0,
+       "parcQtd": 120,
+       "parcVal": 3166.66
+      }
+     },
+     "entrada": 105000,
+     "mensais": [
+      120,
+      3167
+     ],
+     "periodicas": [
+      8,
+      10000,
+      "anuais"
+     ],
+     "chaves": 100000
+    },
+    {
+     "unidade": "94",
+     "andar": 9,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 85.97,
+     "valor": 669999,
+     "vagas": 2,
+     "card": {
+      "unidade": "94",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 85.97,
+      "vagas": "2",
+      "valor": 669999,
+      "entrada": 110000.0,
+      "chaves": 100000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 110000.0,
+       "chaves": 100000.0,
+       "anualQtd": 8,
+       "anualVal": 10000.0,
+       "parcQtd": 120,
+       "parcVal": 3166.66
+      }
+     },
+     "entrada": 110000,
+     "mensais": [
+      120,
+      3167
+     ],
+     "periodicas": [
+      8,
+      10000,
+      "anuais"
+     ],
+     "chaves": 100000
+    },
+    {
+     "unidade": "114",
+     "andar": 11,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 85.97,
+     "valor": 684999,
+     "vagas": 2,
+     "card": {
+      "unidade": "114",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 85.97,
+      "vagas": "2",
+      "valor": 684999,
+      "entrada": 110000.0,
+      "chaves": 100000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 110000.0,
+       "chaves": 100000.0,
+       "anualQtd": 8,
+       "anualVal": 10000.0,
+       "parcQtd": 120,
+       "parcVal": 3291.66
+      }
+     },
+     "entrada": 110000,
+     "mensais": [
+      120,
+      3292
+     ],
+     "periodicas": [
+      8,
+      10000,
+      "anuais"
+     ],
+     "chaves": 100000
+    },
+    {
+     "unidade": "124",
+     "andar": 12,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 85.97,
+     "valor": 700000,
+     "vagas": 2,
+     "card": {
+      "unidade": "124",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 85.97,
+      "vagas": "2",
+      "valor": 700000,
+      "entrada": 115000.0,
+      "chaves": 100000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 115000.0,
+       "chaves": 100000.0,
+       "anualQtd": 8,
+       "anualVal": 10000.0,
+       "parcQtd": 120,
+       "parcVal": 3375.0
+      }
+     },
+     "entrada": 115000,
+     "mensais": [
+      120,
+      3375
+     ],
+     "periodicas": [
+      8,
+      10000,
+      "anuais"
+     ],
+     "chaves": 100000
+    },
+    {
+     "unidade": "41",
+     "andar": 4,
+     "tipologia": "2 dorms (2 suítes)",
+     "dm": "2",
+     "area": 92.32,
+     "valor": 758000,
+     "vagas": 2,
+     "card": {
+      "unidade": "41",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 2,
+      "tipologia": "2 dorms (2 suítes)",
+      "area": 92.32,
+      "vagas": "2",
+      "valor": 758000,
+      "entrada": 114000.0,
+      "chaves": 100000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 114000.0,
+       "chaves": 100000.0,
+       "anualQtd": 8,
+       "anualVal": 12000.0,
+       "parcQtd": 120,
+       "parcVal": 3733.33
+      }
+     },
+     "entrada": 114000,
+     "mensais": [
+      120,
+      3733
+     ],
+     "periodicas": [
+      8,
+      12000,
+      "anuais"
+     ],
+     "chaves": 100000
+    },
+    {
+     "unidade": "42",
+     "andar": 4,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 118.34,
+     "valor": 887000,
+     "vagas": 2,
+     "card": {
+      "unidade": "42",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 118.34,
+      "vagas": "2",
+      "valor": 887000,
+      "entrada": 170000.0,
+      "chaves": 120000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 170000.0,
+       "chaves": 120000.0,
+       "anualQtd": 8,
+       "anualVal": 15000.0,
+       "parcQtd": 120,
+       "parcVal": 3975.0
+      }
+     },
+     "entrada": 170000,
+     "mensais": [
+      120,
+      3975
+     ],
+     "periodicas": [
+      8,
+      15000,
+      "anuais"
+     ],
+     "chaves": 120000
+    },
+    {
+     "unidade": "62",
+     "andar": 6,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 118.34,
+     "valor": 900000,
+     "vagas": 2,
+     "card": {
+      "unidade": "62",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 118.34,
+      "vagas": "2",
+      "valor": 900000,
+      "entrada": 170000.0,
+      "chaves": 120000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 170000.0,
+       "chaves": 120000.0,
+       "anualQtd": 8,
+       "anualVal": 15000.0,
+       "parcQtd": 120,
+       "parcVal": 4083.33
+      }
+     },
+     "entrada": 170000,
+     "mensais": [
+      120,
+      4083
+     ],
+     "periodicas": [
+      8,
+      15000,
+      "anuais"
+     ],
+     "chaves": 120000
+    },
+    {
+     "unidade": "72",
+     "andar": 7,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 118.34,
+     "valor": 900000,
+     "vagas": 2,
+     "card": {
+      "unidade": "72",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 118.34,
+      "vagas": "2",
+      "valor": 900000,
+      "entrada": 170000.0,
+      "chaves": 120000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 170000.0,
+       "chaves": 120000.0,
+       "anualQtd": 8,
+       "anualVal": 15000.0,
+       "parcQtd": 120,
+       "parcVal": 4083.33
+      }
+     },
+     "entrada": 170000,
+     "mensais": [
+      120,
+      4083
+     ],
+     "periodicas": [
+      8,
+      15000,
+      "anuais"
+     ],
+     "chaves": 120000
+    },
+    {
+     "unidade": "82",
+     "andar": 8,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 118.34,
+     "valor": 920000,
+     "vagas": 2,
+     "card": {
+      "unidade": "82",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 118.34,
+      "vagas": "2",
+      "valor": 920000,
+      "entrada": 170000.0,
+      "chaves": 120000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 170000.0,
+       "chaves": 120000.0,
+       "anualQtd": 8,
+       "anualVal": 15000.0,
+       "parcQtd": 120,
+       "parcVal": 4250.0
+      }
+     },
+     "entrada": 170000,
+     "mensais": [
+      120,
+      4250
+     ],
+     "periodicas": [
+      8,
+      15000,
+      "anuais"
+     ],
+     "chaves": 120000
+    },
+    {
+     "unidade": "92",
+     "andar": 9,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 118.34,
+     "valor": 920000,
+     "vagas": 2,
+     "card": {
+      "unidade": "92",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 118.34,
+      "vagas": "2",
+      "valor": 920000,
+      "entrada": 170000.0,
+      "chaves": 120000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 170000.0,
+       "chaves": 120000.0,
+       "anualQtd": 8,
+       "anualVal": 15000.0,
+       "parcQtd": 120,
+       "parcVal": 4250.0
+      }
+     },
+     "entrada": 170000,
+     "mensais": [
+      120,
+      4250
+     ],
+     "periodicas": [
+      8,
+      15000,
+      "anuais"
+     ],
+     "chaves": 120000
+    },
+    {
+     "unidade": "102",
+     "andar": 10,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 118.34,
+     "valor": 939999,
+     "vagas": 2,
+     "card": {
+      "unidade": "102",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 118.34,
+      "vagas": "2",
+      "valor": 939999,
+      "entrada": 180000.0,
+      "chaves": 125000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 180000.0,
+       "chaves": 125000.0,
+       "anualQtd": 8,
+       "anualVal": 15000.0,
+       "parcQtd": 120,
+       "parcVal": 4291.66
+      }
+     },
+     "entrada": 180000,
+     "mensais": [
+      120,
+      4292
+     ],
+     "periodicas": [
+      8,
+      15000,
+      "anuais"
+     ],
+     "chaves": 125000
+    },
+    {
+     "unidade": "173",
+     "andar": 17,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 154.83,
+     "valor": 1269000,
+     "card": {
+      "unidade": "173",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 154.83,
+      "valor": 1269000,
+      "entrada": 200000.0,
+      "chaves": 200000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 200000.0,
+       "chaves": 200000.0,
+       "anualQtd": 10,
+       "anualVal": 20000.0,
+       "parcQtd": 120,
+       "parcVal": 5575.0
+      }
+     },
+     "entrada": 200000,
+     "mensais": [
+      120,
+      5575
+     ],
+     "periodicas": [
+      10,
+      20000,
+      "anuais"
+     ],
+     "chaves": 200000
+    },
+    {
+     "unidade": "174",
+     "andar": 17,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 173.73,
+     "valor": 1424000,
+     "card": {
+      "unidade": "174",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 173.73,
+      "valor": 1424000,
+      "entrada": 250000.0,
+      "chaves": 250000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 250000.0,
+       "chaves": 250000.0,
+       "anualQtd": 10,
+       "anualVal": 20000.0,
+       "parcQtd": 120,
+       "parcVal": 6033.33
+      }
+     },
+     "entrada": 250000,
+     "mensais": [
+      120,
+      6033
+     ],
+     "periodicas": [
+      10,
+      20000,
+      "anuais"
+     ],
+     "chaves": 250000
+    },
+    {
+     "unidade": "171",
+     "andar": 17,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 184.64,
+     "valor": 1514000,
+     "card": {
+      "unidade": "171",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 184.64,
+      "valor": 1514000,
+      "entrada": 300000.0,
+      "chaves": 300000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 300000.0,
+       "chaves": 300000.0,
+       "anualQtd": 10,
+       "anualVal": 20000.0,
+       "parcQtd": 120,
+       "parcVal": 5950.0
+      }
+     },
+     "entrada": 300000,
+     "mensais": [
+      120,
+      5950
+     ],
+     "periodicas": [
+      10,
+      20000,
+      "anuais"
+     ],
+     "chaves": 300000
+    },
+    {
+     "unidade": "175",
+     "andar": 17,
+     "tipologia": "4 dorms (4 suítes)",
+     "dm": "4",
+     "area": 203.19,
+     "valor": 1667000,
+     "card": {
+      "unidade": "175",
+      "dm": "4",
+      "dorm": 4,
+      "suites": 4,
+      "tipologia": "4 dorms (4 suítes)",
+      "area": 203.19,
+      "valor": 1667000,
+      "entrada": 300000.0,
+      "chaves": 300000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 300000.0,
+       "chaves": 300000.0,
+       "anualQtd": 10,
+       "anualVal": 20000.0,
+       "parcQtd": 120,
+       "parcVal": 7225.0
+      }
+     },
+     "entrada": 300000,
+     "mensais": [
+      120,
+      7225
+     ],
+     "periodicas": [
+      10,
+      20000,
+      "anuais"
+     ],
+     "chaves": 300000
+    },
+    {
+     "unidade": "172",
+     "andar": 17,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 214.94,
+     "valor": 1762000,
+     "card": {
+      "unidade": "172",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 214.94,
+      "valor": 1762000,
+      "entrada": 350000.0,
+      "chaves": 350000.0,
+      "fase": "lancamento",
+      "tabela": "29/11/2026",
+      "fluxo": {
+       "entrada": 350000.0,
+       "chaves": 350000.0,
+       "anualQtd": 10,
+       "anualVal": 20000.0,
+       "parcQtd": 120,
+       "parcVal": 7183.33
+      }
+     },
+     "entrada": 350000,
+     "mensais": [
+      120,
+      7183
+     ],
+     "periodicas": [
+      10,
+      20000,
+      "anuais"
+     ],
+     "chaves": 350000
+    }
+   ],
+   "unidades_tabela": "29/11/2026",
+   "card_predio": {
+    "bairro": "Aviação",
+    "cidade": "Praia Grande",
+    "entrega": "",
+    "endereco": "Rua Pedro Álvares Cabral, 108 - Aviação - Praia Grande/SP",
+    "nome": "Residencial Natallia Maia",
+    "lazer": [
+     "Piscina adulto e infantil",
+     "Salão de festas",
+     "Terraço grill",
+     "SPA center",
+     "Saunas úmida e seca",
+     "Fitness center",
+     "Brinquedoteca",
+     "Salão de jogos"
+    ],
+    "diferenciais": [
+     "Apartamentos de 1, 2 e 3 dormitórios",
+     "Coberturas com até 4 suítes",
+     "Espaço técnico para ar-condicionado"
+    ],
+    "modalidade": "direto",
+    "tabelas": {
+     "onedrive": "29/11/2026"
+    }
+   },
+   "fotos_origem": [],
+   "ordem": 550,
+   "distancia_mar": null,
+   "sobre": "Edifício na Rua Pedro Álvares Cabral, 108, na Aviação, com apartamentos de 1, 2 e 3 dormitórios e coberturas de até 4 suítes. Lazer com piscina adulto e infantil, salão de festas, terraço grill, SPA center, saunas, fitness, brinquedoteca, salão de jogos e pet care. Venda direta com a construtora, parcelada em até 120 meses.",
+   "titulo_sobre": "Lançamento na Aviação com parcelamento direto"
+  }
+ ]
+}
