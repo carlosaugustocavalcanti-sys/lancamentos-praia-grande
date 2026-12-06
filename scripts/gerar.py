@@ -356,6 +356,7 @@ def pagina_inicial():
     op_bairro = "".join(f'<option value="{e(b)}">{e(b)}</option>' for b in sorted(BAIRROS))
     op_ano = "".join(f'<option value="{a}-12">{a}</option>' for a in ANOS)
     cartoes = "\n".join(cartao(it, "") for it in ITENS)
+    op_nomes = "".join(f'<option value="{e(x)}">' for x in sorted({it["nome"] for it in ITENS}))
     op_fase = "".join(f'<option value="{e(f)}">{e(f)}</option>' for f in FASES)
 
     bairros_html = []
@@ -381,12 +382,14 @@ def pagina_inicial():
     <h1>Lançamentos na planta em <mark>Praia Grande</mark></h1>
     <p class="hero__sub">Na planta, em obras e prontos para morar, com fluxo de pagamento completo e entrada a partir de {reais(ENTRADA_MIN)}. Filtre pelo que cabe no seu bolso.</p>
     <form class="busca" id="busca" role="search" aria-label="Filtrar lançamentos">
+      <label class="busca__nome">Nome do empreendimento<input type="search" name="nome" list="nomes-emp" placeholder="Digite o nome, ex.: Vertis" autocomplete="off"></label>
       <label>Bairro<select name="bairro"><option value="">Todos</option>{op_bairro}</select></label>
       <label>Dormitórios<select name="dorms"><option value="">Qualquer</option><option value="1">1 dormitório</option><option value="2">2 dormitórios</option><option value="3">3 dormitórios</option></select></label>
       <label>Entrada até<select name="entrada"><option value="">Qualquer</option><option value="35000">R$ 35 mil</option><option value="50000">R$ 50 mil</option><option value="75000">R$ 75 mil</option><option value="100000">R$ 100 mil</option><option value="150000">R$ 150 mil</option></select></label>
       <label>Entrega até<select name="entrega"><option value="">Qualquer</option>{op_ano}</select></label>
       <button class="botao" type="submit">Ver lançamentos</button>
     </form>
+    <datalist id="nomes-emp">{op_nomes}</datalist>
   </div>
 </section>
 
@@ -403,6 +406,7 @@ def pagina_inicial():
     <h2>Escolha seu <mark>empreendimento</mark></h2>
   </div>
   <div class="filtros" id="filtros">
+    <label class="filtros__nome">Nome do empreendimento<input type="search" name="nome" list="nomes-emp" placeholder="Digite o nome, ex.: Vertis" autocomplete="off"></label>
     <fieldset class="filtros__pagamento">
       <legend>Forma de pagamento</legend>
       <label class="pag"><input type="radio" name="pagamento" value="" checked><span>Todos <small>{n}</small></span></label>
@@ -416,7 +420,6 @@ def pagina_inicial():
       <label class="pag"><input type="radio" name="mar" value="frente"><span>Frente mar <small>{frente}</small></span></label>
       <p class="filtros__ajuda">Frente mar: prédios na Av. Presidente Castelo Branco ou em esquina com ela.</p>
     </fieldset>
-    <label class="filtros__nome">Nome do empreendimento<input type="search" name="nome" placeholder="Digite o nome, ex.: Vertis" autocomplete="off"></label>
     <label>Bairro<select name="bairro"><option value="">Todos</option>{op_bairro}</select></label>
     <label>Dormitórios<select name="dorms"><option value="">Qualquer</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
     <label>Entrada até<select name="entrada"><option value="">Qualquer</option><option value="35000">R$ 35 mil</option><option value="50000">R$ 50 mil</option><option value="75000">R$ 75 mil</option><option value="100000">R$ 100 mil</option><option value="150000">R$ 150 mil</option></select></label>

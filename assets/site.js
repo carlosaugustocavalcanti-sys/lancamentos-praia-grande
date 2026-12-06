@@ -75,7 +75,7 @@
     var busca = document.getElementById("busca");
     busca.addEventListener("submit", function (ev) {
       ev.preventDefault();
-      ["bairro", "dorms", "entrada", "entrega"].forEach(function (n) { sel(n).value = busca.querySelector('[name="' + n + '"]').value; });
+      ["nome", "bairro", "dorms", "entrada", "entrega"].forEach(function (n) { sel(n).value = busca.querySelector('[name="' + n + '"]').value; });
       aplicar();
       document.getElementById("lancamentos").scrollIntoView();
     });
