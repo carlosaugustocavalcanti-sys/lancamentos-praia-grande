@@ -117,6 +117,12 @@ def pagamento(it):
 
 for _it in ITENS:
     _it["pagamento"] = pagamento(_it)
+    _it["frente_mar"] = bool(re.search(r"castelo\s+branco", _it.get("endereco") or "", re.I))
+    _dm = _it["ficha"].get("Distância do mar", "")
+    if _it["frente_mar"]:
+        _it["ficha"]["Distância do mar"] = "Frente mar (Av. Pres. Castelo Branco)"
+    elif "frente" in _dm.lower():
+        del _it["ficha"]["Distância do mar"]
 
 # books e fotos da pasta de lançamentos do OneDrive (scripts/onedrive.py)
 for _it in ITENS:
@@ -137,10 +143,20 @@ def dorms(it):
     return sorted({int(n) for n in re.findall(r"\d", it["ficha"].get("Dormitórios", ""))})
 
 
+FRENTE_MAR = re.compile(r"castelo\s+branco", re.I)
+
+
+def frente_mar(it):
+    """Frente mar = endereço na Av. Presidente Castelo Branco ou em esquina com ela (regra do Carlos)."""
+    return bool(FRENTE_MAR.search(it.get("endereco") or ""))
+
+
 def distancia(it):
-    t = it["ficha"].get("Distância do mar", "")
-    if "Frente" in t or "frente" in it["chamada"]:
+    if frente_mar(it):
         return 0
+    t = it["ficha"].get("Distância do mar", "")
+    if "frente" in t.lower():  # a origem chama de frente mar, mas não fica na Castelo Branco
+        return 9999
     m = re.search(r"(\d[\d.]*)", t)
     return int(m.group(1).replace(".", "")) if m else 9999
 
@@ -295,7 +311,7 @@ def cartao(it, prefixo):
     attrs = {
         "bairro": it["bairro"], "dorms": ",".join(map(str, dorms(it))), "entrada": ent or it.get("preco_total") or 0,
         "mensal": m["valor"] if m else 0, "entrega": chave, "mar": distancia(it), "area": area_max(it),
-        "pagamento": " ".join(sorted(it["pagamento"])), "ordem": it.get("ordem", 999),
+        "pagamento": " ".join(sorted(it["pagamento"])), "frente": "1" if it["frente_mar"] else "0", "ordem": it.get("ordem", 999),
         "renda": it["valores"].get("Renda familiar necessária") or 0, "nome": re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", it["nome"].lower()).encode("ascii", "ignore").decode()) + " " + norm(it["nome"]), "fase": it["fase"],
     }
     data = " ".join(f'data-{k}="{e(v)}"' for k, v in attrs.items())
@@ -393,6 +409,12 @@ def pagina_inicial():
       <label class="pag"><input type="radio" name="pagamento" value="direto"><span>Financiamento direto <small>{n_direto}</small></span></label>
       <label class="pag"><input type="radio" name="pagamento" value="banco"><span>Financiamento bancário <small>{n_banco}</small></span></label>
       <p class="filtros__ajuda">Direto: você paga as parcelas à construtora, sem banco. Bancário: entrada e parcelas na obra, e o saldo financiado pelo banco depois das chaves.</p>
+    </fieldset>
+    <fieldset class="filtros__pagamento">
+      <legend>Localização</legend>
+      <label class="pag"><input type="radio" name="mar" value="" checked><span>Qualquer lugar <small>{n}</small></span></label>
+      <label class="pag"><input type="radio" name="mar" value="frente"><span>Frente mar <small>{frente}</small></span></label>
+      <p class="filtros__ajuda">Frente mar: prédios na Av. Presidente Castelo Branco ou em esquina com ela.</p>
     </fieldset>
     <label class="filtros__nome">Nome do empreendimento<input type="search" name="nome" placeholder="Digite o nome, ex.: Vertis" autocomplete="off"></label>
     <label>Bairro<select name="bairro"><option value="">Todos</option>{op_bairro}</select></label>

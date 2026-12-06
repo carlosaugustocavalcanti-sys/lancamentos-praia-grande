@@ -24,11 +24,13 @@
     var sel = function (n) { return filtros.querySelector('[name="' + n + '"]'); };
     var pag = function () { var r = filtros.querySelector('[name="pagamento"]:checked'); return r ? r.value : ""; };
     var marcarPag = function (v) { filtros.querySelectorAll('[name="pagamento"]').forEach(function (r) { r.checked = r.value === v; }); };
+    var mar = function () { var r = filtros.querySelector('[name="mar"]:checked'); return r ? r.value : ""; };
+    var marcarMar = function (v) { filtros.querySelectorAll('[name="mar"]').forEach(function (r) { r.checked = r.value === v; }); };
     var temPag = function (c, v) { return !v || (" " + c.dataset.pagamento + " ").indexOf(" " + v + " ") >= 0; };
 
     var aplicar = function () {
       var b = sel("bairro").value, d = sel("dorms").value, en = Number(sel("entrada").value || 0),
-          eg = sel("entrega").value, dir = pag(), ord = sel("ordem").value, fa = sel("fase").value, nm = normalizar(sel("nome").value);
+          eg = sel("entrega").value, dir = pag(), fm = mar(), ord = sel("ordem").value, fa = sel("fase").value, nm = normalizar(sel("nome").value);
       var visiveis = 0;
       cartoes.forEach(function (c) {
         var ok = (!b || c.dataset.bairro === b) &&
@@ -36,6 +38,7 @@
           (!en || Number(c.dataset.entrada) <= en) &&
           (!eg || c.dataset.entrega <= eg) &&
           temPag(c, dir) &&
+          (!fm || c.dataset.frente === "1") &&
           (!fa || c.dataset.fase === fa) &&
           (!nm || c.dataset.nome.indexOf(nm) >= 0);
         c.hidden = !ok;
@@ -57,13 +60,14 @@
       var q = new URLSearchParams();
       ["nome", "bairro", "dorms", "entrada", "entrega", "fase"].forEach(function (n) { if (sel(n).value) q.set(n, sel(n).value); });
       if (dir) q.set("pagamento", dir);
+      if (fm) q.set("mar", fm);
       if (ord !== "ordem") q.set("ordem", ord);
       history.replaceState(null, "", (q.toString() ? "?" + q : location.pathname) + location.hash);
     };
     filtros.addEventListener("change", aplicar);
     sel("nome").addEventListener("input", aplicar);
 
-    var limpar = function () { filtros.querySelectorAll("select").forEach(function (s) { s.selectedIndex = 0; }); sel("nome").value = ""; marcarPag(""); aplicar(); };
+    var limpar = function () { filtros.querySelectorAll("select").forEach(function (s) { s.selectedIndex = 0; }); sel("nome").value = ""; marcarPag(""); marcarMar(""); aplicar(); };
     document.getElementById("limpar").addEventListener("click", limpar);
     document.getElementById("limpar2").addEventListener("click", limpar);
 
@@ -90,6 +94,7 @@
     // links antigos usavam ?direto=1 (direto) e ?direto=0 (banco)
     var pv = params.get("pagamento") || { "1": "direto", "0": "banco" }[params.get("direto")];
     if (pv === "direto" || pv === "banco") { marcarPag(pv); veio = true; }
+    if (params.get("mar") === "frente") { marcarMar("frente"); veio = true; }
     if (veio) aplicar();
 
     /* ---------- Imóvel ideal ---------- */
