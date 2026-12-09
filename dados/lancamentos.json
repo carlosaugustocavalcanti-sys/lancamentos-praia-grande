@@ -1,5 +1,5 @@
 {
- "conferido_em": "2026-12-07T23:26:34+00:00",
+ "conferido_em": "2026-12-09T13:18:24+00:00",
  "lancamentos": [
   {
    "slug": "allure",
@@ -447,7 +447,7 @@
    "subtitulo": "Lançamento a 400 m do mar na Guilhermina, Praia Grande",
    "local": "Guilhermina, Praia Grande - SP · CEP 11702-140",
    "bairro": "Guilhermina",
-   "valores_atualizados_em": "30/10/2026",
+   "valores_atualizados_em": "08/12/2026",
    "ficha": {
     "Dormitórios": "2 dormitórios",
     "Área privativa": "78 a 89 m²",
@@ -457,27 +457,27 @@
     "Registro de incorporação": "R.01/248.447"
    },
    "valores_texto": {
-    "Entrada": "R$ 28.997",
-    "Mensais": "34 × R$ 2.659",
-    "Anuais": "2 × R$ 13.501",
-    "Chaves": "R$ 40.504",
-    "Saldo bancário": "R$ 490.810",
-    "Preço total anunciado": "R$ 675.075",
+    "Entrada": "R$ 32.500",
+    "Mensais": "24 × R$ 2.708",
+    "Anuais": "2 × R$ 14.625",
+    "Chaves": "R$ 42.250",
+    "Saldo bancário": "R$ 481.000",
+    "Preço total anunciado": "R$ 650.000",
     "Renda familiar necessária": "R$ 15.000 por mês"
    },
    "valores": {
-    "Entrada": 28997,
+    "Entrada": 32500,
     "Mensais": {
-     "qtd": 34,
-     "valor": 2659
+     "qtd": 24,
+     "valor": 2708
     },
     "Anuais": {
      "qtd": 2,
-     "valor": 13501
+     "valor": 14625
     },
-    "Chaves": 40504,
-    "Saldo bancário": 490810,
-    "Preço total anunciado": 675075,
+    "Chaves": 42250,
+    "Saldo bancário": 481000,
+    "Preço total anunciado": 650000,
     "Renda familiar necessária": 15000
    },
    "endereco": "Rua Canadá, 185",
@@ -486,7 +486,7 @@
     "lat": -24.0116554,
     "lng": -46.4304449
    },
-   "preco_total": 675075,
+   "preco_total": 650000,
    "publicado_em": "2026-01-05T20:46:46+00:00",
    "entrega_iso": "2028-12-01",
    "tipologias": [
@@ -500,25 +500,25 @@
     {
      "quando": "Na assinatura",
      "titulo": "Entrada",
-     "valor": "R$ 28.997",
+     "valor": "R$ 32.500",
      "detalhe": "Pagamento inicial para reservar a unidade."
     },
     {
      "quando": "Durante a obra",
-     "titulo": "34 parcelas mensais",
-     "valor": "R$ 2.659",
-     "detalhe": "R$ 90.406 ao longo da obra, mais 2 parcelas anuais de R$ 13.501."
+     "titulo": "24 parcelas mensais",
+     "valor": "R$ 2.708",
+     "detalhe": "R$ 64.992 ao longo da obra, mais 2 parcelas anuais de R$ 14.625."
     },
     {
      "quando": "Na entrega das chaves",
      "titulo": "Parcela das chaves",
-     "valor": "R$ 40.504",
+     "valor": "R$ 42.250",
      "detalhe": "Prevista para dezembro de 2028."
     },
     {
      "quando": "Após a entrega",
      "titulo": "Saldo bancário",
-     "valor": "R$ 490.810",
+     "valor": "R$ 481.000",
      "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
     }
    ],
@@ -562,11 +562,11 @@
     },
     {
      "pergunta": "Quanto custa um apartamento no Atlantic Square?",
-     "resposta": "A unidade de referência publicada custa R$ 675.075, com entrada de R$ 28.997. O valor muda conforme a unidade, o andar e a tabela vigente;"
+     "resposta": "A unidade de referência publicada custa R$ 650.000, com entrada de R$ 32.500. O valor muda conforme a unidade, o andar e a tabela vigente;"
     },
     {
      "pergunta": "Qual a entrada mínima do Atlantic Square e como fica o parcelamento?",
-     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 28.997, 34 parcelas mensais de R$ 2.659, 2 parcelas anuais de R$ 13.501, R$ 40.504 na entrega das chaves e saldo de R$ 490.810 por financiamento bancário. As condições podem mudar;"
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 32.500, 24 parcelas mensais de R$ 2.708, 2 parcelas anuais de R$ 14.625, R$ 42.250 na entrega das chaves e saldo de R$ 481.000 por financiamento bancário. As condições podem mudar;"
     },
     {
      "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Atlantic Square?",

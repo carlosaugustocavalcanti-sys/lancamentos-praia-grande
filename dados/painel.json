@@ -1,5 +1,5 @@
 {
- "conferido_em": "2026-12-07T23:26:35+00:00",
+ "conferido_em": "2026-12-09T13:18:25+00:00",
  "ja_na_murray": [
   "Allure",
   "Arcoli 4 - Torre I",
@@ -66374,7 +66374,7 @@
     "modalidade": "direto",
     "tabelas": {
      "lancamentos": "10/06/2026",
-     "frente-mar": "23/11/2026",
+     "frente-mar": "02/12/2026",
      "vista-mar": "Nova Home 24/09/2026"
     }
    },
@@ -77855,30 +77855,30 @@
    "subtitulo": "Lançamento no Caiçara, Praia Grande",
    "local": "Caiçara, Praia Grande - SP",
    "bairro": "Caiçara",
-   "valores_atualizados_em": "21/11/2026 (válida até 30/11/2026)",
+   "valores_atualizados_em": "05/12/2026 (válida até 31/12/2026)",
    "ficha": {
     "Dormitórios": "2 ou 3 dormitórios",
     "Área privativa": "71 a 179 m²",
     "Entrega prevista": "Agosto / 2027",
     "Construtora": "Plascom",
-    "Unidades disponíveis": "32"
+    "Unidades disponíveis": "33"
    },
    "valores_texto": {
-    "Entrada": "R$ 108.667",
-    "Mensais": "110 × R$ 2.927",
-    "Anuais": "9 × R$ 10.387",
+    "Entrada": "R$ 90.002",
+    "Mensais": "120 × R$ 2.839",
+    "Anuais": "10 × R$ 9.349",
     "Chaves": "R$ 115.060",
     "Preço total anunciado": "R$ 639.220"
    },
    "valores": {
-    "Entrada": 108667,
+    "Entrada": 90002,
     "Mensais": {
-     "qtd": 110,
-     "valor": 2927
+     "qtd": 120,
+     "valor": 2839
     },
     "Anuais": {
-     "qtd": 9,
-     "valor": 10387
+     "qtd": 10,
+     "valor": 9349
     },
     "Chaves": 115060,
     "Preço total anunciado": 639220
@@ -77894,7 +77894,7 @@
      "area": "71 a 145 m²",
      "vagas": "Sob consulta",
      "a_partir": "R$ 639.220",
-     "qtd": 30
+     "qtd": 31
     },
     {
      "tipologia": "3 dormitórios",
@@ -77915,14 +77915,14 @@
     {
      "quando": "Na assinatura",
      "titulo": "Entrada",
-     "valor": "R$ 108.667",
+     "valor": "R$ 90.002",
      "detalhe": "Pagamento inicial para reservar a unidade."
     },
     {
      "quando": "Durante a obra",
-     "titulo": "110 parcelas mensais",
-     "valor": "R$ 2.927",
-     "detalhe": "R$ 322.007 no total, mais 9 parcelas anuais de R$ 10.387."
+     "titulo": "120 parcelas mensais",
+     "valor": "R$ 2.839",
+     "detalhe": "R$ 340.673 no total, mais 10 parcelas anuais de R$ 9.349."
     },
     {
      "quando": "Na entrega das chaves",
@@ -77945,7 +77945,7 @@
      "texto": ""
     },
     {
-     "titulo": "Pagamento direto com a construtora: entrada + 110 mensais + 9 anuais",
+     "titulo": "Pagamento direto com a construtora: entrada + 120 mensais + 10 anuais",
      "texto": ""
     },
     {
@@ -77961,11 +77961,11 @@
     },
     {
      "pergunta": "Quanto custa um apartamento no Porto Marina?",
-     "resposta": "A unidade de referência custa R$ 639.220. Há 32 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
+     "resposta": "A unidade de referência custa R$ 639.220. Há 33 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
     },
     {
      "pergunta": "Qual a entrada do Porto Marina e como fica o parcelamento?",
-     "resposta": "No fluxo da unidade de referência: entrada de R$ 108.667, 110 parcelas mensais de R$ 2.927, 9 parcelas anuais de R$ 10.387, R$ 115.060 nas chaves, saldo direto com a construtora. As condições podem mudar."
+     "resposta": "No fluxo da unidade de referência: entrada de R$ 90.002, 120 parcelas mensais de R$ 2.839, 10 parcelas anuais de R$ 9.349, R$ 115.060 nas chaves, saldo direto com a construtora. As condições podem mudar."
     },
     {
      "pergunta": "Quando é a entrega do Porto Marina?",
@@ -77990,26 +77990,26 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 74.65,
       "valor": 639220.49,
-      "entrada": 108667.48,
+      "entrada": 90002.24,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 108667.48,
+       "entrada": 90002.24,
        "chaves": 115059.69,
-       "anualQtd": 9,
-       "anualVal": 10387.33,
-       "parcQtd": 110,
-       "parcVal": 2927.34
+       "anualQtd": 10,
+       "anualVal": 9348.6,
+       "parcQtd": 120,
+       "parcVal": 2838.94
       }
      },
-     "entrada": 108667,
+     "entrada": 90002,
      "mensais": [
-      110,
-      2927
+      120,
+      2839
      ],
      "periodicas": [
-      9,
-      10387,
+      10,
+      9349,
       "anuais"
      ],
      "chaves": 115060
@@ -78027,26 +78027,26 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 74.65,
       "valor": 643950.72,
-      "entrada": 109471.62,
+      "entrada": 90668.26,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 109471.62,
+       "entrada": 90668.26,
        "chaves": 115911.13,
-       "anualQtd": 9,
-       "anualVal": 10464.2,
-       "parcQtd": 110,
-       "parcVal": 2949
+       "anualQtd": 10,
+       "anualVal": 9417.78,
+       "parcQtd": 120,
+       "parcVal": 2859.95
       }
      },
-     "entrada": 109472,
+     "entrada": 90668,
      "mensais": [
-      110,
-      2949
+      120,
+      2860
      ],
      "periodicas": [
-      9,
-      10464,
+      10,
+      9418,
       "anuais"
      ],
      "chaves": 115911
@@ -78064,26 +78064,26 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 74.65,
       "valor": 648715.95,
-      "entrada": 110281.71,
+      "entrada": 91339.21,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 110281.71,
+       "entrada": 91339.21,
        "chaves": 116768.87,
-       "anualQtd": 9,
-       "anualVal": 10541.63,
-       "parcQtd": 110,
-       "parcVal": 2970.82
+       "anualQtd": 10,
+       "anualVal": 9487.47,
+       "parcQtd": 120,
+       "parcVal": 2881.11
       }
      },
-     "entrada": 110282,
+     "entrada": 91339,
      "mensais": [
-      110,
-      2971
+      120,
+      2881
      ],
      "periodicas": [
-      9,
-      10542,
+      10,
+      9487,
       "anuais"
      ],
      "chaves": 116769
@@ -78101,26 +78101,26 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 74.65,
       "valor": 653516.45,
-      "entrada": 111097.8,
+      "entrada": 92015.12,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 111097.8,
+       "entrada": 92015.12,
        "chaves": 117632.96,
-       "anualQtd": 9,
-       "anualVal": 10619.64,
-       "parcQtd": 110,
-       "parcVal": 2992.81
+       "anualQtd": 10,
+       "anualVal": 9557.68,
+       "parcQtd": 120,
+       "parcVal": 2902.43
       }
      },
-     "entrada": 111098,
+     "entrada": 92015,
      "mensais": [
-      110,
-      2993
+      120,
+      2902
      ],
      "periodicas": [
-      9,
-      10620,
+      10,
+      9558,
       "anuais"
      ],
      "chaves": 117633
@@ -78138,26 +78138,26 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 74.65,
       "valor": 658352.47,
-      "entrada": 111919.92,
+      "entrada": 92696.03,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 111919.92,
+       "entrada": 92696.03,
        "chaves": 118503.44,
-       "anualQtd": 9,
-       "anualVal": 10698.23,
-       "parcQtd": 110,
-       "parcVal": 3014.96
+       "anualQtd": 10,
+       "anualVal": 9628.4,
+       "parcQtd": 120,
+       "parcVal": 2923.91
       }
      },
-     "entrada": 111920,
+     "entrada": 92696,
      "mensais": [
-      110,
-      3015
+      120,
+      2924
      ],
      "periodicas": [
-      9,
-      10698,
+      10,
+      9628,
       "anuais"
      ],
      "chaves": 118503
@@ -78175,26 +78175,26 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 74.65,
       "valor": 668132.14,
-      "entrada": 113582.46,
+      "entrada": 94073.01,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 113582.46,
+       "entrada": 94073.01,
        "chaves": 120263.79,
-       "anualQtd": 9,
-       "anualVal": 10857.15,
-       "parcQtd": 110,
-       "parcVal": 3059.74
+       "anualQtd": 10,
+       "anualVal": 9771.43,
+       "parcQtd": 120,
+       "parcVal": 2967.34
       }
      },
-     "entrada": 113582,
+     "entrada": 94073,
      "mensais": [
-      110,
-      3060
+      120,
+      2967
      ],
      "periodicas": [
-      9,
-      10857,
+      10,
+      9771,
       "anuais"
      ],
      "chaves": 120264
@@ -78214,24 +78214,24 @@
       "valor": 670415.69,
       "entrada": 120674.82,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
        "entrada": 120674.82,
        "chaves": 120674.82,
-       "anualQtd": 9,
-       "anualVal": 10894.25,
-       "parcQtd": 110,
-       "parcVal": 3009.25
+       "anualQtd": 10,
+       "anualVal": 9804.83,
+       "parcQtd": 120,
+       "parcVal": 2758.48
       }
      },
      "entrada": 120675,
      "mensais": [
-      110,
-      3009
+      120,
+      2758
      ],
      "periodicas": [
-      9,
-      10894,
+      10,
+      9805,
       "anuais"
      ],
      "chaves": 120675
@@ -78251,24 +78251,24 @@
       "valor": 679922.13,
       "entrada": 122385.98,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
        "entrada": 122385.98,
        "chaves": 122385.98,
-       "anualQtd": 9,
-       "anualVal": 11048.73,
-       "parcQtd": 110,
-       "parcVal": 3051.92
+       "anualQtd": 10,
+       "anualVal": 9943.86,
+       "parcQtd": 120,
+       "parcVal": 2797.6
       }
      },
      "entrada": 122386,
      "mensais": [
-      110,
-      3052
+      120,
+      2798
      ],
      "periodicas": [
-      9,
-      11049,
+      10,
+      9944,
       "anuais"
      ],
      "chaves": 122386
@@ -78286,26 +78286,26 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 74.65,
       "valor": 688129.46,
-      "entrada": 116982.01,
+      "entrada": 96888.63,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 116982.01,
+       "entrada": 96888.63,
        "chaves": 123863.3,
-       "anualQtd": 9,
-       "anualVal": 11182.1,
-       "parcQtd": 110,
-       "parcVal": 3151.32
+       "anualQtd": 10,
+       "anualVal": 10063.89,
+       "parcQtd": 120,
+       "parcVal": 3056.15
       }
      },
-     "entrada": 116982,
+     "entrada": 96889,
      "mensais": [
-      110,
-      3151
+      120,
+      3056
      ],
      "periodicas": [
-      9,
-      11182,
+      10,
+      10064,
       "anuais"
      ],
      "chaves": 123863
@@ -78325,24 +78325,24 @@
       "valor": 689563.36,
       "entrada": 124121.41,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
        "entrada": 124121.41,
        "chaves": 124121.41,
-       "anualQtd": 9,
-       "anualVal": 11205.4,
-       "parcQtd": 110,
-       "parcVal": 3095.2
+       "anualQtd": 10,
+       "anualVal": 10084.86,
+       "parcQtd": 120,
+       "parcVal": 2837.27
       }
      },
      "entrada": 124121,
      "mensais": [
-      110,
-      3095
+      120,
+      2837
      ],
      "periodicas": [
-      9,
-      11205,
+      10,
+      10085,
       "anuais"
      ],
      "chaves": 124121
@@ -78362,24 +78362,24 @@
       "valor": 694435.13,
       "entrada": 124998.32,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
        "entrada": 124998.32,
        "chaves": 124998.32,
-       "anualQtd": 9,
-       "anualVal": 11284.57,
-       "parcQtd": 110,
-       "parcVal": 3117.07
+       "anualQtd": 10,
+       "anualVal": 10156.11,
+       "parcQtd": 120,
+       "parcVal": 2857.31
       }
      },
      "entrada": 124998,
      "mensais": [
-      110,
-      3117
+      120,
+      2857
      ],
      "periodicas": [
-      9,
-      11285,
+      10,
+      10156,
       "anuais"
      ],
      "chaves": 124998
@@ -78397,26 +78397,26 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 74.65,
       "valor": 698351.46,
-      "entrada": 110339.53,
+      "entrada": 98327.88,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 110339.53,
+       "entrada": 98327.88,
        "chaves": 125703.26,
-       "anualQtd": 9,
-       "anualVal": 11348.21,
-       "parcQtd": 110,
-       "parcVal": 3274.32
+       "anualQtd": 10,
+       "anualVal": 10213.39,
+       "parcQtd": 120,
+       "parcVal": 3101.55
       }
      },
-     "entrada": 110340,
+     "entrada": 98328,
      "mensais": [
-      110,
-      3274
+      120,
+      3102
      ],
      "periodicas": [
-      9,
-      11348,
+      10,
+      10213,
       "anuais"
      ],
      "chaves": 125703
@@ -78436,24 +78436,24 @@
       "valor": 699341.31,
       "entrada": 125881.44,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
        "entrada": 125881.44,
        "chaves": 125881.44,
-       "anualQtd": 9,
-       "anualVal": 11364.3,
-       "parcQtd": 110,
-       "parcVal": 3139.09
+       "anualQtd": 10,
+       "anualVal": 10227.87,
+       "parcQtd": 120,
+       "parcVal": 2877.5
       }
      },
      "entrada": 125881,
      "mensais": [
-      110,
-      3139
+      120,
+      2878
      ],
      "periodicas": [
-      9,
-      11364,
+      10,
+      10228,
       "anuais"
      ],
      "chaves": 125881
@@ -78473,24 +78473,24 @@
       "valor": 704282.16,
       "entrada": 126770.79,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
        "entrada": 126770.79,
        "chaves": 126770.79,
-       "anualQtd": 9,
-       "anualVal": 11444.59,
-       "parcQtd": 110,
-       "parcVal": 3161.27
+       "anualQtd": 10,
+       "anualVal": 10300.13,
+       "parcQtd": 120,
+       "parcVal": 2897.83
       }
      },
      "entrada": 126771,
      "mensais": [
-      110,
-      3161
+      120,
+      2898
      ],
      "periodicas": [
-      9,
-      11445,
+      10,
+      10300,
       "anuais"
      ],
      "chaves": 126771
@@ -78510,27 +78510,64 @@
       "valor": 714268.82,
       "entrada": 128568.39,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
        "entrada": 128568.39,
        "chaves": 128568.39,
-       "anualQtd": 9,
-       "anualVal": 11606.87,
-       "parcQtd": 110,
-       "parcVal": 3206.09
+       "anualQtd": 10,
+       "anualVal": 10446.18,
+       "parcQtd": 120,
+       "parcVal": 2938.92
       }
      },
      "entrada": 128568,
      "mensais": [
-      110,
-      3206
+      120,
+      2939
      ],
      "periodicas": [
-      9,
-      11607,
+      10,
+      10446,
       "anuais"
      ],
      "chaves": 128568
+    },
+    {
+     "unidade": "205",
+     "andar": 20,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 73.92,
+     "valor": 758987,
+     "card": {
+      "unidade": "205",
+      "dm": "2",
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 73.92,
+      "valor": 758987.36,
+      "entrada": 159387.35,
+      "fase": "lancamento",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
+      "fluxo": {
+       "entrada": 159387.35,
+       "chaves": 129027.85,
+       "anualQtd": 10,
+       "anualVal": 11100.19,
+       "parcQtd": 120,
+       "parcVal": 2996.42
+      }
+     },
+     "entrada": 159387,
+     "mensais": [
+      120,
+      2996
+     ],
+     "periodicas": [
+      10,
+      11100,
+      "anuais"
+     ],
+     "chaves": 129028
     },
     {
      "unidade": "93",
@@ -78545,29 +78582,29 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 70.72,
       "valor": 799000.88,
-      "entrada": 189363.21,
+      "entrada": 159800.18,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 189363.21,
-       "chaves": 141902.56,
-       "anualQtd": 9,
-       "anualVal": 12828.4,
-       "parcQtd": 110,
-       "parcVal": 3202.54
+       "entrada": 159800.18,
+       "chaves": 159800.18,
+       "anualQtd": 10,
+       "anualVal": 11545.56,
+       "parcQtd": 120,
+       "parcVal": 3032.87
       }
      },
-     "entrada": 189363,
+     "entrada": 159800,
      "mensais": [
-      110,
-      3203
+      120,
+      3033
      ],
      "periodicas": [
-      9,
-      12828,
+      10,
+      11546,
       "anuais"
      ],
-     "chaves": 141903
+     "chaves": 159800
     },
     {
      "unidade": "61",
@@ -78582,29 +78619,29 @@
       "tipologia": "2 suítes",
       "area": 86.75,
       "valor": 952527.81,
-      "entrada": 227654.15,
+      "entrada": 190505.56,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 227654.15,
-       "chaves": 162882.25,
-       "anualQtd": 9,
-       "anualVal": 14721.85,
-       "parcQtd": 110,
-       "parcVal": 3904.5
+       "entrada": 190505.56,
+       "chaves": 180980.28,
+       "anualQtd": 10,
+       "anualVal": 13249.66,
+       "parcQtd": 120,
+       "parcVal": 3737.88
       }
      },
-     "entrada": 227654,
+     "entrada": 190506,
      "mensais": [
-      110,
-      3904
+      120,
+      3738
      ],
      "periodicas": [
-      9,
-      14722,
+      10,
+      13250,
       "anuais"
      ],
-     "chaves": 162882
+     "chaves": 180980
     },
     {
      "unidade": "71",
@@ -78619,29 +78656,29 @@
       "tipologia": "2 suítes",
       "area": 86.75,
       "valor": 958052.47,
-      "entrada": 228974.54,
+      "entrada": 191610.49,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 228974.54,
-       "chaves": 163826.97,
-       "anualQtd": 9,
-       "anualVal": 14807.23,
-       "parcQtd": 110,
-       "parcVal": 3927.14
+       "entrada": 191610.49,
+       "chaves": 182029.97,
+       "anualQtd": 10,
+       "anualVal": 13326.51,
+       "parcQtd": 120,
+       "parcVal": 3759.56
       }
      },
-     "entrada": 228975,
+     "entrada": 191610,
      "mensais": [
-      110,
-      3927
+      120,
+      3760
      ],
      "periodicas": [
-      9,
-      14807,
+      10,
+      13327,
       "anuais"
      ],
-     "chaves": 163827
+     "chaves": 182030
     },
     {
      "unidade": "203",
@@ -78657,31 +78694,31 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 99.22,
       "valor": 1087722.18,
-      "entrada": 257790.16,
+      "entrada": 217544.44,
       "vista": "Frente mar",
       "vistaMar": true,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 257790.16,
-       "chaves": 193179.46,
-       "anualQtd": 9,
-       "anualVal": 17463.98,
-       "parcQtd": 110,
-       "parcVal": 4359.79
+       "entrada": 217544.44,
+       "chaves": 217544.44,
+       "anualQtd": 10,
+       "anualVal": 15717.59,
+       "parcQtd": 120,
+       "parcVal": 4128.81
       }
      },
-     "entrada": 257790,
+     "entrada": 217544,
      "mensais": [
-      110,
-      4360
+      120,
+      4129
      ],
      "periodicas": [
-      9,
-      17464,
+      10,
+      15718,
       "anuais"
      ],
-     "chaves": 193179
+     "chaves": 217544
     },
     {
      "unidade": "151",
@@ -78696,29 +78733,29 @@
       "tipologia": "2 suítes",
       "area": 86.75,
       "valor": 1090512.4,
-      "entrada": 260632.46,
+      "entrada": 218102.48,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 260632.46,
-       "chaves": 186477.62,
-       "anualQtd": 9,
-       "anualVal": 16854.47,
-       "parcQtd": 110,
-       "parcVal": 4470.11
+       "entrada": 218102.48,
+       "chaves": 207197.36,
+       "anualQtd": 10,
+       "anualVal": 15169.03,
+       "parcQtd": 120,
+       "parcVal": 4279.35
       }
      },
-     "entrada": 260632,
+     "entrada": 218102,
      "mensais": [
-      110,
-      4470
+      120,
+      4279
      ],
      "periodicas": [
-      9,
-      16854,
+      10,
+      15169,
       "anuais"
      ],
-     "chaves": 186478
+     "chaves": 207197
     },
     {
      "unidade": "213",
@@ -78733,29 +78770,29 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 99.22,
       "valor": 1094449.74,
-      "entrada": 259384.59,
+      "entrada": 218889.95,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 259384.59,
-       "chaves": 194374.27,
-       "anualQtd": 9,
-       "anualVal": 17572,
-       "parcQtd": 110,
-       "parcVal": 4386.75
+       "entrada": 218889.95,
+       "chaves": 218889.95,
+       "anualQtd": 10,
+       "anualVal": 15814.8,
+       "parcQtd": 120,
+       "parcVal": 4154.35
       }
      },
-     "entrada": 259385,
+     "entrada": 218890,
      "mensais": [
-      110,
-      4387
+      120,
+      4154
      ],
      "periodicas": [
-      9,
-      17572,
+      10,
+      15815,
       "anuais"
      ],
-     "chaves": 194374
+     "chaves": 218890
     },
     {
      "unidade": "161",
@@ -78770,29 +78807,29 @@
       "tipologia": "2 suítes",
       "area": 86.75,
       "valor": 1096837.37,
-      "entrada": 262144.13,
+      "entrada": 219367.47,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 262144.13,
-       "chaves": 187559.19,
-       "anualQtd": 9,
-       "anualVal": 16952.23,
-       "parcQtd": 110,
-       "parcVal": 4496.04
+       "entrada": 219367.47,
+       "chaves": 208399.1,
+       "anualQtd": 10,
+       "anualVal": 15257.01,
+       "parcQtd": 120,
+       "parcVal": 4304.17
       }
      },
-     "entrada": 262144,
+     "entrada": 219367,
      "mensais": [
-      110,
-      4496
+      120,
+      4304
      ],
      "periodicas": [
-      9,
-      16952,
+      10,
+      15257,
       "anuais"
      ],
-     "chaves": 187559
+     "chaves": 208399
     },
     {
      "unidade": "171",
@@ -78807,29 +78844,29 @@
       "tipologia": "2 suítes",
       "area": 86.75,
       "valor": 1103199.02,
-      "entrada": 263664.57,
+      "entrada": 220639.8,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 263664.57,
-       "chaves": 188647.03,
-       "anualQtd": 9,
-       "anualVal": 17050.55,
-       "parcQtd": 110,
-       "parcVal": 4522.11
+       "entrada": 220639.8,
+       "chaves": 209607.81,
+       "anualQtd": 10,
+       "anualVal": 15345.5,
+       "parcQtd": 120,
+       "parcVal": 4329.14
       }
      },
-     "entrada": 263665,
+     "entrada": 220640,
      "mensais": [
-      110,
-      4522
+      120,
+      4329
      ],
      "periodicas": [
-      9,
-      17051,
+      10,
+      15346,
       "anuais"
      ],
-     "chaves": 188647
+     "chaves": 209608
     },
     {
      "unidade": "181",
@@ -78844,29 +78881,29 @@
       "tipologia": "2 suítes",
       "area": 86.75,
       "valor": 1109597.58,
-      "entrada": 265193.82,
+      "entrada": 221919.52,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 265193.82,
-       "chaves": 189741.19,
-       "anualQtd": 9,
-       "anualVal": 17149.45,
-       "parcQtd": 110,
-       "parcVal": 4548.34
+       "entrada": 221919.52,
+       "chaves": 210823.54,
+       "anualQtd": 10,
+       "anualVal": 15434.5,
+       "parcQtd": 120,
+       "parcVal": 4354.25
       }
      },
-     "entrada": 265194,
+     "entrada": 221920,
      "mensais": [
-      110,
-      4548
+      120,
+      4354
      ],
      "periodicas": [
-      9,
-      17149,
+      10,
+      15434,
       "anuais"
      ],
-     "chaves": 189741
+     "chaves": 210824
     },
     {
      "unidade": "191",
@@ -78881,29 +78918,29 @@
       "tipologia": "2 suítes",
       "area": 86.75,
       "valor": 1116033.25,
-      "entrada": 266731.95,
+      "entrada": 223206.65,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 266731.95,
-       "chaves": 190841.68,
-       "anualQtd": 9,
-       "anualVal": 17248.91,
-       "parcQtd": 110,
-       "parcVal": 4574.72
+       "entrada": 223206.65,
+       "chaves": 212046.32,
+       "anualQtd": 10,
+       "anualVal": 15524.02,
+       "parcQtd": 120,
+       "parcVal": 4379.5
       }
      },
-     "entrada": 266732,
+     "entrada": 223207,
      "mensais": [
-      110,
-      4575
+      120,
+      4380
      ],
      "periodicas": [
-      9,
-      17249,
+      10,
+      15524,
       "anuais"
      ],
-     "chaves": 190842
+     "chaves": 212046
     },
     {
      "unidade": "201",
@@ -78918,29 +78955,29 @@
       "tipologia": "2 suítes",
       "area": 86.75,
       "valor": 1122506.24,
-      "entrada": 268278.99,
+      "entrada": 224501.25,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 268278.99,
-       "chaves": 191948.57,
-       "anualQtd": 9,
-       "anualVal": 17348.96,
-       "parcQtd": 110,
-       "parcVal": 4601.26
+       "entrada": 224501.25,
+       "chaves": 213276.19,
+       "anualQtd": 10,
+       "anualVal": 15614.06,
+       "parcQtd": 120,
+       "parcVal": 4404.9
       }
      },
-     "entrada": 268279,
+     "entrada": 224501,
      "mensais": [
-      110,
-      4601
+      120,
+      4405
      ],
      "periodicas": [
-      9,
-      17349,
+      10,
+      15614,
       "anuais"
      ],
-     "chaves": 191949
+     "chaves": 213276
     },
     {
      "unidade": "162",
@@ -78955,29 +78992,29 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 91.22,
       "valor": 1153407.18,
-      "entrada": 275664.32,
+      "entrada": 253749.58,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 275664.32,
-       "chaves": 197232.63,
-       "anualQtd": 9,
-       "anualVal": 17826.55,
-       "parcQtd": 110,
-       "parcVal": 4727.92
+       "entrada": 253749.58,
+       "chaves": 207613.29,
+       "anualQtd": 10,
+       "anualVal": 16043.89,
+       "parcQtd": 120,
+       "parcVal": 4430.04
       }
      },
-     "entrada": 275664,
+     "entrada": 253750,
      "mensais": [
-      110,
-      4728
+      120,
+      4430
      ],
      "periodicas": [
-      9,
-      17827,
+      10,
+      16044,
       "anuais"
      ],
-     "chaves": 197233
+     "chaves": 207613
     },
     {
      "unidade": "172",
@@ -78992,29 +79029,29 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 91.22,
       "valor": 1160327.63,
-      "entrada": 277318.3,
+      "entrada": 255272.08,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 277318.3,
-       "chaves": 198416.02,
-       "anualQtd": 9,
-       "anualVal": 17933.51,
-       "parcQtd": 110,
-       "parcVal": 4756.29
+       "entrada": 255272.08,
+       "chaves": 208858.97,
+       "anualQtd": 10,
+       "anualVal": 16140.16,
+       "parcQtd": 120,
+       "parcVal": 4456.63
       }
      },
-     "entrada": 277318,
+     "entrada": 255272,
      "mensais": [
-      110,
-      4756
+      120,
+      4457
      ],
      "periodicas": [
-      9,
-      17934,
+      10,
+      16140,
       "anuais"
      ],
-     "chaves": 198416
+     "chaves": 208859
     },
     {
      "unidade": "212",
@@ -79029,29 +79066,29 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 91.22,
       "valor": 1188427.12,
-      "entrada": 284034.08,
+      "entrada": 261453.97,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 284034.08,
-       "chaves": 203221.04,
-       "anualQtd": 9,
-       "anualVal": 18367.8,
-       "parcQtd": 110,
-       "parcVal": 4871.47
+       "entrada": 261453.97,
+       "chaves": 213916.88,
+       "anualQtd": 10,
+       "anualVal": 16531.02,
+       "parcQtd": 120,
+       "parcVal": 4564.55
       }
      },
-     "entrada": 284034,
+     "entrada": 261454,
      "mensais": [
-      110,
-      4871
+      120,
+      4565
      ],
      "periodicas": [
-      9,
-      18368,
+      10,
+      16531,
       "anuais"
      ],
-     "chaves": 203221
+     "chaves": 213917
     },
     {
      "unidade": "193",
@@ -79059,36 +79096,36 @@
      "tipologia": "2 dorms (1 suíte)",
      "dm": "2",
      "area": 144.79,
-     "valor": 1487717,
+     "valor": 1433421,
      "card": {
       "unidade": "193",
       "dm": "2",
       "tipologia": "2 dorms (1 suíte)",
       "area": 144.79,
-      "valor": 1487717.25,
-      "entrada": 352588.99,
+      "valor": 1433421,
+      "entrada": 286684.2,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 352588.99,
-       "chaves": 264218.58,
-       "anualQtd": 9,
-       "anualVal": 23886.13,
-       "parcQtd": 110,
-       "parcVal": 5963.04
+       "entrada": 286684.2,
+       "chaves": 286684.2,
+       "anualQtd": 10,
+       "anualVal": 20712.93,
+       "parcQtd": 120,
+       "parcVal": 5441.03
       }
      },
-     "entrada": 352589,
+     "entrada": 286684,
      "mensais": [
-      110,
-      5963
+      120,
+      5441
      ],
      "periodicas": [
-      9,
-      23886,
+      10,
+      20713,
       "anuais"
      ],
-     "chaves": 264219
+     "chaves": 286684
     },
     {
      "unidade": "222",
@@ -79102,29 +79139,29 @@
       "tipologia": "Cobertura",
       "area": 144.93,
       "valor": 2898600,
-      "entrada": 692765.4,
+      "entrada": 579720,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 692765.4,
-       "chaves": 495660.6,
-       "anualQtd": 9,
-       "anualVal": 44799.47,
-       "parcQtd": 110,
-       "parcVal": 11881.62
+       "entrada": 579720,
+       "chaves": 579720,
+       "anualQtd": 10,
+       "anualVal": 40319.53,
+       "parcQtd": 120,
+       "parcVal": 11133.04
       }
      },
-     "entrada": 692765,
+     "entrada": 579720,
      "mensais": [
-      110,
-      11882
+      120,
+      11133
      ],
      "periodicas": [
-      9,
-      44799,
+      10,
+      40320,
       "anuais"
      ],
-     "chaves": 495661
+     "chaves": 579720
     },
     {
      "unidade": "223",
@@ -79139,32 +79176,32 @@
       "tipologia": "Cobertura duplex · 3 dorms (3 suítes)",
       "area": 179.23,
       "valor": 3584600,
-      "entrada": 849550.2,
+      "entrada": 716920,
       "fase": "lancamento",
-      "tabela": "21/11/2026 (válida até 30/11/2026)",
+      "tabela": "05/12/2026 (válida até 31/12/2026)",
       "fluxo": {
-       "entrada": 849550.2,
-       "chaves": 636624.96,
-       "anualQtd": 9,
-       "anualVal": 57552.74,
-       "parcQtd": 110,
-       "parcVal": 14367.73
+       "entrada": 716920,
+       "chaves": 716920,
+       "anualQtd": 10,
+       "anualVal": 51797.47,
+       "parcQtd": 120,
+       "parcVal": 13606.54
       }
      },
-     "entrada": 849550,
+     "entrada": 716920,
      "mensais": [
-      110,
-      14368
+      120,
+      13607
      ],
      "periodicas": [
-      9,
-      57553,
+      10,
+      51797,
       "anuais"
      ],
-     "chaves": 636625
+     "chaves": 716920
     }
    ],
-   "unidades_tabela": "21/11/2026 (válida até 30/11/2026)",
+   "unidades_tabela": "05/12/2026 (válida até 31/12/2026)",
    "card_predio": {
     "bairro": "Caiçara",
     "cidade": "Praia Grande",
@@ -79184,11 +79221,11 @@
     "diferenciais": [
      "Frente para o mar",
      "Lazer completo com 17 itens (sauna, quadra, espaço pet, espaço gourmet)",
-     "Pagamento direto com a construtora: entrada + 110 mensais + 9 anuais"
+     "Pagamento direto com a construtora: entrada + 120 mensais + 10 anuais"
     ],
     "modalidade": "direto",
     "tabelas": {
-     "lancamentos": "21/11/2026 (válida até 30/11/2026)",
+     "lancamentos": "05/12/2026 (válida até 31/12/2026)",
      "site-lesan": "29/10/2026"
     }
    },
