@@ -1,5 +1,5 @@
 {
- "conferido_em": "2026-12-09T13:20:57+00:00",
+ "conferido_em": "2026-12-11T02:57:30+00:00",
  "ja_na_murray": [
   "Allure",
   "Arcoli 4 - Torre I",
@@ -126,807 +126,472 @@
   ],
   "arcoli-4": [
    {
-    "unidade": "34",
-    "andar": 3,
-    "tipologia": "2 dorm",
-    "dm": "2",
-    "area": 77.88,
-    "valor": 500200,
-    "predio": "Torre I",
-    "card": {
-     "unidade": "34",
-     "dm": "2",
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 500200,
-     "entrada": 30000,
-     "financ": 449800,
-     "parcela": 5326.34,
-     "renda": 17800,
-     "fase": "pronto",
-     "tabela": "12/11/2026",
-     "fluxo": {
-      "entrada": 30000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 6800
-     }
-    },
-    "entrada": 30000,
-    "mensais": [
-     3,
-     6800
-    ],
-    "saldo": 449800
-   },
-   {
-    "unidade": "34",
-    "andar": 3,
-    "tipologia": "2 dorm",
-    "dm": "2",
-    "area": 77.88,
-    "valor": 500200,
-    "predio": "Torre Ii",
-    "card": {
-     "unidade": "34",
-     "dm": "2",
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 500200,
-     "entrada": 30000,
-     "financ": 449800,
-     "parcela": 5326.34,
-     "renda": 17800,
-     "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 30000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 6800
-     }
-    },
-    "entrada": 30000,
-    "mensais": [
-     3,
-     6800
-    ],
-    "saldo": 449800
-   },
-   {
-    "unidade": "44",
-    "andar": 4,
-    "tipologia": "2 dorm",
-    "dm": "2",
-    "area": 77.88,
-    "valor": 505600,
-    "predio": "Torre I",
-    "card": {
-     "unidade": "44",
-     "dm": "2",
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 505600,
-     "entrada": 31000,
-     "financ": 453900,
-     "parcela": 5374.67,
-     "renda": 18000,
-     "fase": "pronto",
-     "tabela": "12/11/2026",
-     "fluxo": {
-      "entrada": 31000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 6900
-     }
-    },
-    "entrada": 31000,
-    "mensais": [
-     3,
-     6900
-    ],
-    "saldo": 453900
-   },
-   {
-    "unidade": "54",
-    "andar": 5,
-    "tipologia": "2 dorm",
-    "dm": "2",
-    "area": 77.88,
-    "valor": 510200,
-    "predio": "Torre Ii",
-    "card": {
-     "unidade": "54",
-     "dm": "2",
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 510200,
-     "entrada": 32000,
-     "financ": 457200,
-     "parcela": 5413.56,
-     "renda": 18100,
-     "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 32000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7000
-     }
-    },
-    "entrada": 32000,
-    "mensais": [
-     3,
-     7000
-    ],
-    "saldo": 457200
-   },
-   {
-    "unidade": "23",
-    "andar": 2,
+    "unidade": "93",
+    "andar": 9,
     "tipologia": "2 dorm",
     "dm": "2",
     "area": 76.37,
-    "valor": 517500,
+    "valor": 510000,
     "predio": "Torre I",
     "card": {
-     "unidade": "23",
+     "unidade": "93",
      "dm": "2",
      "tipologia": "2 dorm",
      "area": 76.37,
-     "valor": 517500,
-     "entrada": 30000,
-     "financ": 460500,
-     "parcela": 5452.45,
-     "renda": 18200,
+     "valor": 510000,
      "fase": "pronto",
-     "tabela": "12/11/2026",
-     "fluxo": {
-      "entrada": 30000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 9000
-     }
-    },
-    "entrada": 30000,
-    "mensais": [
-     3,
-     9000
-    ],
-    "saldo": 460500
+     "tabela": "03/12/2026"
+    }
    },
    {
-    "unidade": "23",
-    "andar": 2,
+    "unidade": "103",
+    "andar": 10,
     "tipologia": "2 dorm",
     "dm": "2",
     "area": 76.37,
-    "valor": 517600,
-    "predio": "Torre Ii",
+    "valor": 510000,
+    "predio": "Torre I",
     "card": {
-     "unidade": "23",
+     "unidade": "103",
      "dm": "2",
      "tipologia": "2 dorm",
      "area": 76.37,
-     "valor": 517600,
-     "entrada": 30000,
-     "financ": 460600,
-     "parcela": 5453.63,
-     "renda": 18200,
+     "valor": 510000,
      "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 30000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 9000
-     }
-    },
-    "entrada": 30000,
-    "mensais": [
-     3,
-     9000
-    ],
-    "saldo": 460600
+     "tabela": "03/12/2026"
+    }
    },
    {
-    "unidade": "66",
-    "andar": 6,
+    "unidade": "113",
+    "andar": 11,
     "tipologia": "2 dorm",
     "dm": "2",
-    "area": 67.45,
-    "valor": 520600,
-    "predio": "Torre Ii",
-    "card": {
-     "unidade": "66",
-     "dm": "2",
-     "tipologia": "2 dorm",
-     "area": 67.45,
-     "valor": 520600,
-     "entrada": 33000,
-     "financ": 466600,
-     "parcela": 5524.35,
-     "renda": 18500,
-     "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 33000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7000
-     }
-    },
-    "entrada": 33000,
-    "mensais": [
-     3,
-     7000
-    ],
-    "saldo": 466600
-   },
-   {
-    "unidade": "74",
-    "andar": 7,
-    "tipologia": "2 dorm",
-    "dm": "2",
-    "area": 77.88,
-    "valor": 524600,
-    "predio": "Torre Ii",
-    "card": {
-     "unidade": "74",
-     "dm": "2",
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 524600,
-     "entrada": 35000,
-     "financ": 465600,
-     "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 35000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8000
-     }
-    },
-    "entrada": 35000,
-    "mensais": [
-     3,
-     8000
-    ],
-    "saldo": 465600
-   },
-   {
-    "unidade": "35",
-    "andar": 3,
-    "tipologia": "2 dorm",
-    "dm": "2",
-    "area": 77.88,
-    "valor": 525000,
-    "predio": "Torre Ii",
-    "card": {
-     "unidade": "35",
-     "dm": "2",
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 525000,
-     "entrada": 31000,
-     "financ": 472400,
-     "parcela": 5592.71,
-     "renda": 18700,
-     "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 31000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7200
-     }
-    },
-    "entrada": 31000,
-    "mensais": [
-     3,
-     7200
-    ],
-    "saldo": 472400
-   },
-   {
-    "unidade": "26",
-    "andar": 2,
-    "tipologia": "2 dorm",
-    "dm": "2",
-    "area": 67.45,
-    "valor": 528800,
+    "area": 76.37,
+    "valor": 510000,
     "predio": "Torre I",
     "card": {
-     "unidade": "26",
+     "unidade": "113",
      "dm": "2",
      "tipologia": "2 dorm",
-     "area": 67.45,
-     "valor": 528800,
-     "entrada": 35000,
-     "financ": 467400,
-     "parcela": 5533.78,
-     "renda": 18500,
+     "area": 76.37,
+     "valor": 510000,
      "fase": "pronto",
-     "tabela": "12/11/2026",
-     "fluxo": {
-      "entrada": 35000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8800
-     }
-    },
-    "entrada": 35000,
-    "mensais": [
-     3,
-     8800
-    ],
-    "saldo": 467400
+     "tabela": "03/12/2026"
+    }
    },
    {
-    "unidade": "26",
-    "andar": 2,
+    "unidade": "103",
+    "andar": 10,
     "tipologia": "2 dorm",
     "dm": "2",
-    "area": 67.45,
-    "valor": 528800,
+    "area": 76.37,
+    "valor": 510000,
     "predio": "Torre Ii",
     "card": {
-     "unidade": "26",
+     "unidade": "103",
      "dm": "2",
      "tipologia": "2 dorm",
-     "area": 67.45,
-     "valor": 528800,
-     "entrada": 35000,
-     "financ": 467400,
-     "parcela": 5533.78,
-     "renda": 18500,
+     "area": 76.37,
+     "valor": 510000,
      "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 35000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8800
-     }
-    },
-    "entrada": 35000,
-    "mensais": [
-     3,
-     8800
-    ],
-    "saldo": 467400
+     "tabela": "03/12/2026"
+    }
    },
    {
-    "unidade": "45",
-    "andar": 4,
+    "unidade": "113",
+    "andar": 11,
+    "tipologia": "2 dorm",
+    "dm": "2",
+    "area": 76.37,
+    "valor": 510000,
+    "predio": "Torre Ii",
+    "card": {
+     "unidade": "113",
+     "dm": "2",
+     "tipologia": "2 dorm",
+     "area": 76.37,
+     "valor": 510000,
+     "fase": "pronto",
+     "tabela": "03/12/2026"
+    }
+   },
+   {
+    "unidade": "104",
+    "andar": 10,
     "tipologia": "2 dorm",
     "dm": "2",
     "area": 77.88,
-    "valor": 530500,
-    "predio": "Torre Ii",
-    "card": {
-     "unidade": "45",
-     "dm": "2",
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 530500,
-     "entrada": 32000,
-     "financ": 476000,
-     "parcela": 5635.14,
-     "renda": 18800,
-     "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 32000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7500
-     }
-    },
-    "entrada": 32000,
-    "mensais": [
-     3,
-     7500
-    ],
-    "saldo": 476000
-   },
-   {
-    "unidade": "76",
-    "andar": 7,
-    "tipologia": "2 dorm",
-    "dm": "2",
-    "area": 67.45,
-    "valor": 530800,
-    "predio": "Torre Ii",
-    "card": {
-     "unidade": "76",
-     "dm": "2",
-     "tipologia": "2 dorm",
-     "area": 67.45,
-     "valor": 530800,
-     "entrada": 34000,
-     "financ": 474000,
-     "parcela": 5611.56,
-     "renda": 18800,
-     "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 34000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7600
-     }
-    },
-    "entrada": 34000,
-    "mensais": [
-     3,
-     7600
-    ],
-    "saldo": 474000
-   },
-   {
-    "unidade": "55",
-    "andar": 5,
-    "tipologia": "2 dorm",
-    "dm": "2",
-    "area": 77.88,
-    "valor": 535800,
-    "predio": "Torre Ii",
-    "card": {
-     "unidade": "55",
-     "dm": "2",
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 535800,
-     "entrada": 32000,
-     "financ": 480400,
-     "parcela": 5686.99,
-     "renda": 19000,
-     "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 32000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7800
-     }
-    },
-    "entrada": 32000,
-    "mensais": [
-     3,
-     7800
-    ],
-    "saldo": 480400
-   },
-   {
-    "unidade": "24",
-    "andar": 2,
-    "tipologia": "2 dorm",
-    "dm": "2",
-    "area": 77.88,
-    "valor": 539900,
+    "valor": 515000,
     "predio": "Torre I",
     "card": {
-     "unidade": "24",
+     "unidade": "104",
      "dm": "2",
      "tipologia": "2 dorm",
      "area": 77.88,
-     "valor": 539900,
-     "entrada": 35000,
-     "financ": 478500,
-     "parcela": 5664.6,
-     "renda": 18900,
+     "valor": 515000,
      "fase": "pronto",
-     "tabela": "12/11/2026",
-     "fluxo": {
-      "entrada": 35000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8800
-     }
-    },
-    "entrada": 35000,
-    "mensais": [
-     3,
-     8800
-    ],
-    "saldo": 478500
+     "tabela": "03/12/2026"
+    }
    },
    {
-    "unidade": "24",
-    "andar": 2,
+    "unidade": "104",
+    "andar": 10,
     "tipologia": "2 dorm",
     "dm": "2",
     "area": 77.88,
-    "valor": 539900,
+    "valor": 515000,
     "predio": "Torre Ii",
     "card": {
-     "unidade": "24",
+     "unidade": "104",
      "dm": "2",
      "tipologia": "2 dorm",
      "area": 77.88,
-     "valor": 539900,
-     "entrada": 35000,
-     "financ": 478500,
-     "parcela": 5664.6,
-     "renda": 18900,
+     "valor": 515000,
      "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 35000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8800
-     }
-    },
-    "entrada": 35000,
-    "mensais": [
-     3,
-     8800
-    ],
-    "saldo": 478500
+     "tabela": "03/12/2026"
+    }
    },
    {
-    "unidade": "25",
-    "andar": 2,
+    "unidade": "114",
+    "andar": 11,
     "tipologia": "2 dorm",
     "dm": "2",
     "area": 77.88,
-    "valor": 539900,
+    "valor": 515000,
     "predio": "Torre Ii",
     "card": {
-     "unidade": "25",
+     "unidade": "114",
      "dm": "2",
      "tipologia": "2 dorm",
      "area": 77.88,
-     "valor": 539900,
-     "entrada": 35000,
-     "financ": 478500,
-     "parcela": 5664.6,
-     "renda": 18900,
+     "valor": 515000,
      "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 35000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8800
-     }
-    },
-    "entrada": 35000,
-    "mensais": [
-     3,
-     8800
-    ],
-    "saldo": 478500
+     "tabela": "03/12/2026"
+    }
    },
    {
-    "unidade": "65",
-    "andar": 6,
+    "unidade": "95",
+    "andar": 9,
     "tipologia": "2 dorm",
     "dm": "2",
     "area": 77.88,
-    "valor": 540900,
-    "predio": "Torre Ii",
+    "valor": 540000,
+    "predio": "Torre I",
     "card": {
-     "unidade": "65",
+     "unidade": "95",
      "dm": "2",
      "tipologia": "2 dorm",
      "area": 77.88,
-     "valor": 540900,
-     "entrada": 33000,
-     "financ": 484200,
-     "parcela": 5731.78,
-     "renda": 19200,
+     "valor": 540000,
      "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 33000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7900
-     }
-    },
-    "entrada": 33000,
-    "mensais": [
-     3,
-     7900
-    ],
-    "saldo": 484200
+     "tabela": "03/12/2026"
+    }
    },
    {
-    "unidade": "86",
-    "andar": 8,
+    "unidade": "96",
+    "andar": 9,
     "tipologia": "2 dorm",
     "dm": "2",
     "area": 67.45,
-    "valor": 540900,
-    "predio": "Torre Ii",
+    "valor": 540000,
+    "predio": "Torre I",
     "card": {
-     "unidade": "86",
+     "unidade": "96",
      "dm": "2",
      "tipologia": "2 dorm",
      "area": 67.45,
-     "valor": 540900,
-     "entrada": 35000,
-     "financ": 482200,
-     "parcela": 5708.21,
-     "renda": 19100,
+     "valor": 540000,
      "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 35000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7900
-     }
-    },
-    "entrada": 35000,
-    "mensais": [
-     3,
-     7900
-    ],
-    "saldo": 482200
+     "tabela": "03/12/2026"
+    }
    },
    {
-    "unidade": "75",
-    "andar": 7,
+    "unidade": "105",
+    "andar": 10,
     "tipologia": "2 dorm",
     "dm": "2",
     "area": 77.88,
-    "valor": 545500,
-    "predio": "Torre Ii",
+    "valor": 540000,
+    "predio": "Torre I",
     "card": {
-     "unidade": "75",
+     "unidade": "105",
      "dm": "2",
      "tipologia": "2 dorm",
      "area": 77.88,
-     "valor": 545500,
-     "entrada": 34000,
-     "financ": 487500,
-     "parcela": 5770.68,
-     "renda": 19300,
+     "valor": 540000,
      "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 34000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8000
-     }
-    },
-    "entrada": 34000,
-    "mensais": [
-     3,
-     8000
-    ],
-    "saldo": 487500
+     "tabela": "03/12/2026"
+    }
    },
    {
-    "unidade": "61",
-    "andar": 6,
-    "tipologia": "2 dorm (2 suítes)",
+    "unidade": "106",
+    "andar": 10,
+    "tipologia": "2 dorm",
     "dm": "2",
-    "area": 81.99,
-    "valor": 650100,
+    "area": 67.45,
+    "valor": 540000,
     "predio": "Torre I",
     "card": {
-     "unidade": "61",
+     "unidade": "106",
      "dm": "2",
-     "tipologia": "2 dorm (2 suítes)",
-     "area": 81.99,
-     "valor": 650100,
-     "entrada": 40000,
-     "financ": 587600,
-     "parcela": 6950.45,
-     "renda": 23200,
+     "tipologia": "2 dorm",
+     "area": 67.45,
+     "valor": 540000,
      "fase": "pronto",
-     "tabela": "12/11/2026",
-     "fluxo": {
-      "entrada": 40000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7500
-     }
-    },
-    "entrada": 40000,
-    "mensais": [
-     3,
-     7500
-    ],
-    "saldo": 587600
+     "tabela": "03/12/2026"
+    }
    },
    {
-    "unidade": "71",
-    "andar": 7,
-    "tipologia": "2 dorm (2 suítes)",
+    "unidade": "115",
+    "andar": 11,
+    "tipologia": "2 dorm",
     "dm": "2",
-    "area": 81.99,
-    "valor": 650100,
+    "area": 77.88,
+    "valor": 540000,
+    "predio": "Torre I",
+    "card": {
+     "unidade": "115",
+     "dm": "2",
+     "tipologia": "2 dorm",
+     "area": 77.88,
+     "valor": 540000,
+     "fase": "pronto",
+     "tabela": "03/12/2026"
+    }
+   },
+   {
+    "unidade": "116",
+    "andar": 11,
+    "tipologia": "2 dorm",
+    "dm": "2",
+    "area": 67.45,
+    "valor": 540000,
+    "predio": "Torre I",
+    "card": {
+     "unidade": "116",
+     "dm": "2",
+     "tipologia": "2 dorm",
+     "area": 67.45,
+     "valor": 540000,
+     "fase": "pronto",
+     "tabela": "03/12/2026"
+    }
+   },
+   {
+    "unidade": "105",
+    "andar": 10,
+    "tipologia": "2 dorm",
+    "dm": "2",
+    "area": 77.88,
+    "valor": 540000,
     "predio": "Torre Ii",
     "card": {
-     "unidade": "71",
+     "unidade": "105",
      "dm": "2",
-     "tipologia": "2 dorm (2 suítes)",
-     "area": 81.99,
-     "valor": 650100,
-     "entrada": 40000,
-     "financ": 587600,
-     "parcela": 6950.45,
-     "renda": 23200,
+     "tipologia": "2 dorm",
+     "area": 77.88,
+     "valor": 540000,
      "fase": "pronto",
-     "tabela": "02/11/2026",
-     "fluxo": {
-      "entrada": 40000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7500
-     }
-    },
-    "entrada": 40000,
-    "mensais": [
-     3,
-     7500
-    ],
-    "saldo": 587600
+     "tabela": "03/12/2026"
+    }
    },
    {
-    "unidade": "22",
-    "andar": 2,
+    "unidade": "106",
+    "andar": 10,
+    "tipologia": "2 dorm",
+    "dm": "2",
+    "area": 67.45,
+    "valor": 540000,
+    "predio": "Torre Ii",
+    "card": {
+     "unidade": "106",
+     "dm": "2",
+     "tipologia": "2 dorm",
+     "area": 67.45,
+     "valor": 540000,
+     "fase": "pronto",
+     "tabela": "03/12/2026"
+    }
+   },
+   {
+    "unidade": "115",
+    "andar": 11,
+    "tipologia": "2 dorm",
+    "dm": "2",
+    "area": 77.88,
+    "valor": 540000,
+    "predio": "Torre Ii",
+    "card": {
+     "unidade": "115",
+     "dm": "2",
+     "tipologia": "2 dorm",
+     "area": 77.88,
+     "valor": 540000,
+     "fase": "pronto",
+     "tabela": "03/12/2026"
+    }
+   },
+   {
+    "unidade": "116",
+    "andar": 11,
+    "tipologia": "2 dorm",
+    "dm": "2",
+    "area": 67.45,
+    "valor": 540000,
+    "predio": "Torre Ii",
+    "card": {
+     "unidade": "116",
+     "dm": "2",
+     "tipologia": "2 dorm",
+     "area": 67.45,
+     "valor": 540000,
+     "fase": "pronto",
+     "tabela": "03/12/2026"
+    }
+   },
+   {
+    "unidade": "112",
+    "andar": 11,
     "tipologia": "2 dorm (2 suítes)",
     "dm": "2",
     "area": 81.63,
-    "valor": 750000,
+    "valor": 640000,
     "predio": "Torre I",
     "card": {
-     "unidade": "22",
+     "unidade": "112",
      "dm": "2",
      "tipologia": "2 dorm (2 suítes)",
      "area": 81.63,
-     "valor": 750000,
-     "entrada": 95000,
-     "financ": 640000,
-     "parcela": 7568.04,
-     "renda": 25300,
+     "valor": 640000,
      "fase": "pronto",
-     "tabela": "12/11/2026",
-     "fluxo": {
-      "entrada": 95000,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 5000
-     }
-    },
-    "entrada": 95000,
-    "mensais": [
-     3,
-     5000
-    ],
-    "saldo": 640000
+     "tabela": "03/12/2026"
+    }
+   },
+   {
+    "unidade": "91",
+    "andar": 9,
+    "tipologia": "2 dorm (2 suítes)",
+    "dm": "2",
+    "area": 81.99,
+    "valor": 650000,
+    "predio": "Torre I",
+    "card": {
+     "unidade": "91",
+     "dm": "2",
+     "tipologia": "2 dorm (2 suítes)",
+     "area": 81.99,
+     "valor": 650000,
+     "fase": "pronto",
+     "tabela": "03/12/2026"
+    }
+   },
+   {
+    "unidade": "92",
+    "andar": 9,
+    "tipologia": "2 dorm (2 suítes)",
+    "dm": "2",
+    "area": 81.63,
+    "valor": 650000,
+    "predio": "Torre I",
+    "card": {
+     "unidade": "92",
+     "dm": "2",
+     "tipologia": "2 dorm (2 suítes)",
+     "area": 81.63,
+     "valor": 650000,
+     "fase": "pronto",
+     "tabela": "03/12/2026"
+    }
+   },
+   {
+    "unidade": "101",
+    "andar": 10,
+    "tipologia": "2 dorm (2 suítes)",
+    "dm": "2",
+    "area": 81.99,
+    "valor": 650000,
+    "predio": "Torre I",
+    "card": {
+     "unidade": "101",
+     "dm": "2",
+     "tipologia": "2 dorm (2 suítes)",
+     "area": 81.99,
+     "valor": 650000,
+     "fase": "pronto",
+     "tabela": "03/12/2026"
+    }
+   },
+   {
+    "unidade": "102",
+    "andar": 10,
+    "tipologia": "2 dorm (2 suítes)",
+    "dm": "2",
+    "area": 81.63,
+    "valor": 650000,
+    "predio": "Torre I",
+    "card": {
+     "unidade": "102",
+     "dm": "2",
+     "tipologia": "2 dorm (2 suítes)",
+     "area": 81.63,
+     "valor": 650000,
+     "fase": "pronto",
+     "tabela": "03/12/2026"
+    }
+   },
+   {
+    "unidade": "101",
+    "andar": 10,
+    "tipologia": "2 dorm (2 suítes)",
+    "dm": "2",
+    "area": 81.99,
+    "valor": 650000,
+    "predio": "Torre Ii",
+    "card": {
+     "unidade": "101",
+     "dm": "2",
+     "tipologia": "2 dorm (2 suítes)",
+     "area": 81.99,
+     "valor": 650000,
+     "fase": "pronto",
+     "tabela": "03/12/2026"
+    }
+   },
+   {
+    "unidade": "102",
+    "andar": 10,
+    "tipologia": "2 dorm (2 suítes)",
+    "dm": "2",
+    "area": 81.63,
+    "valor": 650000,
+    "predio": "Torre Ii",
+    "card": {
+     "unidade": "102",
+     "dm": "2",
+     "tipologia": "2 dorm (2 suítes)",
+     "area": 81.63,
+     "valor": 650000,
+     "fase": "pronto",
+     "tabela": "03/12/2026"
+    }
+   },
+   {
+    "unidade": "111",
+    "andar": 11,
+    "tipologia": "2 dorm (2 suítes)",
+    "dm": "2",
+    "area": 81.99,
+    "valor": 650000,
+    "predio": "Torre Ii",
+    "card": {
+     "unidade": "111",
+     "dm": "2",
+     "tipologia": "2 dorm (2 suítes)",
+     "area": 81.99,
+     "valor": 650000,
+     "fase": "pronto",
+     "tabela": "03/12/2026"
+    }
    }
   ],
   "atlantic-square": [
@@ -1134,36 +799,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 73.97,
-    "valor": 545788,
+    "valor": 549880,
     "card": {
      "unidade": "34",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 73.97,
-     "valor": 545788,
-     "entrada": 35480,
+     "valor": 549880,
+     "entrada": 35740,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 35480,
-      "chaves": 68230,
+      "entrada": 35740,
+      "chaves": 68730,
       "anualQtd": 7,
-      "anualVal": 9022,
+      "anualVal": 9090,
       "parcQtd": 84,
-      "parcVal": 4511
+      "parcVal": 4545
      }
     },
-    "entrada": 35480,
+    "entrada": 35740,
     "mensais": [
      84,
-     4511
+     4545
     ],
     "periodicas": [
      7,
-     9022,
+     9090,
      "anuais"
     ],
-    "chaves": 68230
+    "chaves": 68730
    },
    {
     "unidade": "75",
@@ -1171,36 +836,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 73.97,
-    "valor": 551346,
+    "valor": 555448,
     "card": {
      "unidade": "75",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 73.97,
-     "valor": 551346,
-     "entrada": 35840,
+     "valor": 555448,
+     "entrada": 36100,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 35840,
-      "chaves": 68920,
+      "entrada": 36100,
+      "chaves": 69430,
       "anualQtd": 7,
-      "anualVal": 9114,
+      "anualVal": 9182,
       "parcQtd": 84,
-      "parcVal": 4557
+      "parcVal": 4591
      }
     },
-    "entrada": 35840,
+    "entrada": 36100,
     "mensais": [
      84,
-     4557
+     4591
     ],
     "periodicas": [
      7,
-     9114,
+     9182,
      "anuais"
     ],
-    "chaves": 68920
+    "chaves": 69430
    },
    {
     "unidade": "64",
@@ -1208,36 +873,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 73.97,
-    "valor": 558596,
+    "valor": 562708,
     "card": {
      "unidade": "64",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 73.97,
-     "valor": 558596,
-     "entrada": 36310,
+     "valor": 562708,
+     "entrada": 36570,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 36310,
-      "chaves": 69820,
+      "entrada": 36570,
+      "chaves": 70340,
       "anualQtd": 7,
-      "anualVal": 9234,
+      "anualVal": 9302,
       "parcQtd": 84,
-      "parcVal": 4617
+      "parcVal": 4651
      }
     },
-    "entrada": 36310,
+    "entrada": 36570,
     "mensais": [
      84,
-     4617
+     4651
     ],
     "periodicas": [
      7,
-     9234,
+     9302,
      "anuais"
     ],
-    "chaves": 69820
+    "chaves": 70340
    },
    {
     "unidade": "95",
@@ -1245,36 +910,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 73.97,
-    "valor": 560052,
+    "valor": 564174,
     "card": {
      "unidade": "95",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 73.97,
-     "valor": 560052,
-     "entrada": 36400,
+     "valor": 564174,
+     "entrada": 36670,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 36400,
-      "chaves": 70010,
+      "entrada": 36670,
+      "chaves": 70530,
       "anualQtd": 7,
-      "anualVal": 9258,
+      "anualVal": 9326,
       "parcQtd": 84,
-      "parcVal": 4629
+      "parcVal": 4663
      }
     },
-    "entrada": 36400,
+    "entrada": 36670,
     "mensais": [
      84,
-     4629
+     4663
     ],
     "periodicas": [
      7,
-     9258,
+     9326,
      "anuais"
     ],
-    "chaves": 70010
+    "chaves": 70530
    },
    {
     "unidade": "105",
@@ -1282,36 +947,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 73.97,
-    "valor": 564410,
+    "valor": 568532,
     "card": {
      "unidade": "105",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 73.97,
-     "valor": 564410,
-     "entrada": 36690,
+     "valor": 568532,
+     "entrada": 36960,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 36690,
-      "chaves": 70550,
+      "entrada": 36960,
+      "chaves": 71070,
       "anualQtd": 7,
-      "anualVal": 9330,
+      "anualVal": 9398,
       "parcQtd": 84,
-      "parcVal": 4665
+      "parcVal": 4699
      }
     },
-    "entrada": 36690,
+    "entrada": 36960,
     "mensais": [
      84,
-     4665
+     4699
     ],
     "periodicas": [
      7,
-     9330,
+     9398,
      "anuais"
     ],
-    "chaves": 70550
+    "chaves": 71070
    },
    {
     "unidade": "84",
@@ -1319,36 +984,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 73.97,
-    "valor": 567430,
+    "valor": 571660,
     "card": {
      "unidade": "84",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 73.97,
-     "valor": 567430,
-     "entrada": 36880,
+     "valor": 571660,
+     "entrada": 37160,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 36880,
-      "chaves": 70930,
+      "entrada": 37160,
+      "chaves": 71450,
       "anualQtd": 7,
-      "anualVal": 9380,
+      "anualVal": 9450,
       "parcQtd": 84,
-      "parcVal": 4690
+      "parcVal": 4725
      }
     },
-    "entrada": 36880,
+    "entrada": 37160,
     "mensais": [
      84,
-     4690
+     4725
     ],
     "periodicas": [
      7,
-     9380,
+     9450,
      "anuais"
     ],
-    "chaves": 70930
+    "chaves": 71450
    },
    {
     "unidade": "104",
@@ -1356,36 +1021,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 73.97,
-    "valor": 576274,
+    "valor": 580514,
     "card": {
      "unidade": "104",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 73.97,
-     "valor": 576274,
-     "entrada": 37460,
+     "valor": 580514,
+     "entrada": 37740,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 37460,
-      "chaves": 72040,
+      "entrada": 37740,
+      "chaves": 72570,
       "anualQtd": 7,
-      "anualVal": 9526,
+      "anualVal": 9596,
       "parcQtd": 84,
-      "parcVal": 4763
+      "parcVal": 4798
      }
     },
-    "entrada": 37460,
+    "entrada": 37740,
     "mensais": [
      84,
-     4763
+     4798
     ],
     "periodicas": [
      7,
-     9526,
+     9596,
      "anuais"
     ],
-    "chaves": 72040
+    "chaves": 72570
    },
    {
     "unidade": "26",
@@ -1393,36 +1058,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 82.68,
-    "valor": 591485,
+    "valor": 595790,
     "card": {
      "unidade": "26",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 82.68,
-     "valor": 591485,
-     "entrada": 38440,
+     "valor": 595790,
+     "entrada": 38730,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 38440,
-      "chaves": 73930,
+      "entrada": 38730,
+      "chaves": 74480,
       "anualQtd": 7,
-      "anualVal": 13689,
+      "anualVal": 13788,
       "parcQtd": 84,
-      "parcVal": 4563
+      "parcVal": 4596
      }
     },
-    "entrada": 38440,
+    "entrada": 38730,
     "mensais": [
      84,
-     4563
+     4596
     ],
     "periodicas": [
      7,
-     13689,
+     13788,
      "anuais"
     ],
-    "chaves": 73930
+    "chaves": 74480
    },
    {
     "unidade": "46",
@@ -1430,36 +1095,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 82.68,
-    "valor": 601740,
+    "valor": 606150,
     "card": {
      "unidade": "46",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 82.68,
-     "valor": 601740,
-     "entrada": 39110,
+     "valor": 606150,
+     "entrada": 39400,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 39110,
-      "chaves": 75220,
+      "entrada": 39400,
+      "chaves": 75770,
       "anualQtd": 7,
-      "anualVal": 13926,
+      "anualVal": 14028,
       "parcQtd": 84,
-      "parcVal": 4642
+      "parcVal": 4676
      }
     },
-    "entrada": 39110,
+    "entrada": 39400,
     "mensais": [
      84,
-     4642
+     4676
     ],
     "periodicas": [
      7,
-     13926,
+     14028,
      "anuais"
     ],
-    "chaves": 75220
+    "chaves": 75770
    },
    {
     "unidade": "76",
@@ -1467,73 +1132,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 82.68,
-    "valor": 616270,
+    "valor": 620920,
     "card": {
      "unidade": "76",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 82.68,
-     "valor": 616270,
-     "entrada": 40060,
+     "valor": 620920,
+     "entrada": 40360,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 40060,
-      "chaves": 77040,
+      "entrada": 40360,
+      "chaves": 77610,
       "anualQtd": 7,
-      "anualVal": 14262,
+      "anualVal": 14370,
       "parcQtd": 84,
-      "parcVal": 4754
+      "parcVal": 4790
      }
     },
-    "entrada": 40060,
+    "entrada": 40360,
     "mensais": [
      84,
-     4754
+     4790
     ],
     "periodicas": [
      7,
-     14262,
+     14370,
      "anuais"
     ],
-    "chaves": 77040
-   },
-   {
-    "unidade": "22",
-    "andar": 2,
-    "tipologia": "2 dorms (1 suíte)",
-    "dm": "2",
-    "area": 78.3,
-    "valor": 623270,
-    "card": {
-     "unidade": "22",
-     "dm": "2",
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 78.3,
-     "valor": 623270,
-     "entrada": 40520,
-     "fase": "lancamento",
-     "tabela": "nov/2026",
-     "fluxo": {
-      "entrada": 40520,
-      "chaves": 77910,
-      "anualQtd": 7,
-      "anualVal": 14424,
-      "parcQtd": 84,
-      "parcVal": 4808
-     }
-    },
-    "entrada": 40520,
-    "mensais": [
-     84,
-     4808
-    ],
-    "periodicas": [
-     7,
-     14424,
-     "anuais"
-    ],
-    "chaves": 77910
+    "chaves": 77610
    },
    {
     "unidade": "96",
@@ -1541,36 +1169,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 82.68,
-    "valor": 625985,
+    "valor": 630645,
     "card": {
      "unidade": "96",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 82.68,
-     "valor": 625985,
-     "entrada": 40690,
+     "valor": 630645,
+     "entrada": 40990,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 40690,
-      "chaves": 78250,
+      "entrada": 40990,
+      "chaves": 78830,
       "anualQtd": 7,
-      "anualVal": 14487,
+      "anualVal": 14595,
       "parcQtd": 84,
-      "parcVal": 4829
+      "parcVal": 4865
      }
     },
-    "entrada": 40690,
+    "entrada": 40990,
     "mensais": [
      84,
-     4829
+     4865
     ],
     "periodicas": [
      7,
-     14487,
+     14595,
      "anuais"
     ],
-    "chaves": 78250
+    "chaves": 78830
    },
    {
     "unidade": "32",
@@ -1578,73 +1206,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 78.3,
-    "valor": 629730,
+    "valor": 634390,
     "card": {
      "unidade": "32",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 78.3,
-     "valor": 629730,
-     "entrada": 40930,
+     "valor": 634390,
+     "entrada": 41230,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 40930,
-      "chaves": 78710,
+      "entrada": 41230,
+      "chaves": 79290,
       "anualQtd": 7,
-      "anualVal": 14574,
+      "anualVal": 14682,
       "parcQtd": 84,
-      "parcVal": 4858
+      "parcVal": 4894
      }
     },
-    "entrada": 40930,
+    "entrada": 41230,
     "mensais": [
      84,
-     4858
+     4894
     ],
     "periodicas": [
      7,
-     14574,
+     14682,
      "anuais"
     ],
-    "chaves": 78710
-   },
-   {
-    "unidade": "31",
-    "andar": 3,
-    "tipologia": "2 dorms (1 suíte)",
-    "dm": "2",
-    "area": 78.3,
-    "valor": 634680,
-    "card": {
-     "unidade": "31",
-     "dm": "2",
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 78.3,
-     "valor": 634680,
-     "entrada": 41260,
-     "fase": "lancamento",
-     "tabela": "nov/2026",
-     "fluxo": {
-      "entrada": 41260,
-      "chaves": 79340,
-      "anualQtd": 7,
-      "anualVal": 14688,
-      "parcQtd": 84,
-      "parcVal": 4896
-     }
-    },
-    "entrada": 41260,
-    "mensais": [
-     84,
-     4896
-    ],
-    "periodicas": [
-     7,
-     14688,
-     "anuais"
-    ],
-    "chaves": 79340
+    "chaves": 79290
    },
    {
     "unidade": "51",
@@ -1652,36 +1243,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 78.3,
-    "valor": 644385,
+    "valor": 649170,
     "card": {
      "unidade": "51",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 78.3,
-     "valor": 644385,
-     "entrada": 41880,
+     "valor": 649170,
+     "entrada": 42190,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 41880,
-      "chaves": 80550,
+      "entrada": 42190,
+      "chaves": 81140,
       "anualQtd": 7,
-      "anualVal": 14913,
+      "anualVal": 15024,
       "parcQtd": 84,
-      "parcVal": 4971
+      "parcVal": 5008
      }
     },
-    "entrada": 41880,
+    "entrada": 42190,
     "mensais": [
      84,
-     4971
+     5008
     ],
     "periodicas": [
      7,
-     14913,
+     15024,
      "anuais"
     ],
-    "chaves": 80550
+    "chaves": 81140
    },
    {
     "unidade": "62",
@@ -1689,36 +1280,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 78.3,
-    "valor": 644395,
+    "valor": 649190,
     "card": {
      "unidade": "62",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 78.3,
-     "valor": 644395,
-     "entrada": 41890,
+     "valor": 649190,
+     "entrada": 42200,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 41890,
-      "chaves": 80550,
+      "entrada": 42200,
+      "chaves": 81150,
       "anualQtd": 7,
-      "anualVal": 14913,
+      "anualVal": 15024,
       "parcQtd": 84,
-      "parcVal": 4971
+      "parcVal": 5008
      }
     },
-    "entrada": 41890,
+    "entrada": 42200,
     "mensais": [
      84,
-     4971
+     5008
     ],
     "periodicas": [
      7,
-     14913,
+     15024,
      "anuais"
     ],
-    "chaves": 80550
+    "chaves": 81150
    },
    {
     "unidade": "82",
@@ -1726,36 +1317,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 78.3,
-    "valor": 654630,
+    "valor": 659435,
     "card": {
      "unidade": "82",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 78.3,
-     "valor": 654630,
-     "entrada": 42550,
+     "valor": 659435,
+     "entrada": 42870,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 42550,
-      "chaves": 81830,
+      "entrada": 42870,
+      "chaves": 82430,
       "anualQtd": 7,
-      "anualVal": 15150,
+      "anualVal": 15261,
       "parcQtd": 84,
-      "parcVal": 5050
+      "parcVal": 5087
      }
     },
-    "entrada": 42550,
+    "entrada": 42870,
     "mensais": [
      84,
-     5050
+     5087
     ],
     "periodicas": [
      7,
-     15150,
+     15261,
      "anuais"
     ],
-    "chaves": 81830
+    "chaves": 82430
    },
    {
     "unidade": "81",
@@ -1763,36 +1354,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 78.3,
-    "valor": 659820,
+    "valor": 664740,
     "card": {
      "unidade": "81",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 78.3,
-     "valor": 659820,
-     "entrada": 42890,
+     "valor": 664740,
+     "entrada": 43210,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 42890,
-      "chaves": 82480,
+      "entrada": 43210,
+      "chaves": 83090,
       "anualQtd": 7,
-      "anualVal": 15270,
+      "anualVal": 15384,
       "parcQtd": 84,
-      "parcVal": 5090
+      "parcVal": 5128
      }
     },
-    "entrada": 42890,
+    "entrada": 43210,
     "mensais": [
      84,
-     5090
+     5128
     ],
     "periodicas": [
      7,
-     15270,
+     15384,
      "anuais"
     ],
-    "chaves": 82480
+    "chaves": 83090
    },
    {
     "unidade": "101",
@@ -1800,36 +1391,36 @@
     "tipologia": "2 dorms (1 suíte)",
     "dm": "2",
     "area": 78.3,
-    "valor": 670180,
+    "valor": 675110,
     "card": {
      "unidade": "101",
      "dm": "2",
      "tipologia": "2 dorms (1 suíte)",
      "area": 78.3,
-     "valor": 670180,
-     "entrada": 43560,
+     "valor": 675110,
+     "entrada": 43880,
      "fase": "lancamento",
-     "tabela": "nov/2026",
+     "tabela": "dez/2026",
      "fluxo": {
-      "entrada": 43560,
-      "chaves": 83770,
+      "entrada": 43880,
+      "chaves": 84390,
       "anualQtd": 7,
-      "anualVal": 15510,
+      "anualVal": 15624,
       "parcQtd": 84,
-      "parcVal": 5170
+      "parcVal": 5208
      }
     },
-    "entrada": 43560,
+    "entrada": 43880,
     "mensais": [
      84,
-     5170
+     5208
     ],
     "periodicas": [
      7,
-     15510,
+     15624,
      "anuais"
     ],
-    "chaves": 83770
+    "chaves": 84390
    }
   ],
   "copenhagen": [
@@ -11863,301 +11454,37 @@
   ],
   "paolo-veronese": [
    {
-    "unidade": "403",
-    "andar": 4,
-    "tipologia": "1 dorm",
-    "dm": "1",
-    "area": 38.54,
-    "valor": 384100,
-    "card": {
-     "unidade": "403",
-     "dm": "1",
-     "tipologia": "1 dorm",
-     "area": 38.54,
-     "valor": 384100,
-     "entrada": 23046,
-     "fase": "obra",
-     "tabela": "30/11/2026",
-     "fluxo": {
-      "entrada": 23046,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 46092,
-      "parcQtd": 80,
-      "parcVal": 3937.03
-     }
-    },
-    "entrada": 23046,
-    "entrada_qtd": 3,
-    "mensais": [
-     80,
-     3937
-    ],
-    "chaves": 46092
-   },
-   {
-    "unidade": "110",
-    "andar": 1,
-    "tipologia": "1 dorm",
-    "dm": "1",
-    "area": 38.74,
-    "valor": 385000,
-    "card": {
-     "unidade": "110",
-     "dm": "1",
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 385000,
-     "entrada": 23100,
-     "fase": "obra",
-     "tabela": "30/11/2026",
-     "fluxo": {
-      "entrada": 23100,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 46200,
-      "parcQtd": 80,
-      "parcVal": 3946.25
-     }
-    },
-    "entrada": 23100,
-    "entrada_qtd": 3,
-    "mensais": [
-     80,
-     3946
-    ],
-    "chaves": 46200
-   },
-   {
-    "unidade": "310",
-    "andar": 3,
-    "tipologia": "1 dorm",
-    "dm": "1",
-    "area": 38.74,
-    "valor": 391500,
-    "card": {
-     "unidade": "310",
-     "dm": "1",
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 391500,
-     "entrada": 23490,
-     "fase": "obra",
-     "tabela": "30/11/2026",
-     "fluxo": {
-      "entrada": 23490,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 46980,
-      "parcQtd": 80,
-      "parcVal": 4012.88
-     }
-    },
-    "entrada": 23490,
-    "entrada_qtd": 3,
-    "mensais": [
-     80,
-     4013
-    ],
-    "chaves": 46980
-   },
-   {
-    "unidade": "410",
-    "andar": 4,
-    "tipologia": "1 dorm",
-    "dm": "1",
-    "area": 38.74,
-    "valor": 394900,
-    "card": {
-     "unidade": "410",
-     "dm": "1",
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 394900,
-     "entrada": 23694,
-     "fase": "obra",
-     "tabela": "30/11/2026",
-     "fluxo": {
-      "entrada": 23694,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 47388,
-      "parcQtd": 80,
-      "parcVal": 4047.73
-     }
-    },
-    "entrada": 23694,
-    "entrada_qtd": 3,
-    "mensais": [
-     80,
-     4048
-    ],
-    "chaves": 47388
-   },
-   {
-    "unidade": "510",
-    "andar": 5,
-    "tipologia": "1 dorm",
-    "dm": "1",
-    "area": 38.74,
-    "valor": 397600,
-    "card": {
-     "unidade": "510",
-     "dm": "1",
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 397600,
-     "entrada": 23856,
-     "fase": "obra",
-     "tabela": "30/11/2026",
-     "fluxo": {
-      "entrada": 23856,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 47712,
-      "parcQtd": 80,
-      "parcVal": 4075.4
-     }
-    },
-    "entrada": 23856,
-    "entrada_qtd": 3,
-    "mensais": [
-     80,
-     4075
-    ],
-    "chaves": 47712
-   },
-   {
-    "unidade": "1604",
-    "andar": 16,
+    "unidade": "1705",
+    "andar": 17,
     "tipologia": "1 dorm",
     "dm": "1",
     "area": 37,
-    "valor": 399400,
+    "valor": 403000,
     "card": {
-     "unidade": "1604",
+     "unidade": "1705",
      "dm": "1",
      "tipologia": "1 dorm",
      "area": 37,
-     "valor": 399400,
-     "entrada": 23964,
+     "valor": 403000,
+     "entrada": 24180,
      "fase": "obra",
-     "tabela": "30/11/2026",
+     "tabela": "09/12/2026",
      "fluxo": {
-      "entrada": 23964,
+      "entrada": 24180,
       "entradaQtd": 3,
       "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 47928,
+      "chaves": 48360,
       "parcQtd": 80,
-      "parcVal": 4093.85
+      "parcVal": 4130.75
      }
     },
-    "entrada": 23964,
+    "entrada": 24180,
     "entrada_qtd": 3,
     "mensais": [
      80,
-     4094
+     4131
     ],
-    "chaves": 47928
-   },
-   {
-    "unidade": "1406",
-    "andar": 14,
-    "tipologia": "1 dorm",
-    "dm": "1",
-    "area": 38.54,
-    "valor": 415800,
-    "card": {
-     "unidade": "1406",
-     "dm": "1",
-     "tipologia": "1 dorm",
-     "area": 38.54,
-     "valor": 415800,
-     "entrada": 24948,
-     "fase": "obra",
-     "tabela": "30/11/2026",
-     "fluxo": {
-      "entrada": 24948,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 49896,
-      "parcQtd": 80,
-      "parcVal": 4261.95
-     }
-    },
-    "entrada": 24948,
-    "entrada_qtd": 3,
-    "mensais": [
-     80,
-     4262
-    ],
-    "chaves": 49896
-   },
-   {
-    "unidade": "1606",
-    "andar": 16,
-    "tipologia": "1 dorm",
-    "dm": "1",
-    "area": 38.54,
-    "valor": 422100,
-    "card": {
-     "unidade": "1606",
-     "dm": "1",
-     "tipologia": "1 dorm",
-     "area": 38.54,
-     "valor": 422100,
-     "entrada": 25326,
-     "fase": "obra",
-     "tabela": "30/11/2026",
-     "fluxo": {
-      "entrada": 25326,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 50652,
-      "parcQtd": 80,
-      "parcVal": 4326.53
-     }
-    },
-    "entrada": 25326,
-    "entrada_qtd": 3,
-    "mensais": [
-     80,
-     4327
-    ],
-    "chaves": 50652
-   },
-   {
-    "unidade": "1310",
-    "andar": 13,
-    "tipologia": "1 dorm",
-    "dm": "1",
-    "area": 38.74,
-    "valor": 424200,
-    "card": {
-     "unidade": "1310",
-     "dm": "1",
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 424200,
-     "entrada": 25452,
-     "fase": "obra",
-     "tabela": "30/11/2026",
-     "fluxo": {
-      "entrada": 25452,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 50904,
-      "parcQtd": 80,
-      "parcVal": 4348.05
-     }
-    },
-    "entrada": 25452,
-    "entrada_qtd": 3,
-    "mensais": [
-     80,
-     4348
-    ],
-    "chaves": 50904
+    "chaves": 48360
    },
    {
     "unidade": "1703",
@@ -12174,7 +11501,7 @@
      "valor": 426400,
      "entrada": 25584,
      "fase": "obra",
-     "tabela": "30/11/2026",
+     "tabela": "09/12/2026",
      "fluxo": {
       "entrada": 25584,
       "entradaQtd": 3,
@@ -12207,7 +11534,7 @@
      "valor": 426400,
      "entrada": 25584,
      "fase": "obra",
-     "tabela": "30/11/2026",
+     "tabela": "09/12/2026",
      "fluxo": {
       "entrada": 25584,
       "entradaQtd": 3,
@@ -12226,72 +11553,6 @@
     "chaves": 51168
    },
    {
-    "unidade": "1509",
-    "andar": 15,
-    "tipologia": "1 dorm",
-    "dm": "1",
-    "area": 38.74,
-    "valor": 430900,
-    "card": {
-     "unidade": "1509",
-     "dm": "1",
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 430900,
-     "entrada": 25854,
-     "fase": "obra",
-     "tabela": "30/11/2026",
-     "fluxo": {
-      "entrada": 25854,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 51708,
-      "parcQtd": 80,
-      "parcVal": 4416.73
-     }
-    },
-    "entrada": 25854,
-    "entrada_qtd": 3,
-    "mensais": [
-     80,
-     4417
-    ],
-    "chaves": 51708
-   },
-   {
-    "unidade": "1510",
-    "andar": 15,
-    "tipologia": "1 dorm",
-    "dm": "1",
-    "area": 38.74,
-    "valor": 430900,
-    "card": {
-     "unidade": "1510",
-     "dm": "1",
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 430900,
-     "entrada": 25854,
-     "fase": "obra",
-     "tabela": "30/11/2026",
-     "fluxo": {
-      "entrada": 25854,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 51708,
-      "parcQtd": 80,
-      "parcVal": 4416.73
-     }
-    },
-    "entrada": 25854,
-    "entrada_qtd": 3,
-    "mensais": [
-     80,
-     4417
-    ],
-    "chaves": 51708
-   },
-   {
     "unidade": "1609",
     "andar": 16,
     "tipologia": "1 dorm",
@@ -12306,40 +11567,7 @@
      "valor": 434100,
      "entrada": 26046,
      "fase": "obra",
-     "tabela": "30/11/2026",
-     "fluxo": {
-      "entrada": 26046,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 52092,
-      "parcQtd": 80,
-      "parcVal": 4449.53
-     }
-    },
-    "entrada": 26046,
-    "entrada_qtd": 3,
-    "mensais": [
-     80,
-     4450
-    ],
-    "chaves": 52092
-   },
-   {
-    "unidade": "1610",
-    "andar": 16,
-    "tipologia": "1 dorm",
-    "dm": "1",
-    "area": 38.74,
-    "valor": 434100,
-    "card": {
-     "unidade": "1610",
-     "dm": "1",
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 434100,
-     "entrada": 26046,
-     "fase": "obra",
-     "tabela": "30/11/2026",
+     "tabela": "09/12/2026",
      "fluxo": {
       "entrada": 26046,
       "entradaQtd": 3,
@@ -12372,7 +11600,7 @@
      "valor": 437400,
      "entrada": 26244,
      "fase": "obra",
-     "tabela": "30/11/2026",
+     "tabela": "09/12/2026",
      "fluxo": {
       "entrada": 26244,
       "entradaQtd": 3,
@@ -12405,7 +11633,7 @@
      "valor": 437400,
      "entrada": 26244,
      "fase": "obra",
-     "tabela": "30/11/2026",
+     "tabela": "09/12/2026",
      "fluxo": {
       "entrada": 26244,
       "entradaQtd": 3,
@@ -18202,6 +17430,27 @@
    }
   ],
   "lagos": [
+   {
+    "unidade": "45",
+    "andar": null,
+    "tipologia": "2 dorms (1 suíte)",
+    "dm": "2",
+    "area": 79,
+    "valor": 565000,
+    "vagas": 1,
+    "card": {
+     "unidade": "45",
+     "dm": "2",
+     "dorm": 2,
+     "suites": 1,
+     "tipologia": "2 dorms (1 suíte)",
+     "area": 79,
+     "vagas": "1",
+     "valor": 565000,
+     "fase": "obra",
+     "tabela": "08/12/2026"
+    }
+   },
    {
     "unidade": "21",
     "andar": 2,
@@ -29580,17 +28829,17 @@
  },
  "tabela_murray": {
   "allure": "sem data (arquivo de 17/11/2026)",
-  "arcoli-4": "02/11/2026",
+  "arcoli-4": "03/12/2026",
   "atlantic-square": "25/11/2026",
-  "residencial-azure": "nov/2026",
-  "copenhagen": "16/10/2026",
+  "residencial-azure": "dez/2026",
+  "copenhagen": "11/2026",
   "costa-del-mare": "Outubro/2026",
   "natallia-maia": "sem data (arquivo de 29/11/2026)",
   "house-garden": "15/10/2026",
   "infinity": "nov/2026",
   "jequitiba": "13/11/2026",
   "max-10": "sem data",
-  "paolo-veronese": "30/11/2026",
+  "paolo-veronese": "09/12/2026",
   "park-avenue": "sem data (arquivo de 24/11/2026)",
   "palazzo": "21/10/2026",
   "vaz-300": "sem data (arquivo de 24/11/2026)",
@@ -29604,7 +28853,7 @@
   "placido-carvalho": "11/11/2026",
   "valparaiso": "dez/2026 (arquivo de 01/12/2026)",
   "vision": "05/11/2026",
-  "xixova": "01/10/2026"
+  "xixova": "25/11/2026"
  },
  "card_murray": {
   "allure": {
@@ -29645,7 +28894,7 @@
    ],
    "modalidade": "bancario",
    "tabelas": {
-    "lancamentos": "12/11/2026"
+    "lancamentos": "03/12/2026"
    }
   },
   "atlantic-square": {
@@ -29679,7 +28928,7 @@
    ],
    "modalidade": "direto",
    "tabelas": {
-    "lancamentos": "nov/2026"
+    "lancamentos": "dez/2026"
    }
   },
   "copenhagen": {
@@ -29696,7 +28945,7 @@
    ],
    "modalidade": "ambos",
    "tabelas": {
-    "lanc-drive": "16/10/2026"
+    "lanc-drive": "11/2026"
    }
   },
   "costa-del-mare": {
@@ -29809,7 +29058,7 @@
   "paolo-veronese": {
    "bairro": "Aviação",
    "cidade": "Praia Grande",
-   "entrega": "Abr/2028",
+   "entrega": "Jun/2028",
    "endereco": "Rua Doutor Júlio de Mesquita Filho, 176, Quadra C - Lote 10 - Aviação - Praia Grande/SP",
    "nome": "Paolo Veronese",
    "lazer": [
@@ -29828,7 +29077,7 @@
    ],
    "modalidade": "direto",
    "tabelas": {
-    "lancamentos": "30/11/2026"
+    "lancamentos": "09/12/2026"
    }
   },
   "park-avenue": {
@@ -29940,6 +29189,7 @@
    "modalidade": "direto_e_bancario",
    "tabelas": {
     "lanc-drive": "23/11/2026",
+    "drive-mes": "08/12/2026",
     "usados": "03/11/2026"
    }
   },
@@ -30111,7 +29361,7 @@
    ],
    "modalidade": "direto_e_bancario",
    "tabelas": {
-    "lanc-drive": "01/10/2026"
+    "lanc-drive": "25/11/2026"
    }
   }
  },
@@ -37605,6 +36855,107 @@
    "fotos": []
   },
   {
+   "slug": "p-casa-eufrazina-maria-conceicao-117",
+   "origem": "painel",
+   "id_painel": "casa-eufrazina-maria-conceicao-117",
+   "fase": "Em obras",
+   "chamada": "Ocian",
+   "nome": "Casa Rua Eufrazina Maria da Conceição, 117",
+   "subtitulo": "Em obras no Ocian, Praia Grande",
+   "local": "Ocian, Praia Grande - SP",
+   "bairro": "Ocian",
+   "valores_atualizados_em": "novembro/2026",
+   "ficha": {
+    "Dormitórios": "3 dormitórios",
+    "Área privativa": "Sob consulta",
+    "Entrega prevista": "A confirmar",
+    "Unidades disponíveis": "1"
+   },
+   "valores_texto": {
+    "Preço total anunciado": "R$ 560.000"
+   },
+   "valores": {
+    "Preço total anunciado": 560000
+   },
+   "endereco": "Rua Eufrazina Maria da Conceição, 117 - Ocian - Praia Grande/SP",
+   "cep": null,
+   "geo": null,
+   "preco_total": 560000,
+   "entrega_iso": null,
+   "tipologias": [
+    {
+     "tipologia": "3 dormitórios",
+     "area": "Sob consulta",
+     "vagas": "Sob consulta",
+     "a_partir": "R$ 560.000",
+     "qtd": 1
+    }
+   ],
+   "fluxo": [],
+   "fluxo_notas": [
+    "Pagamento à vista ou com financiamento bancário. Peça a simulação."
+   ],
+   "financiamento_direto": false,
+   "diferenciais": [],
+   "entorno": [],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Casa Rua Eufrazina Maria da Conceição, 117?",
+     "resposta": "O Casa Rua Eufrazina Maria da Conceição, 117 fica no Ocian, em Praia Grande (SP), Rua Eufrazina Maria da Conceição, 117 - Ocian - Praia Grande/SP."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Casa Rua Eufrazina Maria da Conceição, 117?",
+     "resposta": "A unidade de referência custa R$ 560.000. Há 1 unidade disponível; o valor muda conforme a unidade, o andar e a tabela vigente."
+    },
+    {
+     "pergunta": "Quando é a entrega do Casa Rua Eufrazina Maria da Conceição, 117?",
+     "resposta": "A entrega está prevista para a confirmar. Fase atual: em obras."
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem do Casa Rua Eufrazina Maria da Conceição, 117?",
+     "resposta": "3 dormitórios, área privativa de Sob consulta."
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa",
+     "andar": null,
+     "tipologia": "Casa 3 dorms (1 suíte)",
+     "dm": "3",
+     "area": null,
+     "valor": 560000,
+     "card": {
+      "unidade": "Casa",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 1,
+      "tipologia": "Casa 3 dorms (1 suíte)",
+      "valor": 560000,
+      "fase": "obra",
+      "tabela": "novembro/2026"
+     }
+    }
+   ],
+   "unidades_tabela": "novembro/2026",
+   "card_predio": {
+    "bairro": "Ocian",
+    "cidade": "Praia Grande",
+    "entrega": "",
+    "endereco": "Rua Eufrazina Maria da Conceição, 117 - Ocian - Praia Grande/SP",
+    "nome": "Casa Rua Eufrazina Maria da Conceição, 117",
+    "lazer": [],
+    "diferenciais": [],
+    "modalidade": "",
+    "tabelas": {
+     "drive-mes": "novembro/2026"
+    }
+   },
+   "fotos_origem": [],
+   "ordem": 699,
+   "distancia_mar": null,
+   "fotos": []
+  },
+  {
    "slug": "p-chopin",
    "origem": "painel",
    "id_painel": "chopin",
@@ -37767,7 +37118,7 @@
     "tabelas": {
      "lancamentos": "04/09/2026",
      "isildo": "20/10/2026",
-     "usados": "26/11/2026"
+     "usados": "03/12/2026"
     }
    },
    "fotos_origem": [],
@@ -41613,32 +40964,32 @@
    "subtitulo": "Em obras no Canto do Forte, Praia Grande",
    "local": "Canto do Forte, Praia Grande - SP",
    "bairro": "Canto do Forte",
-   "valores_atualizados_em": "setembro/2026",
+   "valores_atualizados_em": "10/12/2026",
    "ficha": {
     "Dormitórios": "3 dormitórios",
-    "Área privativa": "106 a 125 m²",
+    "Área privativa": "106 a 128 m²",
     "Vagas": "2 ou 3 vagas",
     "Entrega prevista": "Junho / 2026",
-    "Unidades disponíveis": "2"
+    "Unidades disponíveis": "5"
    },
    "valores_texto": {
-    "Preço total anunciado": "R$ 1.197.000"
+    "Preço total anunciado": "R$ 1.199.000"
    },
    "valores": {
-    "Preço total anunciado": 1197000
+    "Preço total anunciado": 1199000
    },
    "endereco": "Rua General Osório, 57 - Canto do Forte - Praia Grande/SP",
    "cep": null,
    "geo": null,
-   "preco_total": 1197000,
+   "preco_total": 1199000,
    "entrega_iso": "2026-06-01",
    "tipologias": [
     {
      "tipologia": "3 dormitórios",
-     "area": "106 a 125 m²",
+     "area": "106 a 128 m²",
      "vagas": "2 ou 3 vagas",
-     "a_partir": "R$ 1.197.000",
-     "qtd": 2
+     "a_partir": "R$ 1.199.000",
+     "qtd": 5
     }
    ],
    "fluxo": [],
@@ -41655,7 +41006,7 @@
     },
     {
      "pergunta": "Quanto custa um apartamento no Ed. Francisco Camargo?",
-     "resposta": "A unidade de referência custa R$ 1.197.000. Há 2 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
+     "resposta": "A unidade de referência custa R$ 1.199.000. Há 5 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
     },
     {
      "pergunta": "Quando é a entrega do Ed. Francisco Camargo?",
@@ -41663,31 +41014,10 @@
     },
     {
      "pergunta": "Quantos dormitórios e qual a metragem do Ed. Francisco Camargo?",
-     "resposta": "3 dormitórios, área privativa de 106 a 125 m²."
+     "resposta": "3 dormitórios, área privativa de 106 a 128 m²."
     }
    ],
    "unidades": [
-    {
-     "unidade": "122",
-     "andar": null,
-     "tipologia": "3 dorms (3 suítes)",
-     "dm": "3",
-     "area": 105.96,
-     "valor": 1197000,
-     "vagas": 3,
-     "card": {
-      "unidade": "122",
-      "dm": "3",
-      "dorm": 3,
-      "suites": 3,
-      "tipologia": "3 dorms (3 suítes)",
-      "area": 105.96,
-      "vagas": "3",
-      "valor": 1197000,
-      "fase": "obra",
-      "tabela": "setembro/2026"
-     }
-    },
     {
      "unidade": "25",
      "andar": null,
@@ -41708,9 +41038,93 @@
       "fase": "obra",
       "tabela": "23/10/2026"
      }
+    },
+    {
+     "unidade": "122",
+     "andar": null,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 105.96,
+     "valor": 1200000,
+     "vagas": 3,
+     "card": {
+      "unidade": "122",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 105.96,
+      "vagas": "3",
+      "valor": 1200000,
+      "fase": "obra",
+      "tabela": "dezembro/2026"
+     }
+    },
+    {
+     "unidade": "86",
+     "andar": null,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 124.7,
+     "valor": 1300000,
+     "vagas": 3,
+     "card": {
+      "unidade": "86",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 124.7,
+      "vagas": "3",
+      "valor": 1300000,
+      "fase": "obra",
+      "tabela": "10/12/2026"
+     }
+    },
+    {
+     "unidade": "121",
+     "andar": null,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 123.28,
+     "valor": 1500000,
+     "vagas": 3,
+     "card": {
+      "unidade": "121",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 123.28,
+      "vagas": "3",
+      "valor": 1500000,
+      "fase": "obra",
+      "tabela": "10/12/2026"
+     }
+    },
+    {
+     "unidade": "15",
+     "andar": null,
+     "tipologia": "3 dorms (3 suítes)",
+     "dm": "3",
+     "area": 127.62,
+     "valor": 1550000,
+     "vagas": 3,
+     "card": {
+      "unidade": "15",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 3,
+      "tipologia": "3 dorms (3 suítes)",
+      "area": 127.62,
+      "vagas": "3",
+      "valor": 1550000,
+      "fase": "obra",
+      "tabela": "10/12/2026"
+     }
     }
    ],
-   "unidades_tabela": "setembro/2026",
+   "unidades_tabela": "10/12/2026",
    "card_predio": {
     "bairro": "Canto do Forte",
     "cidade": "Praia Grande",
@@ -41730,9 +41144,135 @@
     "diferenciais": [],
     "modalidade": "",
     "tabelas": {
-     "drive-mes": "setembro/2026",
+     "drive-mes": "10/12/2026",
      "vista-mar": "Nova CPI",
      "site-lesan": "29/10/2026"
+    }
+   },
+   "fotos_origem": [],
+   "ordem": 699,
+   "distancia_mar": null,
+   "fotos": []
+  },
+  {
+   "slug": "p-ed-raimundo-gomes-aviacao",
+   "origem": "painel",
+   "id_painel": "ed-raimundo-gomes-aviacao",
+   "fase": "Em obras",
+   "chamada": "Aviação",
+   "nome": "Ed. Raimundo Gomes",
+   "subtitulo": "Em obras na Aviação, Praia Grande",
+   "local": "Aviação, Praia Grande - SP",
+   "bairro": "Aviação",
+   "valores_atualizados_em": "10/12/2026",
+   "ficha": {
+    "Dormitórios": "2 dormitórios",
+    "Área privativa": "70 m²",
+    "Vagas": "2 vagas",
+    "Entrega prevista": "A confirmar",
+    "Unidades disponíveis": "2"
+   },
+   "valores_texto": {
+    "Preço total anunciado": "R$ 599.000"
+   },
+   "valores": {
+    "Preço total anunciado": 599000
+   },
+   "endereco": "Rua Alberto Santos Dumont, 90 - Aviação - Praia Grande/SP",
+   "cep": null,
+   "geo": null,
+   "preco_total": 599000,
+   "entrega_iso": null,
+   "tipologias": [
+    {
+     "tipologia": "2 dormitórios",
+     "area": "70 m²",
+     "vagas": "2 vagas",
+     "a_partir": "R$ 599.000",
+     "qtd": 2
+    }
+   ],
+   "fluxo": [],
+   "fluxo_notas": [
+    "Pagamento à vista ou com financiamento bancário. Peça a simulação."
+   ],
+   "financiamento_direto": false,
+   "diferenciais": [],
+   "entorno": [],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Ed. Raimundo Gomes?",
+     "resposta": "O Ed. Raimundo Gomes fica na Aviação, em Praia Grande (SP), Rua Alberto Santos Dumont, 90 - Aviação - Praia Grande/SP."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Ed. Raimundo Gomes?",
+     "resposta": "A unidade de referência custa R$ 599.000. Há 2 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
+    },
+    {
+     "pergunta": "Quando é a entrega do Ed. Raimundo Gomes?",
+     "resposta": "A entrega está prevista para a confirmar. Fase atual: em obras."
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem do Ed. Raimundo Gomes?",
+     "resposta": "2 dormitórios, área privativa de 70 m²."
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "185",
+     "andar": null,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 70,
+     "valor": 599000,
+     "vagas": 2,
+     "card": {
+      "unidade": "185",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 70,
+      "vagas": "2",
+      "valor": 599000,
+      "fase": "obra",
+      "tabela": "08/12/2026"
+     }
+    },
+    {
+     "unidade": "175",
+     "andar": null,
+     "tipologia": "2 dorms (1 suíte)",
+     "dm": "2",
+     "area": 70.01,
+     "valor": 700000,
+     "vagas": 2,
+     "card": {
+      "unidade": "175",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 1,
+      "tipologia": "2 dorms (1 suíte)",
+      "area": 70.01,
+      "vagas": "2",
+      "valor": 700000,
+      "fase": "obra",
+      "tabela": "10/12/2026"
+     }
+    }
+   ],
+   "unidades_tabela": "10/12/2026",
+   "card_predio": {
+    "bairro": "Aviação",
+    "cidade": "Praia Grande",
+    "entrega": "",
+    "endereco": "Rua Alberto Santos Dumont, 90 - Aviação - Praia Grande/SP",
+    "nome": "Ed. Raimundo Gomes",
+    "lazer": [],
+    "diferenciais": [],
+    "modalidade": "",
+    "tabelas": {
+     "drive-mes": "10/12/2026"
     }
    },
    "fotos_origem": [],
@@ -43999,7 +43539,7 @@
     "modalidade": "bancario",
     "tabelas": {
      "lancamentos": "Novembro 2026 (REF: 02/11/2026)",
-     "usados": "26/11/2026"
+     "usados": "03/12/2026"
     }
    },
    "fotos_origem": [],
@@ -45633,7 +45173,7 @@
     "modalidade": "bancario",
     "tabelas": {
      "lancamentos": "30/11/2026",
-     "usados": "26/11/2026"
+     "usados": "03/12/2026"
     }
    },
    "fotos_origem": [],
@@ -61420,7 +60960,7 @@
       "vagas": "3",
       "valor": 999000,
       "fase": "obra",
-      "tabela": "setembro/2026"
+      "tabela": "dezembro/2026"
      }
     },
     {
@@ -61950,7 +61490,7 @@
       "vagas": "3",
       "valor": 1049000,
       "fase": "obra",
-      "tabela": "setembro/2026"
+      "tabela": "dezembro/2026"
      }
     },
     {
@@ -64731,7 +64271,7 @@
     "modalidade": "direto_e_bancario",
     "tabelas": {
      "lanc-drive": "17/11/2026",
-     "drive-mes": "setembro/2026"
+     "drive-mes": "dezembro/2026"
     }
    },
    "fotos_origem": [],
@@ -64900,7 +64440,7 @@
    "subtitulo": "Em obras na Guilhermina, Praia Grande",
    "local": "Guilhermina, Praia Grande - SP",
    "bairro": "Guilhermina",
-   "valores_atualizados_em": "setembro/2026",
+   "valores_atualizados_em": "dezembro/2026",
    "ficha": {
     "Dormitórios": "3 dormitórios",
     "Área privativa": "104 m²",
@@ -64909,22 +64449,22 @@
     "Unidades disponíveis": "3"
    },
    "valores_texto": {
-    "Preço total anunciado": "R$ 779.000"
+    "Preço total anunciado": "R$ 819.000"
    },
    "valores": {
-    "Preço total anunciado": 779000
+    "Preço total anunciado": 819000
    },
    "endereco": "Rua João Sampaio, 532 - Guilhermina - Praia Grande/SP",
    "cep": null,
    "geo": null,
-   "preco_total": 779000,
+   "preco_total": 819000,
    "entrega_iso": "2027-12-01",
    "tipologias": [
     {
      "tipologia": "3 dormitórios",
      "area": "104 m²",
      "vagas": "3 vagas",
-     "a_partir": "R$ 779.000",
+     "a_partir": "R$ 819.000",
      "qtd": 3
     }
    ],
@@ -64942,7 +64482,7 @@
     },
     {
      "pergunta": "Quanto custa um apartamento no Maresias Beach?",
-     "resposta": "A unidade de referência custa R$ 779.000. Há 3 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
+     "resposta": "A unidade de referência custa R$ 819.000. Há 3 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
     },
     {
      "pergunta": "Quando é a entrega do Maresias Beach?",
@@ -64960,7 +64500,7 @@
      "tipologia": "3 dorms (1 suíte)",
      "dm": "3",
      "area": 104.42,
-     "valor": 779000,
+     "valor": 819000,
      "vagas": 3,
      "card": {
       "unidade": "42",
@@ -64970,9 +64510,9 @@
       "tipologia": "3 dorms (1 suíte)",
       "area": 104.42,
       "vagas": "3 privativas",
-      "valor": 779000,
+      "valor": 819000,
       "fase": "obra",
-      "tabela": "setembro/2026"
+      "tabela": "dezembro/2026"
      }
     },
     {
@@ -64981,7 +64521,7 @@
      "tipologia": "3 dorms (1 suíte)",
      "dm": "3",
      "area": 104.42,
-     "valor": 809000,
+     "valor": 869000,
      "vagas": 3,
      "card": {
       "unidade": "142",
@@ -64991,9 +64531,9 @@
       "tipologia": "3 dorms (1 suíte)",
       "area": 104.42,
       "vagas": "3 privativas",
-      "valor": 809000,
+      "valor": 869000,
       "fase": "obra",
-      "tabela": "setembro/2026"
+      "tabela": "dezembro/2026"
      }
     },
     {
@@ -65002,7 +64542,7 @@
      "tipologia": "3 dorms (1 suíte)",
      "dm": "3",
      "area": 104.42,
-     "valor": 839000,
+     "valor": 899000,
      "vagas": 3,
      "card": {
       "unidade": "141",
@@ -65012,13 +64552,13 @@
       "tipologia": "3 dorms (1 suíte)",
       "area": 104.42,
       "vagas": "3 privativas",
-      "valor": 839000,
+      "valor": 899000,
       "fase": "obra",
-      "tabela": "setembro/2026"
+      "tabela": "dezembro/2026"
      }
     }
    ],
-   "unidades_tabela": "setembro/2026",
+   "unidades_tabela": "dezembro/2026",
    "card_predio": {
     "bairro": "Guilhermina",
     "cidade": "Praia Grande",
@@ -65029,7 +64569,7 @@
     "diferenciais": [],
     "modalidade": "",
     "tabelas": {
-     "drive-mes": "setembro/2026"
+     "drive-mes": "dezembro/2026"
     }
    },
    "fotos_origem": [],
@@ -66374,8 +65914,8 @@
     "modalidade": "direto",
     "tabelas": {
      "lancamentos": "10/06/2026",
-     "frente-mar": "02/12/2026",
-     "vista-mar": "Nova Home 24/09/2026"
+     "frente-mar": "09/12/2026",
+     "vista-mar": "09/12/2026"
     }
    },
    "fotos_origem": [],
@@ -66393,12 +65933,12 @@
    "subtitulo": "Lançamento no Ocian, Praia Grande",
    "local": "Ocian, Praia Grande - SP",
    "bairro": "Ocian",
-   "valores_atualizados_em": "25/09/2026",
+   "valores_atualizados_em": "30/10/2026",
    "ficha": {
     "Dormitórios": "Sob consulta",
     "Área privativa": "63 a 101 m²",
     "Entrega prevista": "2026",
-    "Unidades disponíveis": "16"
+    "Unidades disponíveis": "15"
    },
    "valores_texto": {
     "Preço total anunciado": "R$ 604.089",
@@ -66419,7 +65959,7 @@
      "area": "63 a 101 m²",
      "vagas": "Sob consulta",
      "a_partir": "R$ 604.089",
-     "qtd": 16
+     "qtd": 15
     }
    ],
    "fluxo": [],
@@ -66436,7 +65976,7 @@
     },
     {
      "pergunta": "Quanto custa um apartamento no Merlot Residence?",
-     "resposta": "A unidade de referência custa R$ 604.089. Há 16 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
+     "resposta": "A unidade de referência custa R$ 604.089. Há 15 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
     },
     {
      "pergunta": "Quando é a entrega do Merlot Residence?",
@@ -66465,30 +66005,9 @@
       "parcela": 5720.84,
       "renda": 19100,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 60409
-    },
-    {
-     "unidade": "75",
-     "andar": 7,
-     "tipologia": "",
-     "dm": null,
-     "area": 64,
-     "valor": 609209,
-     "card": {
-      "unidade": "75",
-      "area": 64,
-      "valor": 609208.8,
-      "entrada": 60920.88,
-      "chaves": 60920.88,
-      "financ": 487367.04,
-      "parcela": 5769.11,
-      "renda": 19300,
-      "fase": "lancamento",
-      "tabela": "25/09/2026"
-     },
-     "entrada": 60921
     },
     {
      "unidade": "86",
@@ -66507,7 +66026,7 @@
       "parcela": 5834.76,
       "renda": 19500,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 61617
     },
@@ -66528,7 +66047,7 @@
       "parcela": 5883.99,
       "renda": 19700,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 62139
     },
@@ -66549,7 +66068,7 @@
       "parcela": 5950.95,
       "renda": 19900,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 62849
     },
@@ -66570,7 +66089,7 @@
       "parcela": 6001.17,
       "renda": 20100,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 63382
     },
@@ -66591,7 +66110,7 @@
       "parcela": 6069.47,
       "renda": 20300,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 64106
     },
@@ -66612,7 +66131,7 @@
       "parcela": 6098.35,
       "renda": 20400,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 64413
     },
@@ -66633,7 +66152,7 @@
       "parcela": 6816.84,
       "renda": 22800,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 72033
     },
@@ -66654,7 +66173,7 @@
       "parcela": 6963.59,
       "renda": 23300,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 73589
     },
@@ -66675,7 +66194,7 @@
       "parcela": 8201.59,
       "renda": 27400,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 86719
     },
@@ -66696,7 +66215,7 @@
       "parcela": 8324.23,
       "renda": 27800,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 88020
     },
@@ -66717,7 +66236,7 @@
       "parcela": 8448.72,
       "renda": 28200,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 89340
     },
@@ -66738,7 +66257,7 @@
       "parcela": 8575.08,
       "renda": 28600,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 90680
     },
@@ -66759,7 +66278,7 @@
       "parcela": 8833.5,
       "renda": 29500,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 93421
     },
@@ -66780,12 +66299,12 @@
       "parcela": 9266.32,
       "renda": 30900,
       "fase": "lancamento",
-      "tabela": "25/09/2026"
+      "tabela": "30/10/2026"
      },
      "entrada": 98012
     }
    ],
-   "unidades_tabela": "25/09/2026",
+   "unidades_tabela": "30/10/2026",
    "card_predio": {
     "bairro": "Ocian",
     "cidade": "Praia Grande",
@@ -66796,7 +66315,7 @@
     "diferenciais": [],
     "modalidade": "bancario",
     "tabelas": {
-     "lancamentos": "25/09/2026"
+     "lancamentos": "30/10/2026"
     }
    },
    "fotos_origem": [],
@@ -76400,7 +75919,7 @@
    "subtitulo": "Em obras no Canto do Forte, Praia Grande",
    "local": "Canto do Forte, Praia Grande - SP",
    "bairro": "Canto do Forte",
-   "valores_atualizados_em": "01/11/2026",
+   "valores_atualizados_em": "01/12/2026",
    "ficha": {
     "Dormitórios": "3 dormitórios",
     "Área privativa": "133 a 256 m²",
@@ -77826,7 +77345,7 @@
      "chaves": 2011544
     }
    ],
-   "unidades_tabela": "01/11/2026",
+   "unidades_tabela": "01/12/2026",
    "card_predio": {
     "bairro": "Canto do Forte",
     "cidade": "Praia Grande",
@@ -77837,7 +77356,7 @@
     "diferenciais": [],
     "modalidade": "direto",
     "tabelas": {
-     "lanc-drive": "01/11/2026"
+     "lanc-drive": "01/12/2026"
     }
    },
    "fotos_origem": [],
@@ -94661,13 +94180,13 @@
    "subtitulo": "Lançamento na Flórida, Praia Grande",
    "local": "Flórida, Praia Grande - SP",
    "bairro": "Flórida",
-   "valores_atualizados_em": "21/10/2026",
+   "valores_atualizados_em": "sem data (arquivo de dez/2026)",
    "ficha": {
     "Dormitórios": "2 ou 3 dormitórios",
     "Área privativa": "81 a 120 m²",
     "Vagas": "1 ou 2 vagas",
     "Entrega prevista": "Julho / 2028",
-    "Unidades disponíveis": "113"
+    "Unidades disponíveis": "108"
    },
    "valores_texto": {
     "Entrada": "R$ 247.566",
@@ -94700,7 +94219,7 @@
      "area": "81 a 84 m²",
      "vagas": "1 vaga",
      "a_partir": "R$ 745.000",
-     "qtd": 103
+     "qtd": 98
     },
     {
      "tipologia": "3 dormitórios",
@@ -94752,7 +94271,7 @@
     },
     {
      "pergunta": "Quanto custa um apartamento no Res. Évora?",
-     "resposta": "A unidade de referência custa R$ 825.219. Há 113 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
+     "resposta": "A unidade de referência custa R$ 825.219. Há 108 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
     },
     {
      "pergunta": "Qual a entrada do Res. Évora e como fica o parcelamento?",
@@ -96319,90 +95838,6 @@
      }
     },
     {
-     "unidade": "34 B",
-     "andar": 3,
-     "tipologia": "2 dorms",
-     "dm": "2",
-     "area": 83.32,
-     "valor": 880627,
-     "vagas": 1,
-     "card": {
-      "unidade": "34 B",
-      "dm": "2",
-      "dorm": 2,
-      "tipologia": "2 dorms",
-      "det": "Torre B",
-      "area": 83.32,
-      "vagas": "1",
-      "valor": 880626.58,
-      "entrada": 264187.97,
-      "chaves": 88062.66,
-      "fase": "lancamento",
-      "tabela": "21/10/2026",
-      "fluxo": {
-       "entrada": 264187.97,
-       "chaves": 88062.66,
-       "anualQtd": 8,
-       "anualVal": 11007.83,
-       "parcQtd": 100,
-       "parcVal": 4403.13
-      }
-     },
-     "entrada": 264188,
-     "mensais": [
-      100,
-      4403
-     ],
-     "periodicas": [
-      8,
-      11008,
-      "anuais"
-     ],
-     "chaves": 88063
-    },
-    {
-     "unidade": "44 B",
-     "andar": 4,
-     "tipologia": "2 dorms",
-     "dm": "2",
-     "area": 83.32,
-     "valor": 880627,
-     "vagas": 1,
-     "card": {
-      "unidade": "44 B",
-      "dm": "2",
-      "dorm": 2,
-      "tipologia": "2 dorms",
-      "det": "Torre B",
-      "area": 83.32,
-      "vagas": "1",
-      "valor": 880626.58,
-      "entrada": 264187.97,
-      "chaves": 88062.66,
-      "fase": "lancamento",
-      "tabela": "21/10/2026",
-      "fluxo": {
-       "entrada": 264187.97,
-       "chaves": 88062.66,
-       "anualQtd": 8,
-       "anualVal": 11007.83,
-       "parcQtd": 100,
-       "parcVal": 4403.13
-      }
-     },
-     "entrada": 264188,
-     "mensais": [
-      100,
-      4403
-     ],
-     "periodicas": [
-      8,
-      11008,
-      "anuais"
-     ],
-     "chaves": 88063
-    },
-    {
      "unidade": "36 B",
      "andar": 3,
      "tipologia": "2 dorms",
@@ -96843,48 +96278,6 @@
      }
     },
     {
-     "unidade": "54 B",
-     "andar": 5,
-     "tipologia": "2 dorms",
-     "dm": "2",
-     "area": 83.32,
-     "valor": 888959,
-     "vagas": 1,
-     "card": {
-      "unidade": "54 B",
-      "dm": "2",
-      "dorm": 2,
-      "tipologia": "2 dorms",
-      "det": "Torre B",
-      "area": 83.32,
-      "vagas": "1",
-      "valor": 888958.58,
-      "entrada": 266687.57,
-      "chaves": 88895.86,
-      "fase": "lancamento",
-      "tabela": "21/10/2026",
-      "fluxo": {
-       "entrada": 266687.57,
-       "chaves": 88895.86,
-       "anualQtd": 8,
-       "anualVal": 11111.98,
-       "parcQtd": 100,
-       "parcVal": 4444.79
-      }
-     },
-     "entrada": 266688,
-     "mensais": [
-      100,
-      4445
-     ],
-     "periodicas": [
-      8,
-      11112,
-      "anuais"
-     ],
-     "chaves": 88896
-    },
-    {
      "unidade": "56 B",
      "andar": 5,
      "tipologia": "2 dorms",
@@ -96978,48 +96371,6 @@
      "vagas": 1,
      "card": {
       "unidade": "38 B",
-      "dm": "2",
-      "dorm": 2,
-      "tipologia": "2 dorms",
-      "det": "Torre B",
-      "area": 83.15,
-      "vagas": "1",
-      "valor": 890890.72,
-      "entrada": 267267.22,
-      "chaves": 89089.07,
-      "fase": "lancamento",
-      "tabela": "21/10/2026",
-      "fluxo": {
-       "entrada": 267267.22,
-       "chaves": 89089.07,
-       "anualQtd": 8,
-       "anualVal": 11136.13,
-       "parcQtd": 100,
-       "parcVal": 4454.45
-      }
-     },
-     "entrada": 267267,
-     "mensais": [
-      100,
-      4454
-     ],
-     "periodicas": [
-      8,
-      11136,
-      "anuais"
-     ],
-     "chaves": 89089
-    },
-    {
-     "unidade": "48 B",
-     "andar": 4,
-     "tipologia": "2 dorms",
-     "dm": "2",
-     "area": 83.15,
-     "valor": 890891,
-     "vagas": 1,
-     "card": {
-      "unidade": "48 B",
       "dm": "2",
       "dorm": 2,
       "tipologia": "2 dorms",
@@ -98427,48 +97778,6 @@
      "chaves": 93631
     },
     {
-     "unidade": "127 B",
-     "andar": 12,
-     "tipologia": "2 dorms",
-     "dm": "2",
-     "area": 83.15,
-     "valor": 936307,
-     "vagas": 1,
-     "card": {
-      "unidade": "127 B",
-      "dm": "2",
-      "dorm": 2,
-      "tipologia": "2 dorms",
-      "det": "Torre B",
-      "area": 83.15,
-      "vagas": "1",
-      "valor": 936307.25,
-      "entrada": 280892.17,
-      "chaves": 93630.72,
-      "fase": "lancamento",
-      "tabela": "21/10/2026",
-      "fluxo": {
-       "entrada": 280892.17,
-       "chaves": 93630.72,
-       "anualQtd": 8,
-       "anualVal": 11703.84,
-       "parcQtd": 100,
-       "parcVal": 4681.54
-      }
-     },
-     "entrada": 280892,
-     "mensais": [
-      100,
-      4682
-     ],
-     "periodicas": [
-      8,
-      11704,
-      "anuais"
-     ],
-     "chaves": 93631
-    },
-    {
      "unidade": "134 A",
      "andar": 13,
      "tipologia": "2 dorms (1 suíte)",
@@ -98852,7 +98161,7 @@
      }
     }
    ],
-   "unidades_tabela": "21/10/2026",
+   "unidades_tabela": "sem data (arquivo de dez/2026)",
    "card_predio": {
     "bairro": "Flórida",
     "cidade": "Praia Grande",
@@ -98867,11 +98176,212 @@
     "modalidade": "direto",
     "tabelas": {
      "lesan": "26/11/2026",
-     "lanc-drive": "21/10/2026"
+     "lanc-drive": "sem data (arquivo de dez/2026)"
     }
    },
    "fotos_origem": [],
    "ordem": 599,
+   "distancia_mar": null,
+   "fotos": []
+  },
+  {
+   "slug": "p-res-florenca-construtora",
+   "origem": "painel",
+   "id_painel": "res-florenca-construtora",
+   "fase": "Em obras",
+   "chamada": "Aviação",
+   "nome": "Res. Florença",
+   "subtitulo": "Em obras na Aviação, Praia Grande",
+   "local": "Aviação, Praia Grande - SP",
+   "bairro": "Aviação",
+   "valores_atualizados_em": "sem data (arquivo de 09/12/2026)",
+   "ficha": {
+    "Dormitórios": "3 dormitórios",
+    "Área privativa": "104 m²",
+    "Vagas": "2 vagas",
+    "Entrega prevista": "Julho / 2027",
+    "Unidades disponíveis": "2"
+   },
+   "valores_texto": {
+    "Entrada": "R$ 329.827",
+    "Mensais": "80 × R$ 6.871",
+    "Anuais": "6 × R$ 18.324",
+    "Intermediárias": "R$ 109.942",
+    "Preço total anunciado": "R$ 1.099.424"
+   },
+   "valores": {
+    "Entrada": 329827,
+    "Mensais": {
+     "qtd": 80,
+     "valor": 6871
+    },
+    "Anuais": {
+     "qtd": 6,
+     "valor": 18324
+    },
+    "Preço total anunciado": 1099424
+   },
+   "endereco": "Av. Luzia Encarnação Vidal, 316 - Aviação - Praia Grande/SP",
+   "cep": null,
+   "geo": null,
+   "preco_total": 1099424,
+   "entrega_iso": "2027-07-01",
+   "tipologias": [
+    {
+     "tipologia": "3 dormitórios",
+     "area": "104 m²",
+     "vagas": "2 vagas",
+     "a_partir": "R$ 1.099.424",
+     "qtd": 2
+    }
+   ],
+   "fluxo": [
+    {
+     "quando": "Na assinatura",
+     "titulo": "Entrada",
+     "valor": "R$ 329.827",
+     "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "80 parcelas mensais",
+     "valor": "R$ 6.871",
+     "detalhe": "R$ 549.712 no total, mais 6 parcelas anuais de R$ 18.324."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "Parcela única",
+     "valor": "R$ 109.942"
+    }
+   ],
+   "fluxo_notas": [],
+   "financiamento_direto": false,
+   "diferenciais": [],
+   "entorno": [],
+   "faq": [
+    {
+     "pergunta": "Onde fica o Res. Florença?",
+     "resposta": "O Res. Florença fica na Aviação, em Praia Grande (SP), Av. Luzia Encarnação Vidal, 316 - Aviação - Praia Grande/SP."
+    },
+    {
+     "pergunta": "Quanto custa um apartamento no Res. Florença?",
+     "resposta": "A unidade de referência custa R$ 1.099.424. Há 2 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
+    },
+    {
+     "pergunta": "Qual a entrada do Res. Florença e como fica o parcelamento?",
+     "resposta": "No fluxo da unidade de referência: entrada de R$ 329.827, 80 parcelas mensais de R$ 6.871, 6 parcelas anuais de R$ 18.324. As condições podem mudar."
+    },
+    {
+     "pergunta": "Quando é a entrega do Res. Florença?",
+     "resposta": "A entrega está prevista para julho de 2027. Fase atual: em obras."
+    },
+    {
+     "pergunta": "Quantos dormitórios e qual a metragem do Res. Florença?",
+     "resposta": "3 dormitórios, área privativa de 104 m²."
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "113",
+     "andar": null,
+     "tipologia": "3 dorms",
+     "dm": "3",
+     "area": 104.38,
+     "valor": 1099424,
+     "vagas": 2,
+     "card": {
+      "unidade": "113",
+      "dm": "3",
+      "dorm": 3,
+      "tipologia": "3 dorms",
+      "area": 104.38,
+      "vagas": "2",
+      "valor": 1099424.1,
+      "entrada": 329827.23,
+      "fase": "obra",
+      "tabela": "sem data (arquivo de 09/12/2026)",
+      "fluxo": {
+       "entrada": 329827.23,
+       "anualQtd": 6,
+       "anualVal": 18323.74,
+       "parcQtd": 80,
+       "parcVal": 6871.4,
+       "unica": 109942.41
+      }
+     },
+     "entrada": 329827,
+     "mensais": [
+      80,
+      6871
+     ],
+     "periodicas": [
+      6,
+      18324,
+      "anuais"
+     ],
+     "unica": 109942
+    },
+    {
+     "unidade": "112",
+     "andar": null,
+     "tipologia": "3 dorms",
+     "dm": "3",
+     "area": 104.33,
+     "valor": 1164283,
+     "vagas": 2,
+     "card": {
+      "unidade": "112",
+      "dm": "3",
+      "dorm": 3,
+      "tipologia": "3 dorms",
+      "area": 104.33,
+      "vagas": "2",
+      "valor": 1164283.15,
+      "entrada": 349284.95,
+      "fase": "obra",
+      "tabela": "sem data (arquivo de 09/12/2026)",
+      "fluxo": {
+       "entrada": 349284.95,
+       "anualQtd": 6,
+       "anualVal": 19404.72,
+       "parcQtd": 80,
+       "parcVal": 7276.77,
+       "unica": 116428.32
+      }
+     },
+     "entrada": 349285,
+     "mensais": [
+      80,
+      7277
+     ],
+     "periodicas": [
+      6,
+      19405,
+      "anuais"
+     ],
+     "unica": 116428
+    }
+   ],
+   "unidades_tabela": "sem data (arquivo de 09/12/2026)",
+   "card_predio": {
+    "bairro": "Aviação",
+    "cidade": "Praia Grande",
+    "entrega": "Jul/2027",
+    "endereco": "Av. Luzia Encarnação Vidal, 316 - Aviação - Praia Grande/SP",
+    "nome": "Res. Florença",
+    "lazer": [],
+    "diferenciais": [
+     "Torre única de 17 andares, 85 apartamentos, 2 elevadores",
+     "Lazer: piscinas, prainha, fitness, crossfit, spa, cinema, quadra, coworking, espaço gourmet"
+    ],
+    "modalidade": "",
+    "tabelas": {
+     "drive-mes": "sem data (arquivo de 09/12/2026)",
+     "usados": "09/12/2026"
+    }
+   },
+   "fotos_origem": [],
+   "ordem": 699,
    "distancia_mar": null,
    "fotos": []
   },
@@ -98885,7 +98395,7 @@
    "subtitulo": "Em obras na Vila Mirim, Praia Grande",
    "local": "Vila Mirim, Praia Grande - SP",
    "bairro": "Vila Mirim",
-   "valores_atualizados_em": "setembro/2026",
+   "valores_atualizados_em": "dezembro/2026",
    "ficha": {
     "Dormitórios": "2 dormitórios",
     "Área privativa": "58 a 79 m²",
@@ -98966,7 +98476,7 @@
      "tipologia": "2 dorms (1 suíte)",
      "dm": "2",
      "area": 79,
-     "valor": 457000,
+     "valor": 409000,
      "vagas": 2,
      "card": {
       "unidade": "31",
@@ -98976,9 +98486,9 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 79,
       "vagas": "2",
-      "valor": 457000,
+      "valor": 409000,
       "fase": "obra",
-      "tabela": "setembro/2026"
+      "tabela": "dezembro/2026"
      }
     },
     {
@@ -98987,7 +98497,7 @@
      "tipologia": "2 dorms (1 suíte)",
      "dm": "2",
      "area": 79,
-     "valor": 477000,
+     "valor": 429000,
      "vagas": 2,
      "card": {
       "unidade": "61",
@@ -98997,13 +98507,13 @@
       "tipologia": "2 dorms (1 suíte)",
       "area": 79,
       "vagas": "2",
-      "valor": 477000,
+      "valor": 429000,
       "fase": "obra",
-      "tabela": "setembro/2026"
+      "tabela": "dezembro/2026"
      }
     }
    ],
-   "unidades_tabela": "setembro/2026",
+   "unidades_tabela": "dezembro/2026",
    "card_predio": {
     "bairro": "Vila Mirim",
     "cidade": "Praia Grande",
@@ -99014,7 +98524,7 @@
     "diferenciais": [],
     "modalidade": "",
     "tabelas": {
-     "drive-mes": "setembro/2026"
+     "drive-mes": "dezembro/2026"
     }
    },
    "fotos_origem": [],
@@ -99645,13 +99155,13 @@
    "subtitulo": "Em obras no Caiçara, Praia Grande",
    "local": "Caiçara, Praia Grande - SP",
    "bairro": "Caiçara",
-   "valores_atualizados_em": "21/10/2026",
+   "valores_atualizados_em": "sem data (arquivo de dez/2026)",
    "ficha": {
     "Dormitórios": "2 ou 3 dormitórios",
     "Área privativa": "83 a 120 m²",
     "Vagas": "1 ou 2 vagas",
     "Entrega prevista": "Dezembro / 2028",
-    "Unidades disponíveis": "63"
+    "Unidades disponíveis": "56"
    },
    "valores_texto": {
     "Entrada": "R$ 249.637",
@@ -99684,14 +99194,14 @@
      "area": "83 a 88 m²",
      "vagas": "1 vaga",
      "a_partir": "R$ 832.122",
-     "qtd": 42
+     "qtd": 40
     },
     {
      "tipologia": "3 dormitórios",
      "area": "117 a 120 m²",
      "vagas": "2 vagas",
      "a_partir": "R$ 1.177.234",
-     "qtd": 21
+     "qtd": 16
     }
    ],
    "fluxo": [
@@ -99740,7 +99250,7 @@
     },
     {
      "pergunta": "Quanto custa um apartamento no Res. Portugal?",
-     "resposta": "A unidade de referência custa R$ 832.122. Há 63 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
+     "resposta": "A unidade de referência custa R$ 832.122. Há 56 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
     },
     {
      "pergunta": "Qual a entrada do Res. Portugal e como fica o parcelamento?",
@@ -100807,48 +100317,6 @@
      "chaves": 86641
     },
     {
-     "unidade": "185 A",
-     "andar": 18,
-     "tipologia": "2 dorms",
-     "dm": "2",
-     "area": 85.71,
-     "valor": 866406,
-     "vagas": 1,
-     "card": {
-      "unidade": "185 A",
-      "dm": "2",
-      "dorm": 2,
-      "tipologia": "2 dorms",
-      "det": "Torre A",
-      "area": 85.71,
-      "vagas": "1",
-      "valor": 866406.39,
-      "entrada": 259921.92,
-      "chaves": 86640.64,
-      "fase": "obra",
-      "tabela": "21/10/2026",
-      "fluxo": {
-       "entrada": 259921.92,
-       "chaves": 86640.64,
-       "anualQtd": 8,
-       "anualVal": 10830.08,
-       "parcQtd": 100,
-       "parcVal": 4332.03
-      }
-     },
-     "entrada": 259922,
-     "mensais": [
-      100,
-      4332
-     ],
-     "periodicas": [
-      8,
-      10830,
-      "anuais"
-     ],
-     "chaves": 86641
-    },
-    {
      "unidade": "55 B",
      "andar": 5,
      "tipologia": "2 dorms",
@@ -101311,48 +100779,6 @@
      "chaves": 88212
     },
     {
-     "unidade": "83 B",
-     "andar": 8,
-     "tipologia": "2 dorms",
-     "dm": "2",
-     "area": 86.17,
-     "valor": 882118,
-     "vagas": 1,
-     "card": {
-      "unidade": "83 B",
-      "dm": "2",
-      "dorm": 2,
-      "tipologia": "2 dorms",
-      "det": "Torre B",
-      "area": 86.17,
-      "vagas": "1",
-      "valor": 882117.98,
-      "entrada": 264635.39,
-      "chaves": 88211.8,
-      "fase": "obra",
-      "tabela": "21/10/2026",
-      "fluxo": {
-       "entrada": 264635.39,
-       "chaves": 88211.8,
-       "anualQtd": 8,
-       "anualVal": 11026.47,
-       "parcQtd": 100,
-       "parcVal": 4410.59
-      }
-     },
-     "entrada": 264635,
-     "mensais": [
-      100,
-      4411
-     ],
-     "periodicas": [
-      8,
-      11026,
-      "anuais"
-     ],
-     "chaves": 88212
-    },
-    {
      "unidade": "195 A",
      "andar": 19,
      "tipologia": "2 dorms",
@@ -101773,90 +101199,6 @@
      "chaves": 120057
     },
     {
-     "unidade": "73 A",
-     "andar": 7,
-     "tipologia": "3 dorms",
-     "dm": "3",
-     "area": 116.66,
-     "valor": 1212232,
-     "vagas": 2,
-     "card": {
-      "unidade": "73 A",
-      "dm": "3",
-      "dorm": 3,
-      "tipologia": "3 dorms",
-      "det": "Torre A",
-      "area": 116.66,
-      "vagas": "2",
-      "valor": 1212231.56,
-      "entrada": 363669.47,
-      "chaves": 121223.16,
-      "fase": "obra",
-      "tabela": "21/10/2026",
-      "fluxo": {
-       "entrada": 363669.47,
-       "chaves": 121223.16,
-       "anualQtd": 8,
-       "anualVal": 15152.89,
-       "parcQtd": 100,
-       "parcVal": 6061.16
-      }
-     },
-     "entrada": 363669,
-     "mensais": [
-      100,
-      6061
-     ],
-     "periodicas": [
-      8,
-      15153,
-      "anuais"
-     ],
-     "chaves": 121223
-    },
-    {
-     "unidade": "83 A",
-     "andar": 8,
-     "tipologia": "3 dorms",
-     "dm": "3",
-     "area": 116.66,
-     "valor": 1212232,
-     "vagas": 2,
-     "card": {
-      "unidade": "83 A",
-      "dm": "3",
-      "dorm": 3,
-      "tipologia": "3 dorms",
-      "det": "Torre A",
-      "area": 116.66,
-      "vagas": "2",
-      "valor": 1212231.56,
-      "entrada": 363669.47,
-      "chaves": 121223.16,
-      "fase": "obra",
-      "tabela": "21/10/2026",
-      "fluxo": {
-       "entrada": 363669.47,
-       "chaves": 121223.16,
-       "anualQtd": 8,
-       "anualVal": 15152.89,
-       "parcQtd": 100,
-       "parcVal": 6061.16
-      }
-     },
-     "entrada": 363669,
-     "mensais": [
-      100,
-      6061
-     ],
-     "periodicas": [
-      8,
-      15153,
-      "anuais"
-     ],
-     "chaves": 121223
-    },
-    {
      "unidade": "11 B",
      "andar": 1,
      "tipologia": "3 dorms",
@@ -102275,135 +101617,9 @@
       "anuais"
      ],
      "chaves": 130215
-    },
-    {
-     "unidade": "42 B",
-     "andar": 4,
-     "tipologia": "3 dorms",
-     "dm": "3",
-     "area": 118.91,
-     "valor": 1302147,
-     "vagas": 2,
-     "card": {
-      "unidade": "42 B",
-      "dm": "3",
-      "dorm": 3,
-      "tipologia": "3 dorms",
-      "det": "Torre B",
-      "area": 118.91,
-      "vagas": "2",
-      "valor": 1302146.55,
-      "entrada": 390643.96,
-      "chaves": 130214.65,
-      "fase": "obra",
-      "tabela": "21/10/2026",
-      "fluxo": {
-       "entrada": 390643.96,
-       "chaves": 130214.65,
-       "anualQtd": 8,
-       "anualVal": 16276.83,
-       "parcQtd": 100,
-       "parcVal": 6510.73
-      }
-     },
-     "entrada": 390644,
-     "mensais": [
-      100,
-      6511
-     ],
-     "periodicas": [
-      8,
-      16277,
-      "anuais"
-     ],
-     "chaves": 130215
-    },
-    {
-     "unidade": "71 B",
-     "andar": 7,
-     "tipologia": "3 dorms",
-     "dm": "3",
-     "area": 119.54,
-     "valor": 1305647,
-     "vagas": 2,
-     "card": {
-      "unidade": "71 B",
-      "dm": "3",
-      "dorm": 3,
-      "tipologia": "3 dorms",
-      "det": "Torre B",
-      "area": 119.54,
-      "vagas": "2",
-      "valor": 1305646.96,
-      "entrada": 391694.09,
-      "chaves": 130564.7,
-      "fase": "obra",
-      "tabela": "21/10/2026",
-      "fluxo": {
-       "entrada": 391694.09,
-       "chaves": 130564.7,
-       "anualQtd": 8,
-       "anualVal": 16320.59,
-       "parcQtd": 100,
-       "parcVal": 6528.23
-      }
-     },
-     "entrada": 391694,
-     "mensais": [
-      100,
-      6528
-     ],
-     "periodicas": [
-      8,
-      16321,
-      "anuais"
-     ],
-     "chaves": 130565
-    },
-    {
-     "unidade": "52 B",
-     "andar": 5,
-     "tipologia": "3 dorms",
-     "dm": "3",
-     "area": 118.91,
-     "valor": 1314038,
-     "vagas": 2,
-     "card": {
-      "unidade": "52 B",
-      "dm": "3",
-      "dorm": 3,
-      "tipologia": "3 dorms",
-      "det": "Torre B",
-      "area": 118.91,
-      "vagas": "2",
-      "valor": 1314037.55,
-      "entrada": 394211.26,
-      "chaves": 131403.75,
-      "fase": "obra",
-      "tabela": "21/10/2026",
-      "fluxo": {
-       "entrada": 394211.26,
-       "chaves": 131403.75,
-       "anualQtd": 8,
-       "anualVal": 16425.47,
-       "parcQtd": 100,
-       "parcVal": 6570.19
-      }
-     },
-     "entrada": 394211,
-     "mensais": [
-      100,
-      6570
-     ],
-     "periodicas": [
-      8,
-      16425,
-      "anuais"
-     ],
-     "chaves": 131404
     }
    ],
-   "unidades_tabela": "21/10/2026",
+   "unidades_tabela": "sem data (arquivo de dez/2026)",
    "card_predio": {
     "bairro": "Caiçara",
     "cidade": "Praia Grande",
@@ -102418,7 +101634,7 @@
     ],
     "modalidade": "direto",
     "tabelas": {
-     "lanc-drive": "21/10/2026",
+     "lanc-drive": "sem data (arquivo de dez/2026)",
      "usados": "03/11/2026"
     }
    },
@@ -102657,14 +101873,14 @@
    "subtitulo": "Em obras no Caiçara, Praia Grande",
    "local": "Caiçara, Praia Grande - SP",
    "bairro": "Caiçara",
-   "valores_atualizados_em": "29/08/2026",
+   "valores_atualizados_em": "10/12/2026",
    "ficha": {
     "Dormitórios": "2 ou 3 dormitórios",
     "Área privativa": "80 a 112 m²",
     "Vagas": "2 vagas",
     "Entrega prevista": "Março / 2026",
     "Construtora": "Construmoura",
-    "Unidades disponíveis": "7"
+    "Unidades disponíveis": "15"
    },
    "valores_texto": {
     "Entrada": "R$ 132.352",
@@ -102703,8 +101919,8 @@
      "tipologia": "3 dormitórios",
      "area": "99 a 112 m²",
      "vagas": "2 vagas",
-     "a_partir": "R$ 814.588",
-     "qtd": 2
+     "a_partir": "R$ 790.000",
+     "qtd": 10
     }
    ],
    "fluxo": [
@@ -102738,7 +101954,7 @@
     },
     {
      "pergunta": "Quanto custa um apartamento no Res. Turim?",
-     "resposta": "A unidade de referência custa R$ 661.760. Há 7 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
+     "resposta": "A unidade de referência custa R$ 661.760. Há 15 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
     },
     {
      "pergunta": "Qual a entrada do Res. Turim e como fica o parcelamento?",
@@ -102980,6 +102196,27 @@
      "chaves": 104447
     },
     {
+     "unidade": "81",
+     "andar": null,
+     "tipologia": "3 dorms (1 suíte)",
+     "dm": "3",
+     "area": 100,
+     "valor": 790000,
+     "vagas": 2,
+     "card": {
+      "unidade": "81",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 1,
+      "tipologia": "3 dorms (1 suíte)",
+      "area": 100,
+      "vagas": "2",
+      "valor": 790000,
+      "fase": "obra",
+      "tabela": "10/12/2026"
+     }
+    },
+    {
      "unidade": "151",
      "andar": 19,
      "tipologia": "3 dorms (2 suítes)",
@@ -103025,6 +102262,27 @@
      "chaves": 122188
     },
     {
+     "unidade": "161",
+     "andar": null,
+     "tipologia": "3 dorms (1 suíte)",
+     "dm": "3",
+     "area": 99.34,
+     "valor": 850000,
+     "vagas": 2,
+     "card": {
+      "unidade": "161",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 1,
+      "tipologia": "3 dorms (1 suíte)",
+      "area": 99.34,
+      "vagas": "2",
+      "valor": 850000,
+      "fase": "obra",
+      "tabela": "09/12/2026"
+     }
+    },
+    {
      "unidade": "146",
      "andar": 18,
      "tipologia": "3 dorms (2 suítes)",
@@ -103068,9 +102326,243 @@
       "anuais"
      ],
      "chaves": 164975
+    },
+    {
+     "unidade": "31",
+     "andar": null,
+     "tipologia": "3 dorms (2 suítes)",
+     "dm": "3",
+     "area": 99.34,
+     "valor": 1118909,
+     "vagas": 2,
+     "card": {
+      "unidade": "31",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 2,
+      "tipologia": "3 dorms (2 suítes)",
+      "area": 99.34,
+      "vagas": "2",
+      "valor": 1118909.14,
+      "entrada": 447563.65,
+      "fase": "obra",
+      "tabela": "sem data (arquivo de 09/12/2026)",
+      "fluxo": {
+       "entrada": 447563.65,
+       "anualQtd": 5,
+       "anualVal": 22378.18,
+       "parcQtd": 60,
+       "parcVal": 9324.24
+      }
+     },
+     "entrada": 447564,
+     "mensais": [
+      60,
+      9324
+     ],
+     "periodicas": [
+      5,
+      22378,
+      "anuais"
+     ]
+    },
+    {
+     "unidade": "71",
+     "andar": null,
+     "tipologia": "3 dorms (2 suítes)",
+     "dm": "3",
+     "area": 99.34,
+     "valor": 1138777,
+     "vagas": 2,
+     "card": {
+      "unidade": "71",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 2,
+      "tipologia": "3 dorms (2 suítes)",
+      "area": 99.34,
+      "vagas": "2",
+      "valor": 1138777.14,
+      "entrada": 455510.85,
+      "fase": "obra",
+      "tabela": "sem data (arquivo de 09/12/2026)",
+      "fluxo": {
+       "entrada": 455510.85,
+       "anualQtd": 5,
+       "anualVal": 22775.54,
+       "parcQtd": 60,
+       "parcVal": 9489.81
+      }
+     },
+     "entrada": 455511,
+     "mensais": [
+      60,
+      9490
+     ],
+     "periodicas": [
+      5,
+      22776,
+      "anuais"
+     ]
+    },
+    {
+     "unidade": "91",
+     "andar": null,
+     "tipologia": "3 dorms (2 suítes)",
+     "dm": "3",
+     "area": 99.34,
+     "valor": 1148711,
+     "vagas": 2,
+     "card": {
+      "unidade": "91",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 2,
+      "tipologia": "3 dorms (2 suítes)",
+      "area": 99.34,
+      "vagas": "2",
+      "valor": 1148711.14,
+      "entrada": 459484.45,
+      "fase": "obra",
+      "tabela": "sem data (arquivo de 09/12/2026)",
+      "fluxo": {
+       "entrada": 459484.45,
+       "anualQtd": 5,
+       "anualVal": 22974.22,
+       "parcQtd": 60,
+       "parcVal": 9572.59
+      }
+     },
+     "entrada": 459484,
+     "mensais": [
+      60,
+      9573
+     ],
+     "periodicas": [
+      5,
+      22974,
+      "anuais"
+     ]
+    },
+    {
+     "unidade": "27",
+     "andar": null,
+     "tipologia": "3 dorms (2 suítes)",
+     "dm": "3",
+     "area": 102.48,
+     "valor": 1206740,
+     "vagas": 2,
+     "card": {
+      "unidade": "27",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 2,
+      "tipologia": "3 dorms (2 suítes)",
+      "area": 102.48,
+      "vagas": "2",
+      "valor": 1206739.92,
+      "entrada": 482695.97,
+      "fase": "obra",
+      "tabela": "sem data (arquivo de 09/12/2026)",
+      "fluxo": {
+       "entrada": 482695.97,
+       "anualQtd": 5,
+       "anualVal": 24134.8,
+       "parcQtd": 60,
+       "parcVal": 10056.17
+      }
+     },
+     "entrada": 482696,
+     "mensais": [
+      60,
+      10056
+     ],
+     "periodicas": [
+      5,
+      24135,
+      "anuais"
+     ]
+    },
+    {
+     "unidade": "37",
+     "andar": null,
+     "tipologia": "3 dorms (2 suítes)",
+     "dm": "3",
+     "area": 102.48,
+     "valor": 1216988,
+     "vagas": 2,
+     "card": {
+      "unidade": "37",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 2,
+      "tipologia": "3 dorms (2 suítes)",
+      "area": 102.48,
+      "vagas": "2",
+      "valor": 1216987.92,
+      "entrada": 486795.17,
+      "fase": "obra",
+      "tabela": "sem data (arquivo de 09/12/2026)",
+      "fluxo": {
+       "entrada": 486795.17,
+       "anualQtd": 5,
+       "anualVal": 24339.76,
+       "parcQtd": 60,
+       "parcVal": 10141.57
+      }
+     },
+     "entrada": 486795,
+     "mensais": [
+      60,
+      10142
+     ],
+     "periodicas": [
+      5,
+      24340,
+      "anuais"
+     ]
+    },
+    {
+     "unidade": "96",
+     "andar": null,
+     "tipologia": "3 dorms (2 suítes)",
+     "dm": "3",
+     "area": 111.53,
+     "valor": 1413216,
+     "vagas": 2,
+     "card": {
+      "unidade": "96",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 2,
+      "tipologia": "3 dorms (2 suítes)",
+      "area": 111.53,
+      "vagas": "2",
+      "valor": 1413215.59,
+      "entrada": 565286.24,
+      "fase": "obra",
+      "tabela": "sem data (arquivo de 09/12/2026)",
+      "fluxo": {
+       "entrada": 565286.24,
+       "anualQtd": 5,
+       "anualVal": 28264.31,
+       "parcQtd": 60,
+       "parcVal": 11776.8
+      }
+     },
+     "entrada": 565286,
+     "mensais": [
+      60,
+      11777
+     ],
+     "periodicas": [
+      5,
+      28264,
+      "anuais"
+     ]
     }
    ],
-   "unidades_tabela": "29/08/2026",
+   "unidades_tabela": "10/12/2026",
    "card_predio": {
     "bairro": "Caiçara",
     "cidade": "Praia Grande",
@@ -103085,7 +102577,7 @@
     ],
     "modalidade": "",
     "tabelas": {
-     "drive-mes": "29/08/2026",
+     "drive-mes": "10/12/2026",
      "usados": "03/11/2026"
     }
    },
@@ -106122,20 +105614,32 @@
    "subtitulo": "Em obras no Canto do Forte, Praia Grande",
    "local": "Canto do Forte, Praia Grande - SP",
    "bairro": "Canto do Forte",
-   "valores_atualizados_em": "14/05/2026",
+   "valores_atualizados_em": "04/12/2026",
    "ficha": {
     "Dormitórios": "2 ou 3 dormitórios",
     "Área privativa": "80 a 107 m²",
     "Vagas": "1 ou 2 vagas",
     "Entrega prevista": "Junho / 2027",
-    "Unidades disponíveis": "24"
+    "Unidades disponíveis": "30"
    },
    "valores_texto": {
-    "Entrada": "R$ 145.000",
+    "Entrada": "R$ 180.000",
+    "Mensais": "60 × R$ 5.500",
+    "Anuais": "5 × R$ 25.000",
+    "Chaves": "R$ 220.000",
     "Preço total anunciado": "R$ 855.000"
    },
    "valores": {
-    "Entrada": 145000,
+    "Entrada": 180000,
+    "Mensais": {
+     "qtd": 60,
+     "valor": 5500
+    },
+    "Anuais": {
+     "qtd": 5,
+     "valor": 25000
+    },
+    "Chaves": 220000,
     "Preço total anunciado": 855000
    },
    "endereco": "Av. Brigadeiro Faria Lima, 187 - Canto do Forte - Praia Grande/SP (2ª quadra da praia)",
@@ -106149,22 +105653,34 @@
      "area": "80 a 89 m²",
      "vagas": "1 vaga",
      "a_partir": "R$ 855.000",
-     "qtd": 20
+     "qtd": 24
     },
     {
      "tipologia": "3 dormitórios",
      "area": "107 m²",
      "vagas": "2 vagas",
      "a_partir": "R$ 1.310.000",
-     "qtd": 4
+     "qtd": 6
     }
    ],
    "fluxo": [
     {
      "quando": "Na assinatura",
      "titulo": "Entrada",
-     "valor": "R$ 145.000",
+     "valor": "R$ 180.000",
      "detalhe": "Pagamento inicial para reservar a unidade."
+    },
+    {
+     "quando": "Durante a obra",
+     "titulo": "60 parcelas mensais",
+     "valor": "R$ 5.500",
+     "detalhe": "R$ 330.000 no total, mais 5 parcelas anuais de R$ 25.000."
+    },
+    {
+     "quando": "Na entrega das chaves",
+     "titulo": "Parcela das chaves",
+     "valor": "R$ 220.000",
+     "detalhe": "Prevista para junho de 2027."
     }
    ],
    "fluxo_notas": [
@@ -106201,11 +105717,11 @@
     },
     {
      "pergunta": "Quanto custa um apartamento no Residencial Dunas?",
-     "resposta": "A unidade de referência custa R$ 855.000. Há 24 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
+     "resposta": "A unidade de referência custa R$ 855.000. Há 30 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
     },
     {
      "pergunta": "Qual a entrada do Residencial Dunas e como fica o parcelamento?",
-     "resposta": "No fluxo da unidade de referência: entrada de R$ 145.000, saldo direto com a construtora. As condições podem mudar."
+     "resposta": "No fluxo da unidade de referência: entrada de R$ 180.000, 60 parcelas mensais de R$ 5.500, 5 parcelas anuais de R$ 25.000, R$ 220.000 nas chaves, saldo direto com a construtora. As condições podem mudar."
     },
     {
      "pergunta": "Quando é a entrega do Residencial Dunas?",
@@ -106239,7 +105755,7 @@
       "chaves": 220000,
       "fase": "obra",
       "entregaUnidade": "Jun/2027",
-      "tabela": "14/05/2026",
+      "tabela": "03/12/2026",
       "fluxo": {
        "entrada": 180000,
        "chaves": 220000,
@@ -106283,7 +105799,7 @@
       "chaves": 220000,
       "fase": "obra",
       "entregaUnidade": "Jun/2027",
-      "tabela": "14/05/2026",
+      "tabela": "03/12/2026",
       "fluxo": {
        "entrada": 180000,
        "chaves": 220000,
@@ -106327,7 +105843,7 @@
       "chaves": 220000,
       "fase": "obra",
       "entregaUnidade": "Jun/2027",
-      "tabela": "14/05/2026",
+      "tabela": "03/12/2026",
       "fluxo": {
        "entrada": 180000,
        "chaves": 220000,
@@ -106371,7 +105887,7 @@
       "chaves": 220000,
       "fase": "obra",
       "entregaUnidade": "Jun/2027",
-      "tabela": "14/05/2026",
+      "tabela": "03/12/2026",
       "fluxo": {
        "entrada": 180000,
        "chaves": 220000,
@@ -106415,7 +105931,7 @@
       "chaves": 220000,
       "fase": "obra",
       "entregaUnidade": "Jun/2027",
-      "tabela": "14/05/2026",
+      "tabela": "03/12/2026",
       "fluxo": {
        "entrada": 200000,
        "chaves": 220000,
@@ -106459,7 +105975,7 @@
       "chaves": 220000,
       "fase": "obra",
       "entregaUnidade": "Jun/2027",
-      "tabela": "14/05/2026",
+      "tabela": "03/12/2026",
       "fluxo": {
        "entrada": 200000,
        "chaves": 220000,
@@ -106503,7 +106019,7 @@
       "chaves": 220000,
       "fase": "obra",
       "entregaUnidade": "Jun/2027",
-      "tabela": "14/05/2026",
+      "tabela": "03/12/2026",
       "fluxo": {
        "entrada": 200000,
        "chaves": 220000,
@@ -106547,7 +106063,7 @@
       "chaves": 220000,
       "fase": "obra",
       "entregaUnidade": "Jun/2027",
-      "tabela": "14/05/2026",
+      "tabela": "03/12/2026",
       "fluxo": {
        "entrada": 200000,
        "chaves": 220000,
@@ -106591,7 +106107,7 @@
       "chaves": 220000,
       "fase": "obra",
       "entregaUnidade": "Jun/2027",
-      "tabela": "14/05/2026",
+      "tabela": "03/12/2026",
       "fluxo": {
        "entrada": 240000,
        "chaves": 220000,
@@ -106612,6 +106128,50 @@
       "anuais"
      ],
      "chaves": 220000
+    },
+    {
+     "unidade": "32",
+     "andar": 3,
+     "tipologia": "2 suítes",
+     "dm": "2",
+     "area": 87.61,
+     "valor": 990000,
+     "vagas": 1,
+     "card": {
+      "unidade": "32",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 2,
+      "tipologia": "2 suítes",
+      "det": "Frente rua lado praia",
+      "area": 87.61,
+      "vagas": "1 coletiva",
+      "valor": 990000,
+      "entrada": 260000,
+      "chaves": 240000,
+      "fase": "obra",
+      "entregaUnidade": "Jun/2027",
+      "tabela": "03/12/2026",
+      "fluxo": {
+       "entrada": 260000,
+       "chaves": 240000,
+       "anualQtd": 5,
+       "anualVal": 30000,
+       "parcQtd": 60,
+       "parcVal": 5666.67
+      }
+     },
+     "entrada": 260000,
+     "mensais": [
+      60,
+      5667
+     ],
+     "periodicas": [
+      5,
+      30000,
+      "anuais"
+     ],
+     "chaves": 240000
     },
     {
      "unidade": "104",
@@ -106635,7 +106195,7 @@
       "chaves": 220000,
       "fase": "obra",
       "entregaUnidade": "Jun/2027",
-      "tabela": "14/05/2026",
+      "tabela": "03/12/2026",
       "fluxo": {
        "entrada": 300000,
        "chaves": 220000,
@@ -106656,6 +106216,50 @@
       "anuais"
      ],
      "chaves": 220000
+    },
+    {
+     "unidade": "102",
+     "andar": 10,
+     "tipologia": "2 suítes",
+     "dm": "2",
+     "area": 87.61,
+     "valor": 1060000,
+     "vagas": 1,
+     "card": {
+      "unidade": "102",
+      "dm": "2",
+      "dorm": 2,
+      "suites": 2,
+      "tipologia": "2 suítes",
+      "det": "Frente rua lado praia",
+      "area": 87.61,
+      "vagas": "1 coletiva",
+      "valor": 1060000,
+      "entrada": 320000,
+      "chaves": 250000,
+      "fase": "obra",
+      "entregaUnidade": "Jun/2027",
+      "tabela": "03/12/2026",
+      "fluxo": {
+       "entrada": 320000,
+       "chaves": 250000,
+       "anualQtd": 5,
+       "anualVal": 25000,
+       "parcQtd": 60,
+       "parcVal": 6083.34
+      }
+     },
+     "entrada": 320000,
+     "mensais": [
+      60,
+      6083
+     ],
+     "periodicas": [
+      5,
+      25000,
+      "anuais"
+     ],
+     "chaves": 250000
     },
     {
      "unidade": "31",
@@ -106679,7 +106283,7 @@
       "chaves": 320000,
       "fase": "obra",
       "entregaUnidade": "Jun/2027",
-      "tabela": "14/05/2026",
+      "tabela": "03/12/2026",
       "fluxo": {
        "entrada": 300000,
        "chaves": 320000,
@@ -106723,7 +106327,7 @@
       "chaves": 320000,
       "fase": "obra",
       "entregaUnidade": "Jun/2027",
-      "tabela": "14/05/2026",
+      "tabela": "03/12/2026",
       "fluxo": {
        "entrada": 320000,
        "chaves": 320000,
@@ -106744,9 +106348,53 @@
       "anuais"
      ],
      "chaves": 320000
+    },
+    {
+     "unidade": "121",
+     "andar": 12,
+     "tipologia": "3 dorms (1 suíte + 1 demi-suíte)",
+     "dm": "3",
+     "area": 107.25,
+     "valor": 1390000,
+     "vagas": 2,
+     "card": {
+      "unidade": "121",
+      "dm": "3",
+      "dorm": 3,
+      "suites": 1,
+      "tipologia": "3 dorms (1 suíte + 1 demi-suíte)",
+      "det": "Frente rua lado Mallet",
+      "area": 107.25,
+      "vagas": "2 privativas",
+      "valor": 1390000,
+      "entrada": 440000,
+      "chaves": 320000,
+      "fase": "obra",
+      "entregaUnidade": "Jun/2027",
+      "tabela": "03/12/2026",
+      "fluxo": {
+       "entrada": 440000,
+       "chaves": 320000,
+       "anualQtd": 5,
+       "anualVal": 40000,
+       "parcQtd": 60,
+       "parcVal": 7166.67
+      }
+     },
+     "entrada": 440000,
+     "mensais": [
+      60,
+      7167
+     ],
+     "periodicas": [
+      5,
+      40000,
+      "anuais"
+     ],
+     "chaves": 320000
     }
    ],
-   "unidades_tabela": "14/05/2026",
+   "unidades_tabela": "04/12/2026",
    "card_predio": {
     "bairro": "Canto do Forte",
     "cidade": "Praia Grande",
@@ -106761,7 +106409,7 @@
     ],
     "modalidade": "direto_e_bancario",
     "tabelas": {
-     "lanc-drive": "14/05/2026"
+     "lanc-drive": "04/12/2026"
     }
    },
    "fotos_origem": [],
@@ -110979,12 +110627,12 @@
    "subtitulo": "Lançamento no Jardim Real, Praia Grande",
    "local": "Jardim Real, Praia Grande - SP",
    "bairro": "Jardim Real",
-   "valores_atualizados_em": "24/11/2026",
+   "valores_atualizados_em": "02/12/2026",
    "ficha": {
     "Dormitórios": "2 dormitórios",
     "Área privativa": "56 a 62 m²",
     "Entrega prevista": "Julho / 2028",
-    "Unidades disponíveis": "15"
+    "Unidades disponíveis": "12"
    },
    "valores_texto": {
     "Preço total anunciado": "R$ 381.443",
@@ -111005,7 +110653,7 @@
      "area": "56 a 62 m²",
      "vagas": "Sob consulta",
      "a_partir": "R$ 381.443",
-     "qtd": 15
+     "qtd": 12
     }
    ],
    "fluxo": [],
@@ -111027,7 +110675,7 @@
     },
     {
      "pergunta": "Quanto custa um apartamento no Residencial Romero?",
-     "resposta": "A unidade de referência custa R$ 381.443. Há 15 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
+     "resposta": "A unidade de referência custa R$ 381.443. Há 12 unidades disponíveis; o valor muda conforme a unidade, o andar e a tabela vigente."
     },
     {
      "pergunta": "Quando é a entrega do Residencial Romero?",
@@ -111057,7 +110705,7 @@
       "parcela": 4178.76,
       "renda": 14000,
       "fase": "lancamento",
-      "tabela": "24/11/2026"
+      "tabela": "02/12/2026"
      },
      "entrada": 29008
     },
@@ -111079,7 +110727,7 @@
       "parcela": 4172.45,
       "renda": 14000,
       "fase": "lancamento",
-      "tabela": "24/11/2026"
+      "tabela": "02/12/2026"
      },
      "entrada": 33989
     },
@@ -111101,7 +110749,7 @@
       "parcela": 4172.45,
       "renda": 14000,
       "fase": "lancamento",
-      "tabela": "24/11/2026"
+      "tabela": "02/12/2026"
      },
      "entrada": 37230
     },
@@ -111121,7 +110769,7 @@
       "entrada": 30479.95,
       "financ": 358650,
       "fase": "lancamento",
-      "tabela": "24/11/2026"
+      "tabela": "02/12/2026"
      },
      "entrada": 30480
     },
@@ -111143,7 +110791,7 @@
       "parcela": 4172.45,
       "renda": 14000,
       "fase": "lancamento",
-      "tabela": "24/11/2026"
+      "tabela": "02/12/2026"
      },
      "entrada": 40483
     },
@@ -111165,7 +110813,7 @@
       "parcela": 4252.01,
       "renda": 14200,
       "fase": "lancamento",
-      "tabela": "24/11/2026"
+      "tabela": "02/12/2026"
      },
      "entrada": 33733
     },
@@ -111185,31 +110833,9 @@
       "entrada": 40276.26,
       "financ": 358650,
       "fase": "lancamento",
-      "tabela": "24/11/2026"
+      "tabela": "02/12/2026"
      },
      "entrada": 40276
-    },
-    {
-     "unidade": "64",
-     "andar": 6,
-     "tipologia": "2 dorms (1 suíte)",
-     "dm": "2",
-     "area": 56.71,
-     "valor": 402216,
-     "card": {
-      "unidade": "64",
-      "dm": "2",
-      "tipologia": "2 dorms (1 suíte)",
-      "area": 56.71,
-      "valor": 402215.78,
-      "entrada": 50315.78,
-      "financ": 351900,
-      "parcela": 4172.45,
-      "renda": 14000,
-      "fase": "lancamento",
-      "tabela": "24/11/2026"
-     },
-     "entrada": 50316
     },
     {
      "unidade": "11",
@@ -111227,7 +110853,7 @@
       "entrada": 31605.37,
       "financ": 405404.18,
       "fase": "lancamento",
-      "tabela": "24/11/2026"
+      "tabela": "02/12/2026"
      },
      "entrada": 31605
     },
@@ -111249,7 +110875,7 @@
       "parcela": 4810.1,
       "renda": 16100,
       "fase": "lancamento",
-      "tabela": "24/11/2026"
+      "tabela": "02/12/2026"
      },
      "entrada": 37787
     },
@@ -111271,7 +110897,7 @@
       "parcela": 4810.87,
       "renda": 16100,
       "fase": "lancamento",
-      "tabela": "24/11/2026"
+      "tabela": "02/12/2026"
      },
      "entrada": 41130
     },
@@ -111293,31 +110919,9 @@
       "parcela": 4665.85,
       "renda": 15600,
       "fase": "lancamento",
-      "tabela": "24/11/2026"
+      "tabela": "02/12/2026"
      },
      "entrada": 56582
-    },
-    {
-     "unidade": "61",
-     "andar": 6,
-     "tipologia": "2 dorms (1 suíte)",
-     "dm": "2",
-     "area": 62.09,
-     "valor": 454050,
-     "card": {
-      "unidade": "61",
-      "dm": "2",
-      "tipologia": "2 dorms (1 suíte)",
-      "area": 62.09,
-      "valor": 454050.37,
-      "entrada": 47383.79,
-      "financ": 406666.58,
-      "parcela": 4817.92,
-      "renda": 16100,
-      "fase": "lancamento",
-      "tabela": "24/11/2026"
-     },
-     "entrada": 47384
     },
     {
      "unidade": "71",
@@ -111337,34 +110941,12 @@
       "parcela": 4840.76,
       "renda": 16200,
       "fase": "lancamento",
-      "tabela": "24/11/2026"
+      "tabela": "02/12/2026"
      },
      "entrada": 48891
-    },
-    {
-     "unidade": "91",
-     "andar": 9,
-     "tipologia": "2 dorms (1 suíte)",
-     "dm": "2",
-     "area": 62.09,
-     "valor": 464419,
-     "card": {
-      "unidade": "91",
-      "dm": "2",
-      "tipologia": "2 dorms (1 suíte)",
-      "area": 62.09,
-      "valor": 464419.46,
-      "entrada": 55685.04,
-      "financ": 408734.42,
-      "parcela": 4842.29,
-      "renda": 16200,
-      "fase": "lancamento",
-      "tabela": "24/11/2026"
-     },
-     "entrada": 55685
     }
    ],
-   "unidades_tabela": "24/11/2026",
+   "unidades_tabela": "02/12/2026",
    "card_predio": {
     "bairro": "Jardim Real",
     "cidade": "Praia Grande",
@@ -111385,7 +110967,7 @@
     ],
     "modalidade": "bancario",
     "tabelas": {
-     "lancamentos": "24/11/2026",
+     "lancamentos": "02/12/2026",
      "site-lesan": "29/10/2026"
     }
    },
