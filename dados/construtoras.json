@@ -1,5 +1,5 @@
 {
- "conferido_em": "2026-12-11T02:57:35+00:00",
+ "conferido_em": "2026-12-14T01:27:02+00:00",
  "lancamentos": [
   {
    "fonte": "Arco-Íris-Mar",
@@ -78,6 +78,27 @@
   {
    "fonte": "Arco-Íris-Mar",
    "construtora": "Arco-Íris-Mar",
+   "slug": "a-residencial-jequitiba",
+   "url_origem": "https://arcoirismar.com.br/empreendimentos/residencial-jequitiba",
+   "nome": "Residencial Jequitibá",
+   "bairro": "Canto do Forte",
+   "fase": "Em obras",
+   "entrega_txt": "agosto de 2028",
+   "entrega_iso": "2028-08-01",
+   "area": "127,84 m² a 134,56 m²",
+   "suites": "3",
+   "vagas": "2",
+   "disponiveis": "48 unidades",
+   "a_partir": 1400000,
+   "endereco": "Av Costa Machado, 705, Canto do Forte",
+   "titulo_sobre": "O cenário perfeito para sua nova história.",
+   "descricao": "O projeto une design contemporâneo e funcionalidade, com salas amplas integradas ao jantar, varandas gourmet com churrasqueira a carvão com duto e acabamentos de alto padrão. Ideal para famílias que buscam mais do que um lar, um espaço para viver histórias marcantes, perto da praia e com a estrutura que a vida merece.",
+   "fotos_origem": [],
+   "fotos": []
+  },
+  {
+   "fonte": "Arco-Íris-Mar",
+   "construtora": "Arco-Íris-Mar",
    "slug": "a-bromelias",
    "url_origem": "https://arcoirismar.com.br/empreendimentos/bromelias",
    "nome": "Jardim das Bromélias",
@@ -111,27 +132,6 @@
     "fotos/construtoras/a-bromelias/06.jpg",
     "fotos/construtoras/a-bromelias/07.jpg"
    ]
-  },
-  {
-   "fonte": "Arco-Íris-Mar",
-   "construtora": "Arco-Íris-Mar",
-   "slug": "a-residencial-jequitiba",
-   "url_origem": "https://arcoirismar.com.br/empreendimentos/residencial-jequitiba",
-   "nome": "Residencial Jequitibá",
-   "bairro": "Canto do Forte",
-   "fase": "Em obras",
-   "entrega_txt": "agosto de 2028",
-   "entrega_iso": "2028-08-01",
-   "area": "127,84 m² a 134,56 m²",
-   "suites": "3",
-   "vagas": "2",
-   "disponiveis": "48 unidades",
-   "a_partir": 1400000,
-   "endereco": "Av Costa Machado, 705, Canto do Forte",
-   "titulo_sobre": "O cenário perfeito para sua nova história.",
-   "descricao": "O projeto une design contemporâneo e funcionalidade, com salas amplas integradas ao jantar, varandas gourmet com churrasqueira a carvão com duto e acabamentos de alto padrão. Ideal para famílias que buscam mais do que um lar, um espaço para viver histórias marcantes, perto da praia e com a estrutura que a vida merece.",
-   "fotos_origem": [],
-   "fotos": []
   }
  ]
 }
