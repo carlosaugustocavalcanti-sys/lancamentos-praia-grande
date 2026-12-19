@@ -1,5 +1,5 @@
 {
- "conferido_em": "2026-12-16T19:43:04+00:00",
+ "conferido_em": "2026-12-19T15:14:57+00:00",
  "lancamentos": [
   {
    "slug": "allure",
@@ -3542,7 +3542,7 @@
    "subtitulo": "Lançamento a 50 m do mar na Aviação, Praia Grande",
    "local": "Aviação, Praia Grande - SP · CEP 11702-350",
    "bairro": "Aviação",
-   "valores_atualizados_em": "30/10/2026",
+   "valores_atualizados_em": "16/12/2026",
    "ficha": {
     "Dormitórios": "1 dormitório",
     "Área privativa": "37 a 43 m²",
@@ -3552,27 +3552,27 @@
     "Registro de incorporação": "R.28/213.190"
    },
    "valores_texto": {
-    "Entrada": "R$ 33.300",
-    "Mensais": "25 × R$ 634",
-    "Anuais": "2 × R$ 8.325",
-    "Chaves": "R$ 33.300",
-    "Saldo bancário": "R$ 233.269",
-    "Preço total anunciado": "R$ 333.000",
+    "Entrada": "R$ 38.628",
+    "Mensais": "16 × R$ 1.408",
+    "Anuais": "2 × R$ 11.266",
+    "Chaves": "R$ 32.190",
+    "Saldo bancário": "R$ 206.016",
+    "Preço total anunciado": "R$ 321.900",
     "Renda familiar necessária": "R$ 9.500 por mês"
    },
    "valores": {
-    "Entrada": 33300,
+    "Entrada": 38628,
     "Mensais": {
-     "qtd": 25,
-     "valor": 634
+     "qtd": 16,
+     "valor": 1408
     },
     "Anuais": {
      "qtd": 2,
-     "valor": 8325
+     "valor": 11266
     },
-    "Chaves": 33300,
-    "Saldo bancário": 233269,
-    "Preço total anunciado": 333000,
+    "Chaves": 32190,
+    "Saldo bancário": 206016,
+    "Preço total anunciado": 321900,
     "Renda familiar necessária": 9500
    },
    "endereco": "Rua Doutor Júlio de Mesquita Filho, 176",
@@ -3581,7 +3581,7 @@
     "lat": -24.0139569,
     "lng": -46.4372116
    },
-   "preco_total": 333000,
+   "preco_total": 321900,
    "publicado_em": "2026-01-05T19:35:35+00:00",
    "entrega_iso": "2028-04-01",
    "tipologias": [
@@ -3595,25 +3595,25 @@
     {
      "quando": "Na assinatura",
      "titulo": "Entrada",
-     "valor": "R$ 33.300",
+     "valor": "R$ 38.628",
      "detalhe": "Pagamento inicial para reservar a unidade."
     },
     {
      "quando": "Durante a obra",
-     "titulo": "25 parcelas mensais",
-     "valor": "R$ 634",
-     "detalhe": "R$ 15.850 ao longo da obra, mais 2 parcelas anuais de R$ 8.325."
+     "titulo": "16 parcelas mensais",
+     "valor": "R$ 1.408",
+     "detalhe": "R$ 22.528 ao longo da obra, mais 2 parcelas anuais de R$ 11.266."
     },
     {
      "quando": "Na entrega das chaves",
      "titulo": "Parcela das chaves",
-     "valor": "R$ 33.300",
+     "valor": "R$ 32.190",
      "detalhe": "Prevista para abril de 2028."
     },
     {
      "quando": "Após a entrega",
      "titulo": "Saldo bancário",
-     "valor": "R$ 233.269",
+     "valor": "R$ 206.016",
      "detalhe": "Financiamento bancário, sujeito à aprovação de crédito."
     }
    ],
@@ -3644,11 +3644,11 @@
     },
     {
      "pergunta": "Quanto custa um apartamento no Paolo Veronese?",
-     "resposta": "A unidade de referência publicada custa R$ 333.000, com entrada de R$ 33.300. O valor muda conforme a unidade, o andar e a tabela vigente;"
+     "resposta": "A unidade de referência publicada custa R$ 321.900, com entrada de R$ 38.628. O valor muda conforme a unidade, o andar e a tabela vigente;"
     },
     {
      "pergunta": "Qual a entrada mínima do Paolo Veronese e como fica o parcelamento?",
-     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 33.300, 25 parcelas mensais de R$ 634, 2 parcelas anuais de R$ 8.325, R$ 33.300 na entrega das chaves e saldo de R$ 233.269 por financiamento bancário. As condições podem mudar;"
+     "resposta": "No fluxo publicado para a unidade de referência: entrada de R$ 38.628, 16 parcelas mensais de R$ 1.408, 2 parcelas anuais de R$ 11.266, R$ 32.190 na entrega das chaves e saldo de R$ 206.016 por financiamento bancário. As condições podem mudar;"
     },
     {
      "pergunta": "Quantos dormitórios e qual a metragem dos apartamentos do Paolo Veronese?",

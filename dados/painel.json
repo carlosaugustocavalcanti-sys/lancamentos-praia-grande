@@ -1,5 +1,5 @@
 {
- "conferido_em": "2026-12-16T19:43:05+00:00",
+ "conferido_em": "2026-12-19T15:14:58+00:00",
  "ja_na_murray": [
   "Allure",
   "Arcoli 4 - Torre I",
@@ -223,6 +223,7 @@
     "dm": "2",
     "area": 77.88,
     "valor": 515000,
+    "vista": "Vista mar",
     "predio": "Torre I",
     "card": {
      "unidade": "104",
@@ -230,6 +231,8 @@
      "tipologia": "2 dorm",
      "area": 77.88,
      "valor": 515000,
+     "vista": "Vista para o mar",
+     "vistaMar": true,
      "fase": "pronto",
      "tabela": "03/12/2026"
     }
@@ -31632,7 +31635,8 @@
    ],
    "modalidade": "bancario",
    "tabelas": {
-    "lancamentos": "03/12/2026"
+    "lancamentos": "03/12/2026",
+    "site-lesan": "19/12/2026"
    }
   },
   "atlantic-square": {
