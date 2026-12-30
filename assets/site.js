@@ -26,11 +26,13 @@
     var marcarPag = function (v) { filtros.querySelectorAll('[name="pagamento"]').forEach(function (r) { r.checked = r.value === v; }); };
     var mar = function () { var r = filtros.querySelector('[name="mar"]:checked'); return r ? r.value : ""; };
     var marcarMar = function (v) { filtros.querySelectorAll('[name="mar"]').forEach(function (r) { r.checked = r.value === v; }); };
+    var tipo = function () { var r = filtros.querySelector('[name="tipo"]:checked'); return r ? r.value : ""; };
+    var marcarTipo = function (v) { filtros.querySelectorAll('[name="tipo"]').forEach(function (r) { r.checked = r.value === v; }); };
     var temPag = function (c, v) { return !v || (" " + c.dataset.pagamento + " ").indexOf(" " + v + " ") >= 0; };
 
     var aplicar = function () {
       var b = sel("bairro").value, d = sel("dorms").value, en = Number(sel("entrada").value || 0),
-          eg = sel("entrega").value, dir = pag(), fm = mar(), ord = sel("ordem").value, fa = sel("fase").value, nm = normalizar(sel("nome").value);
+          eg = sel("entrega").value, dir = pag(), fm = mar(), tp = tipo(), ord = sel("ordem").value, fa = sel("fase").value, nm = normalizar(sel("nome").value);
       var visiveis = 0;
       cartoes.forEach(function (c) {
         var ok = (!b || c.dataset.bairro === b) &&
@@ -39,9 +41,13 @@
           (!eg || c.dataset.entrega <= eg) &&
           temPag(c, dir) &&
           (!fm || c.dataset.frente === "1") &&
+          (!tp || Number(c.dataset.coberturas) > 0) &&
           (!fa || c.dataset.fase === fa) &&
           (!nm || c.dataset.nome.indexOf(nm) >= 0);
         c.hidden = !ok;
+        // com o filtro ligado, o prédio abre direto nas coberturas
+        var a = c.querySelector(".cartao__link");
+        a.href = a.getAttribute("href").split(/[?#]/)[0] + (tp ? "?tipo=cobertura#unidades" : "");
         if (ok) visiveis++;
       });
       var chave = {
@@ -61,13 +67,14 @@
       ["nome", "bairro", "dorms", "entrada", "entrega", "fase"].forEach(function (n) { if (sel(n).value) q.set(n, sel(n).value); });
       if (dir) q.set("pagamento", dir);
       if (fm) q.set("mar", fm);
+      if (tp) q.set("tipo", tp);
       if (ord !== "ordem") q.set("ordem", ord);
       history.replaceState(null, "", (q.toString() ? "?" + q : location.pathname) + location.hash);
     };
     filtros.addEventListener("change", aplicar);
     sel("nome").addEventListener("input", aplicar);
 
-    var limpar = function () { filtros.querySelectorAll("select").forEach(function (s) { s.selectedIndex = 0; }); sel("nome").value = ""; marcarPag(""); marcarMar(""); aplicar(); };
+    var limpar = function () { filtros.querySelectorAll("select").forEach(function (s) { s.selectedIndex = 0; }); sel("nome").value = ""; marcarPag(""); marcarMar(""); marcarTipo(""); aplicar(); };
     document.getElementById("limpar").addEventListener("click", limpar);
     document.getElementById("limpar2").addEventListener("click", limpar);
 
@@ -95,6 +102,7 @@
     var pv = params.get("pagamento") || { "1": "direto", "0": "banco" }[params.get("direto")];
     if (pv === "direto" || pv === "banco") { marcarPag(pv); veio = true; }
     if (params.get("mar") === "frente") { marcarMar("frente"); veio = true; }
+    if (params.get("tipo") === "cobertura") { marcarTipo("cobertura"); veio = true; }
     if (veio) aplicar();
 
     /* ---------- Imóvel ideal ---------- */
@@ -183,7 +191,7 @@
       });
       var vis = 0;
       linhas.forEach(function (tr) {
-        var ok = !dm || tr.dataset.dm === dm;
+        var ok = !dm || (dm === "cobertura" ? "cobertura" in tr.dataset : tr.dataset.dm === dm);
         if (ok) vis++;
         tr.hidden = !ok || (!todas && vis > 15);
         tbody.appendChild(tr);
@@ -200,7 +208,8 @@
     });
     ordem.addEventListener("change", desenhar);
     if (mais) mais.addEventListener("click", function () { todas = true; desenhar(); });
-    desenhar();
+    var cob = new URLSearchParams(location.search).get("tipo") === "cobertura" && box.querySelector('.chip[data-dm="cobertura"]');
+    if (cob) cob.click(); else desenhar();
   });
 
   /* ---------- Card da unidade ("Quero esta") ---------- */

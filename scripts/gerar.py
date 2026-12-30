@@ -124,6 +124,13 @@ for _it in ITENS:
     elif "frente" in _dm.lower():
         del _it["ficha"]["Distância do mar"]
 
+    # coberturas à venda: marcadas pelo painel.py, ou pelo nome da unidade nas outras origens
+    _us = _it.get("unidades") or []
+    for _u in _us:
+        if re.search(r"\bcob(ertura)?\b", f"{_u.get('unidade') or ''} {_u.get('tipologia') or ''}", re.I):
+            _u["cobertura"] = True
+    _it["coberturas"] = [_u for _u in _us if _u.get("cobertura")]
+
 # books e fotos da pasta de lançamentos do OneDrive (scripts/onedrive.py)
 for _it in ITENS:
     _o = _OD.get("predios", {}).get(_it["slug"])
@@ -311,7 +318,7 @@ def cartao(it, prefixo):
     attrs = {
         "bairro": it["bairro"], "dorms": ",".join(map(str, dorms(it))), "entrada": ent or it.get("preco_total") or 0,
         "mensal": m["valor"] if m else 0, "entrega": chave, "mar": distancia(it), "area": area_max(it),
-        "pagamento": " ".join(sorted(it["pagamento"])), "frente": "1" if it["frente_mar"] else "0", "ordem": it.get("ordem", 999),
+        "pagamento": " ".join(sorted(it["pagamento"])), "frente": "1" if it["frente_mar"] else "0", "coberturas": len(it["coberturas"]), "ordem": it.get("ordem", 999),
         "renda": it["valores"].get("Renda familiar necessária") or 0, "nome": re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", it["nome"].lower()).encode("ascii", "ignore").decode()) + " " + norm(it["nome"]), "fase": it["fase"],
     }
     data = " ".join(f'data-{k}="{e(v)}"' for k, v in attrs.items())
@@ -328,6 +335,8 @@ def cartao(it, prefixo):
     if it["financiamento_direto"] and not vt.get("Saldo bancário"):
         linhas.append('<div><dt>Saldo</dt><dd>Direto com a construtora</dd></div>')
     total = f'<div class="cartao__total"><dt>Total</dt><dd>{e(vt["Preço total anunciado"])}</dd></div>' if vt.get("Preço total anunciado") else ""
+    nc = len(it["coberturas"])
+    cobs = f'<span>{nc} {"cobertura" if nc == 1 else "coberturas"} {"por" if nc == 1 else "a partir de"} {reais(min(u["valor"] for u in it["coberturas"]))}</span>' if nc else ""
     specs_html = "".join(f"<li>{e(s_)}</li>" for s_ in specs if s_)
     return f"""<article class="cartao" {data}>
   <a class="cartao__link" href="{prefixo}imoveis/{e(it['slug'])}/index.html">
@@ -341,7 +350,7 @@ def cartao(it, prefixo):
         <div class="cartao__entrega"><p class="cartao__rot">Entrega prevista</p><p>{e(ent_curta)}</p></div>
       </div>
       <dl class="cartao__fluxo" aria-label="Fluxo de pagamento">{''.join(linhas)}{total}</dl>
-      {f'<p class="cartao__unid">{len(it["unidades"])} {"unidade disponível" if len(it["unidades"]) == 1 else "unidades disponíveis"}</p>' if it.get("unidades") else ''}
+      {f'<p class="cartao__unid">{len(it["unidades"])} {"unidade disponível" if len(it["unidades"]) == 1 else "unidades disponíveis"}{cobs}</p>' if it.get("unidades") else ''}
       <span class="botao botao--largo cartao__ver">Ver detalhes</span>
     </div>
   </a>
@@ -353,6 +362,7 @@ def pagina_inicial():
     n_direto = sum(1 for x in ITENS if "direto" in x["pagamento"])
     n_banco = sum(1 for x in ITENS if "banco" in x["pagamento"])
     frente = sum(1 for it in ITENS if distancia(it) == 0)
+    n_cob = sum(1 for it in ITENS if it["coberturas"])
     op_bairro = "".join(f'<option value="{e(b)}">{e(b)}</option>' for b in sorted(BAIRROS))
     op_ano = "".join(f'<option value="{a}-12">{a}</option>' for a in ANOS)
     cartoes = "\n".join(cartao(it, "") for it in ITENS)
@@ -419,6 +429,12 @@ def pagina_inicial():
       <label class="pag"><input type="radio" name="mar" value="" checked><span>Qualquer lugar <small>{n}</small></span></label>
       <label class="pag"><input type="radio" name="mar" value="frente"><span>Frente mar <small>{frente}</small></span></label>
       <p class="filtros__ajuda">Frente mar: prédios na Av. Presidente Castelo Branco ou em esquina com ela.</p>
+    </fieldset>
+    <fieldset class="filtros__pagamento">
+      <legend>Tipo de imóvel</legend>
+      <label class="pag"><input type="radio" name="tipo" value="" checked><span>Todos <small>{n}</small></span></label>
+      <label class="pag"><input type="radio" name="tipo" value="cobertura"><span>Cobertura <small>{n_cob}</small></span></label>
+      <p class="filtros__ajuda">Cobertura: prédios com pelo menos uma cobertura à venda na tabela.</p>
     </fieldset>
     <label>Bairro<select name="bairro"><option value="">Todos</option>{op_bairro}</select></label>
     <label>Dormitórios<select name="dorms"><option value="">Qualquer</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
@@ -536,16 +552,18 @@ def secao_unidades(it):
     dms = sorted({u.get("dm") for u in us if u.get("dm")}, key=lambda x: (x != "k", x))
     rot_dm = lambda d: "Kitnet" if d == "k" else (f"{d} dorm." if d == "1" else f"{d} dorms.")
     chips = ""
-    if len(dms) > 1:
-        chips = '<div class="unid__chips" role="group" aria-label="Filtrar por dormitórios"><button type="button" class="chip ativo" data-dm="">Todas</button>' + "".join(
-            f'<button type="button" class="chip" data-dm="{e(d)}">{rot_dm(d)} <span>{sum(1 for u in us if u.get("dm") == d)}</span></button>' for d in dms) + "</div>"
+    ncob = len(it["coberturas"])
+    if len(dms) > 1 or 0 < ncob < len(us):
+        chips = '<div class="unid__chips" role="group" aria-label="Filtrar unidades"><button type="button" class="chip ativo" data-dm="">Todas</button>' + "".join(
+            f'<button type="button" class="chip" data-dm="{e(d)}">{rot_dm(d)} <span>{sum(1 for u in us if u.get("dm") == d)}</span></button>' for d in dms if len(dms) > 1) + (
+            f'<button type="button" class="chip" data-dm="cobertura">Cobertura <span>{ncob}</span></button>' if ncob else "") + "</div>"
     linhas = []
     for i, u in enumerate(us):
         ref = f"unidade {u['unidade']}" if u.get("unidade") else u.get("tipologia", "")
         link = wa(f"Olá, Carlos! Tenho interesse na {ref} do {nome}" + (f" ({u['predio']})" if u.get("predio") else "") + f", de {reais(u['valor'])}.")
         tds = "".join(f'<td data-rot="{e(r)}"><span>{cel(u, k)}</span></td>' for k, r in cols)
         extra = ' class="extra"' if i >= 15 else ""
-        linhas.append(f'<tr data-dm="{e(u.get("dm") or "")}" data-valor="{u["valor"]}" data-entrada="{u.get("entrada") or u["valor"]}" data-andar="{u.get("andar") or 0}"{extra}>{tds}'
+        linhas.append(f'<tr data-dm="{e(u.get("dm") or "")}"{" data-cobertura" if u.get("cobertura") else ""} data-valor="{u["valor"]}" data-entrada="{u.get("entrada") or u["valor"]}" data-andar="{u.get("andar") or 0}"{extra}>{tds}'
                       f'<td class="unid__acao"><button type="button" class="unid__card" data-i="{i}" data-wa="{e(link)}">Quero esta</button></td></tr>')
     cab = "".join(f"<th>{e(r)}</th>" for _, r in cols) + '<th><span class="sr">Ação</span></th>'
     mais = f'<button type="button" class="botao botao--claro unid__mais">Ver todas as {len(us)} unidades</button>' if len(us) > 15 else ""

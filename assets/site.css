@@ -280,6 +280,7 @@ legend { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-sp
 
 /* Unidades disponíveis */
 .cartao__unid { font-size: 14px; font-weight: 800; margin: 0 0 12px; }
+.cartao__unid span { display: block; }
 .unid__barra { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; justify-content: space-between; margin-bottom: 12px; }
 .unid__chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { font: inherit; font-weight: 800; font-size: 15px; background: var(--gelo); color: var(--preto); border: 2px solid transparent; border-radius: var(--raio-et); padding: 9px 14px; cursor: pointer; }
@@ -289,7 +290,8 @@ legend { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-sp
 .unid__ordem { flex-direction: row; align-items: center; gap: 10px; }
 .unid__ordem select { width: auto; }
 .unid__cont { font-weight: 800; margin: 0 0 10px; }
-.unid__rolagem { overflow-x: auto; border-radius: var(--raio); border: 1px solid var(--claro); }
+.unid__rolagem { position: relative; overflow-x: auto; border-radius: var(--raio); border: 1px solid var(--claro); }
+.unid__mais[hidden] { display: none; }
 .tabela--unid { border-radius: 0; font-size: 15px; min-width: 760px; }
 .tabela--unid th, .tabela--unid td { padding: 12px 14px; white-space: nowrap; }
 .tabela--unid tbody tr:nth-child(even) { background: #fafaf8; }

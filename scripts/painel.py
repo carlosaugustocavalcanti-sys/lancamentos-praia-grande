@@ -99,6 +99,20 @@ def soma_fluxo(f):
     return t
 
 
+# mesma regra do painel (ehCobertura em busca.ts): o nome ou a tipologia diz, ou a observação começa a frase com "Cobertura";
+# "lazer na cobertura" fala do prédio
+COB_NOME = re.compile(r"\bcob(ertura)?\b", re.I)
+COB_OBS = re.compile(r"(^|[.·|;]\s*)cobertura\b(?! com (lazer|[aá]rea de lazer))|toda a cobertura", re.I)
+
+
+def eh_cobertura(u):
+    if u.get("categoria") not in (None, "", "apartamento"):
+        return False
+    return any(COB_NOME.search(f"{r.get('unidade') or ''} {r.get('tipologia') or ''}")
+               or any(COB_OBS.search(str(r.get(k) or "").strip()) for k in ("obs", "det", "vista", "promo"))
+               for r in [u] + (u.get("outras") or []))
+
+
 def unidades_publicas(p, rotulo_predio=None):
     """Unidades disponíveis da tabela da construtora, só com dados de vitrine (sem obs/fonte/contato)."""
     vistas, saida = set(), []
@@ -118,6 +132,8 @@ def unidades_publicas(p, rotulo_predio=None):
             r["vagas"] = int(m.group(0))
         if u.get("vista") and "mar" in str(u["vista"]).lower():
             r["vista"] = "Vista mar"
+        if eh_cobertura(u):
+            r["cobertura"] = True
         if rotulo_predio:
             r["predio"] = rotulo_predio
         # dados crus para o card da unidade (mesmas regras do card do painel)
